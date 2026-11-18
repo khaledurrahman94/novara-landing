@@ -2,6 +2,7 @@
 import type { FeaturePageContent } from '../../content/feature-pages/types';
 import FeatureClose from './sections/FeatureClose.astro';
 import FeatureFaq from './sections/FeatureFaq.astro';
+import FeatureFlow from './sections/FeatureFlow.astro';
 import FeatureGroup from './sections/FeatureGroup.astro';
 import FeatureHero from './sections/FeatureHero.astro';
 import FeatureSteps from './sections/FeatureSteps.astro';
@@ -11,12 +12,19 @@ interface Props {
   page: FeaturePageContent;
 }
 const { page } = Astro.props;
-const toneAt = (index: number) => (index % 2 === 0 ? 'plate' : 'white');
-const after = page.groups.length;
+
+let index = 0;
+const nextTone = (): 'plate' | 'white' => (index++ % 2 === 0 ? 'plate' : 'white');
+const flowTone = page.flow ? nextTone() : 'plate';
+const groupTones = page.groups.map(() => nextTone());
+const howTone = page.how ? nextTone() : 'plate';
+const whyTone = nextTone();
+const faqTone = nextTone();
 ---
 <FeatureHero hero={page.hero} />
-{page.groups.map((group, i) => <FeatureGroup {group} tone={toneAt(i)} />)}
-<FeatureSteps how={page.how} tone={toneAt(after)} />
-<FeatureWhy why={page.why} tone={toneAt(after + 1)} />
-<FeatureFaq faq={page.faq} tone={toneAt(after + 2)} />
+{page.flow && <FeatureFlow flow={page.flow} tone={flowTone} />}
+{page.groups.map((group, i) => <FeatureGroup {group} tone={groupTones[i] ?? 'plate'} />)}
+{page.how && <FeatureSteps how={page.how} tone={howTone} />}
+<FeatureWhy why={page.why} tone={whyTone} />
+<FeatureFaq faq={page.faq} tone={faqTone} />
 <FeatureClose close={page.close} />

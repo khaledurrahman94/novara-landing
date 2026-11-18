@@ -6,7 +6,7 @@ import FeatureBand from '../ui/FeatureBand.astro';
 import SectionHeading from '../ui/SectionHeading.astro';
 
 interface Props {
-  how: FeaturePageContent['how'];
+  how: NonNullable<FeaturePageContent['how']>;
   tone: 'white' | 'plate';
 }
 const { how, tone } = Astro.props;

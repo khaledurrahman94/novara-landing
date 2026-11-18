@@ -40,6 +40,12 @@ export interface ReasonContent {
   text: string;
 }
 
+export interface FlowItem {
+  icon: string;
+  title: string;
+  text: string;
+}
+
 export interface FaqItem {
   q: string;
   a: string;
@@ -48,8 +54,9 @@ export interface FaqItem {
 export interface FeaturePageContent {
   seo: { title: string; description: string };
   hero: { title: string; text: string; ctas: Cta[]; visual: Shot };
+  flow?: { id: string; title: string; intro?: string; items: FlowItem[] };
   groups: FeatureGroupContent[];
-  how: { title: string; intro?: string; steps: StepContent[] };
+  how?: { title: string; intro?: string; steps: StepContent[] };
   why: { title: string; text: string; cta: Cta; reasons: ReasonContent[] };
   faq: { title: string; intro?: string; items: FaqItem[] };
   close: { title: string; text: string; cta: Cta };
