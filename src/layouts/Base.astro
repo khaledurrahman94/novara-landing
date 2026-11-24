@@ -47,6 +47,18 @@ const meta: SeoMeta = seo ?? { metaTitle: title, metaDescription: description, i
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/brand/novara-mark.svg" />
     <Seo {meta} {settings} forceNoindex={forceNoindex || (!seo && noindex)} noCanonical={noCanonical || forceNoindex} {...(pageTitle ? { pageTitle } : {})} {...(schemas ? { schemas } : {})} {...(breadcrumbs ? { breadcrumbs } : {})} />
+    {/* Google Analytics 4, on staging and production. Only the CMS preview route sets forceNoindex, so editors are not counted. */}
+    {!forceNoindex && (
+      <>
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-NF6S67WJKJ"></script>
+        <script is:inline>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-NF6S67WJKJ');
+        </script>
+      </>
+    )}
   </head>
   <body class="bg-bg text-text-primary font-sans">
     <slot />
