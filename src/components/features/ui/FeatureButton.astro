@@ -1,4 +1,6 @@
 ---
+import { type } from './typography';
+
 interface Props {
   href: string;
   variant?: 'primary' | 'secondary' | 'white';
@@ -13,7 +15,7 @@ const variants = {
 };
 const sizes = {
   md: 'h-10 px-4 text-sm',
-  lg: 'h-11 px-5 text-[0.9375rem]',
+  lg: `min-h-12 px-6 py-2 lg:min-h-14 lg:px-7 ${type.button}`,
 };
 ---
 <a

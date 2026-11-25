@@ -2,6 +2,7 @@
 import type { FeaturePageContent } from '../../../content/feature-pages/types';
 import CtaGroup from '../ui/CtaGroup.astro';
 import ShotPlate from '../ui/ShotPlate.astro';
+import { bleed } from '../ui/bleed';
 import { type } from '../ui/typography';
 
 interface Props {
@@ -16,11 +17,6 @@ const { hero } = Astro.props;
       <p class={type.lead}>{hero.text}</p>
       <CtaGroup ctas={hero.ctas} stackOnPhone class="pt-2 max-lg:justify-center" />
     </div>
-    <ShotPlate
-      shot={hero.visual}
-      priority
-      lifted
-      class="lg:-mr-[calc((100vw-min(100vw,75rem))/2+3rem+1px)] lg:rounded-r-none lg:border-r-0 lg:p-3.5 lg:pr-0"
-    />
+    <ShotPlate shot={hero.visual} priority class={bleed.right} />
   </div>
 </section>

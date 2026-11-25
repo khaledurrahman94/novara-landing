@@ -10,7 +10,7 @@ interface Props {
 const { ctas, stackOnPhone = false, class: cls } = Astro.props;
 ---
 {ctas.length > 0 && (
-  <div class:list={['flex flex-wrap gap-3', stackOnPhone && 'max-sm:w-full max-sm:flex-col', cls]}>
+  <div class:list={['flex flex-wrap gap-3 lg:flex-nowrap', stackOnPhone && 'max-sm:w-full max-sm:flex-col', cls]}>
     {ctas.map((cta) => (
       <FeatureButton href={cta.href} variant={cta.variant ?? 'primary'} class={stackOnPhone ? 'max-sm:w-full' : undefined}>{cta.label}</FeatureButton>
     ))}
