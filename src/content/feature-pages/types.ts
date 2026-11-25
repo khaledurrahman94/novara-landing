@@ -15,6 +15,7 @@ export interface FeatureRowContent {
   eyebrow?: string;
   title: string;
   text: string;
+  pointsTitle?: string;
   points?: string[];
   ctas?: Cta[];
   badge?: string;

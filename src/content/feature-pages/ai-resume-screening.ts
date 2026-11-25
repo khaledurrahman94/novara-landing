@@ -3,6 +3,7 @@ import { DEMO_HREF, demoAndExplore, featureShot } from './shared';
 
 const img = (name: string, alt: string, width: number, height: number) => featureShot('ai-resume-screening', name, alt, width, height);
 const explore = '#how-it-works';
+const keyElements = 'The Key Elements Novara Highlights:';
 
 export const aiResumeScreening: FeaturePageContent = {
   seo: {
@@ -12,9 +13,12 @@ export const aiResumeScreening: FeaturePageContent = {
   },
   hero: {
     title: 'AI Resume Screening Software to Identify Best-Fit Candidates',
-    text: 'Automatically parse resumes, match candidate qualifications against job requirements, and evaluate suitability with AI-powered Job Fit Scores.',
-    ctas: demoAndExplore('#resume-parsing'),
-    visual: img('resume-matcher', 'Novara AI Resume and Portfolio Matcher ranking roles by match score with skills, experience and portfolio breakdowns', 1348, 844),
+    text: 'Novara is an AI resume screening software that reads resumes and portfolios and uses AI resume matching to match candidates with job requirements. Its automated resume screening produces match and fit scores, so recruiters review a ranked shortlist instead of every application and make final decisions.',
+    ctas: [
+      { label: 'Book Demo', href: DEMO_HREF },
+      { label: 'Explore Features', href: '#resume-parsing', variant: 'secondary' },
+    ],
+    visual: img('talent-management', 'Novara Talent Management dashboard with resumes uploaded, successfully parsed, most popular skills and a talent overview table', 1600, 510),
   },
   groups: [
     {
@@ -22,10 +26,10 @@ export const aiResumeScreening: FeaturePageContent = {
       rows: [
         {
           title: 'Extract Candidate Information with AI Resume Parsing',
-          text: 'Upload candidate resumes and let Novara process their information to support job matching and candidate evaluation.',
+          text: 'AI resume parsing in Novara helps you extract candidate details such as skills, experience, education, and more from resumes and organizes them into structured data for every candidate profile. The resume parser helps recruiters extract candidate information from supported file formats without manually entering every detail. So, the hiring team can easily see applications and compare them in the resume screening software.',
           ctas: demoAndExplore(explore),
           side: 'left',
-          visual: img('resume-parsing', 'A parsed resume beside the candidate profile Novara extracted from it: name, contact, experience, education and skills', 1148, 798),
+          visual: img('resume-parsing', 'Resume upload, AI resume parsing and information extraction producing a structured candidate profile saved to the ATS talent pool', 1600, 1001),
         },
       ],
     },
@@ -34,10 +38,12 @@ export const aiResumeScreening: FeaturePageContent = {
       rows: [
         {
           title: 'Match Candidate Resumes with Job Requirements Using AI',
-          text: 'Compare candidate resumes against job descriptions, including required skills, qualifications, and experience criteria, to identify how closely each applicant fits the role.',
+          text: "AI resume matching involves matching a candidate's resume to the job requirements in the job description. Novara uses semantic matching instead of basic keyword matching to identify related skills and experience, even when candidates use different terms. The final job match score helps recruiters identify relevant applicants while keeping shortlisting decisions in recruiters hands.",
+          pointsTitle: keyElements,
+          points: ['Requirement-based matching', 'Resume and portfolio analysis', 'Job Match Score', 'Required vs preferred qualifications'],
           ctas: demoAndExplore(explore),
           side: 'right',
-          visual: img('job-match', 'Job match for a Senior Backend Engineer: requirements marked met, partial or missing beside an overall match of 92', 1148, 736),
+          visual: img('job-match', 'A candidate resume matched against Senior Data Analyst job requirements, with matched and missing skills and an 86% AI match score', 1600, 1001),
         },
       ],
     },
@@ -46,9 +52,11 @@ export const aiResumeScreening: FeaturePageContent = {
       rows: [
         {
           title: 'Evaluate Candidate Suitability with AI Job Fit Scores',
-          text: "Understand how well each candidate's resume matches the job description through an overall fit score, matched and missing criteria, and AI-generated reasoning.",
+          text: 'The AI job fit score uses skills, experience, qualifications and portfolio evidence to assess the suitability of candidates to jobs. Its score breakdown highlights which criteria a candidate meets and where gaps remain. Recruiters use these insights for resume ranking and shortlisting during AI candidate screening.',
+          pointsTitle: keyElements,
+          points: ['Overall Job Fit Score', 'Matching criteria', 'Missing criteria'],
           side: 'left',
-          visual: img('job-fit-score', 'Novara AI Job Fit view: an 82% overall match score, job fit, technical, cultural fit and communication scores, strengths and areas for growth', 1600, 1224),
+          visual: img('job-fit-score', 'Auto scheduling by Job Fit Score: a 50% threshold sends AI interview invitations automatically, lower scores join manual review', 1105, 445),
         },
       ],
     },
@@ -57,49 +65,53 @@ export const aiResumeScreening: FeaturePageContent = {
       rows: [
         {
           title: 'Review Candidate Resumes, Scores, and Applications in One Place',
-          text: 'Access candidate profiles, resumes, applications, hiring stages, and evaluation scores from a centralized candidate management interface.',
+          text: "Access candidate resumes, portfolios, screening scores, and applications from one dashboard. Novara's Applicant Tracking System integrates AI candidate screening insights into a single view for convenient candidate review. The hiring funnel feature created during job creation and management can be used to monitor applicants across the hiring process.",
+          pointsTitle: keyElements,
+          points: ['Ranked candidate list', 'Resume and portfolio view', 'Application status', 'Shortlist and decide'],
           ctas: demoAndExplore(explore),
           side: 'right',
-          visual: img('candidate-list', 'Candidates for a role with counts for applied, screened, interview and offered, and each candidate’s stage and AI score', 1228, 820),
+          visual: img('candidate-review', 'Candidate list ranked by AI score beside the selected candidate’s resume, AI score breakdown and application status', 1600, 1001),
         },
       ],
     },
   ],
   how: {
     title: 'How Novara AI Resume Screening Works?',
+    intro:
+      'From application submission to candidate evaluation, Novara connects resume parsing, job matching, and AI scoring in one resume screening process. Every step aids recruiters to evaluate candidates faster. Final review, short listing and hiring is done by the hiring team.',
     steps: [
-      { title: 'Upload Resume', text: 'Add candidate resumes for parsing.' },
-      { title: 'Parse Resume', text: 'Process resume information.' },
-      { title: 'Match with Job', text: 'Compare resumes against job criteria.' },
-      { title: 'Review Fit Score', text: 'See scores, gaps, and AI reasoning.' },
+      { title: 'Candidate Upload Resume', text: 'Candidates submit their resumes with job applications. They can also include portfolios to showcase relevant work.' },
+      { title: 'AI Parses the Resume', text: 'AI resume parsing will identify skills, experience, and education, and provide it in a structured candidate profile.' },
+      { title: 'AI Matches Job Requirements', text: "AI matches each applicant's skills with the job specifications and creates a Job Match Score." },
+      { title: 'AI Generates a Job Fit Score', text: 'The Job Fit Score shows the matching and mis-matching criteria that allows recruiters to rank candidates for further evaluation.' },
+      { title: 'Recruiter Reviews and Decides', text: 'Finally, recruiter review determines who moves forward. They evaluate candidate profiles, scores, and supporting evidence to shortlist suitable candidates for the next hiring stage.' },
     ],
   },
   why: {
-    title: 'Why Use Novara AI Resume Screening Software?',
-    text: 'Screen every applicant the same way, in minutes instead of days, and spend your time on the people worth meeting.',
+    title: 'Why Should You Use Novara for AI Resume Screening?',
+    text: "Large applicant pools make manual screening difficult. Novara's AI resume screening helps recruiters to compare candidates against job requirements and focus their attention on the most relevant applications.",
     cta: { label: 'Book Now', href: DEMO_HREF },
     reasons: [
-      { icon: 'zap', title: 'Screen in minutes, not days', text: 'Every resume is parsed and scored the moment it arrives, so nothing waits in a pile.' },
-      { icon: 'scale', title: 'The same criteria for everyone', text: 'Each applicant is measured against the same job requirements, from the first resume to the last.' },
-      { icon: 'target', title: 'Scores tied to the job', text: 'Fit scores come from your job description, not a generic keyword list.' },
-      { icon: 'message', title: 'Reasoning you can check', text: 'See matched and missing criteria and the AI’s explanation behind every score.' },
-      { icon: 'layers', title: 'One place for every candidate', text: 'Profiles, resumes, stages and scores live together in one candidate view.' },
-      { icon: 'users', title: 'Your team stays in control', text: 'AI ranks and explains; recruiters and hiring managers make the call.' },
+      { icon: 'scale', title: 'Consistent Evaluation', text: 'Apply the same job-related criteria to every applicant for consistent screening, even during high-volume hiring.' },
+      { icon: 'zap', title: 'Faster Shortlisting', text: 'AI automated resume screening reduces manual review and helps recruiters identify suitable candidates.' },
+      { icon: 'target', title: 'Resume and Portfolio Matching', text: 'Compare and contrast relevant skills, experience, qualifications and portfolio evidence to get a complete picture of each candidate.' },
+      { icon: 'eye', title: 'Transparent Scores', text: 'See matching and missing criteria in the Job Fit Score breakdown to understand what influenced each evaluation.' },
+      { icon: 'users', title: 'Recruiter Stays in Control', text: 'AI-powered candidate scoring supports human oversight. Recruiters review the results and make the final shortlisting decisions.' },
+      { icon: 'layers', title: 'Works with Your Hiring Flow', text: "Connect screening results to the hiring funnel created in Novara's application tracking system. Keep candidate evaluations and recruitment stages together." },
     ],
   },
   faq: {
-    title: 'FAQs',
+    title: 'Frequently Asked Questions About AI Resume Screening Software',
     items: [
-      { q: 'What is AI resume screening?', a: 'Novara reads each resume, extracts the candidate’s details, and compares them with your job requirements to produce a fit score and a ranked list.' },
-      { q: 'How is the Job Fit Score calculated?', a: 'The score weighs skills, experience, domain and education against the job description, and shows the matched and missing criteria behind it.' },
-      { q: 'Can I see why a candidate scored the way they did?', a: 'Yes. Every score comes with AI-generated reasoning, strengths and gaps, so you can check the evidence before deciding.' },
-      { q: 'Does AI make the final hiring decision?', a: 'No. Novara ranks and explains; your team reviews the shortlist and decides who moves forward.' },
-      { q: 'Can I screen candidates for several jobs at once?', a: 'Yes. Each job has its own requirements, so the same candidate can be scored separately for every role they apply to.' },
+      { q: 'What is AI resume screening software?', a: "AI resume screening software analyzes resumes and portfolios, comparing candidates' skills and experience with job requirements. It generates job match and job fit scores to help recruiters prioritize applications instead of manually screening every resume." },
+      { q: 'Can AI resume screening replace recruiters?', a: 'No, automated resume screening can analyze qualifications, rank applicants, and support shortlisting. Recruiters still review the results, verify candidate information, and make the final hiring decisions.' },
+      { q: 'Is AI resume screening biased?', a: 'AI resume screening can produce biased results if the data or evaluation criteria contain bias. Using job-related evaluation criteria and maintaining human oversight can reduce the risk of biased decisions.' },
+      { q: 'What is a red flag on a resume?', a: 'A resume red flag is the information that needs verification, such as inconsistent employment dates, unsupported qualifications, or conflicting work experience. Employment gaps and career changes are not necessarily red flags. Recruiters should verify concerns before rejecting an applicant.' },
     ],
   },
   close: {
     title: 'Find Best-Fit Candidates with Novara AI Resume Screening',
-    text: 'Every resume is scored against your role the moment it arrives, so your shortlist is ready before you open the inbox.',
+    text: 'Spend less time reviewing every application. See how Novara uses AI resume matching and Job Fit Scores to help your hiring team identify qualified candidates for shortlisting.',
     cta: { label: 'Book Demo', href: DEMO_HREF },
   },
 };
