@@ -1,4 +1,4 @@
-const bodySize = 'text-[min(1.125rem,18px)] leading-relaxed xl:text-[min(1.4375rem,23px)]';
+const bodySize = 'text-[min(1.125rem,18px)] leading-relaxed';
 
 export const type = {
   h1: 'm-0 text-[min(1.875rem,30px)] font-semibold leading-[1.1] tracking-[-0.03em] text-text-primary xl:text-[min(3.125rem,50px)]',
@@ -8,5 +8,5 @@ export const type = {
   body: `m-0 ${bodySize} text-text-secondary`,
   lead: `m-0 ${bodySize} text-text-secondary`,
   eyebrow: 'm-0 text-sm font-medium text-primary-700',
-  button: 'text-[min(1.125rem,18px)] xl:text-[min(1.4375rem,23px)]',
+  button: 'text-[min(1.125rem,18px)]',
 } as const;
