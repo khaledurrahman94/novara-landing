@@ -4,12 +4,14 @@ import Icon from '../shared/ui/Icon.astro';
 import PostCover from './PostCover.astro';
 import { blog } from '../../content/blog';
 import { formatDate, postHref, searchText, type BlogPost } from '../../lib/blog';
+import { postDisplayTitle } from '../../lib/blog-seo';
 /**
  * One article. `featured` is the wide split card. The whole card is one link. The `data-*` attributes feed the
  * blog explorer script (filter, sort, paginate); `hidden` is the server's first page.
  */
 interface Props { post: BlogPost; featured?: boolean; hidden?: boolean; class?: string }
 const { post, featured = false, hidden = false, class: cls = '' } = Astro.props;
+const title = postDisplayTitle(post);
 ---
 <li
   data-post={post.slug}
@@ -36,7 +38,7 @@ const { post, featured = false, hidden = false, class: cls = '' } = Astro.props;
         <span class="text-text-tertiary">{post.readMinutes} min read</span>
       </p>
       <h3 class:list={['m-0 mt-3 text-balance font-semibold tracking-[-0.02em]', featured ? 'text-[clamp(1.375rem,1.1rem+1vw,2rem)] leading-tight' : 'text-[1.1875rem] leading-snug']}>
-        <span class="blog-title">{post.title}</span>
+        <span class="blog-title">{title}</span>
       </h3>
       <p class:list={['m-0 mt-2 text-pretty leading-relaxed text-text-secondary', featured ? 'text-base' : 'line-clamp-2 text-[0.9375rem]']}>{post.excerpt}</p>
       <div class="mt-auto flex items-center gap-3 pt-5">

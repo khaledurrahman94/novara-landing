@@ -19,10 +19,13 @@ export function imageMedia(img: BlogImage): Media {
   };
 }
 
+/** The post's displayed title: the SEO title when set (so the <title> tag and the H1 read the same), else the plain title. */
+export const postDisplayTitle = (post: BlogPost): string => post.seoTitle ?? post.title;
+
 /** `seo.meta` for a post: SEO title (or the H1), the excerpt as description, the feature image for sharing. */
 export function postSeoMeta(post: BlogPost): SeoMeta {
   return seoMetaSchema.parse({
-    metaTitle: post.seoTitle ?? post.title,
+    metaTitle: postDisplayTitle(post),
     metaDescription: post.excerpt,
     ...(post.title.length <= 40 ? { breadcrumbLabel: post.title } : {}),
     ...(post.image ? { ogImage: imageMedia(post.image) } : {}),
@@ -36,7 +39,7 @@ export function postSchemas(post: BlogPost, blocks: readonly PostBlock[], site: 
   return [
     {
       '@type': 'BlogPosting',
-      headline: post.title,
+      headline: postDisplayTitle(post),
       description: post.excerpt,
       datePublished: post.date,
       dateModified: post.updated ?? post.date,

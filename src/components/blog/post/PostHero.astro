@@ -4,6 +4,7 @@ import PostMeta from './PostMeta.astro';
 import ShareLinks from './ShareLinks.astro';
 import { blog } from '../../../content/blog';
 import { type BlogPost } from '../../../lib/blog';
+import { postDisplayTitle } from '../../../lib/blog-seo';
 /**
  * Post header (no CTA, no intro paragraph, per marketing): breadcrumb, H1, author/date/read time, share icons; the feature image
  * on the right from lg, below the text on tablet and phone. Feature image size: IMAGE_SPECS.feature.
@@ -11,6 +12,7 @@ import { type BlogPost } from '../../../lib/blog';
 interface Props { post: BlogPost; url: string }
 const { post, url } = Astro.props;
 const { crumbs } = blog.post;
+const title = postDisplayTitle(post);
 const crumb = 'text-text-tertiary no-underline transition-colors duration-[var(--duration-fast)] hover:text-primary-700';
 ---
 <section aria-labelledby="post-title" class="relative overflow-hidden bg-white">
@@ -26,9 +28,9 @@ const crumb = 'text-text-tertiary no-underline transition-colors duration-[var(-
           <li><a href={`/blog#articles`} class="font-medium text-primary-700 no-underline">{post.category}</a></li>
         </ol>
       </nav>
-      <h1 id="post-title" class="m-0 mt-5 text-balance text-[clamp(2.125rem,1.4rem+3vw,3.75rem)] font-semibold leading-[1.06] tracking-[-0.03em]">{post.title}</h1>
+      <h1 id="post-title" class="m-0 mt-5 text-balance text-[clamp(2.125rem,1.4rem+3vw,3.75rem)] font-semibold leading-[1.06] tracking-[-0.03em]">{title}</h1>
       <div class="mt-7 sm:mt-8"><PostMeta post={post} /></div>
-      <div class="mt-6 sm:mt-7"><ShareLinks url={url} title={post.title} /></div>
+      <div class="mt-6 sm:mt-7"><ShareLinks url={url} title={title} /></div>
     </div>
     <figure class="m-0 overflow-hidden rounded-xl shadow-xl">
       <PostCover post={post} size="lg" aspect="aspect-video" eager described class="rounded-xl" />
