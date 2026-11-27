@@ -1,18 +1,19 @@
 ---
 import Icon from '../../../shared/ui/Icon.astro';
-import { IMAGE_SPECS, type PostImageKind } from '../../../../lib/blog';
+import { IMAGE_SPECS, imageAlt, type PostImageKind } from '../../../../lib/blog';
 /**
  * Body or information image. Sizes for the marketing team: IMAGE_SPECS (src/lib/blog.ts). Until a real `src`
  * exists a neutral placeholder renders; in dev it also shows the size the file should be.
  */
-interface Props { kind: PostImageKind; src?: string | undefined; alt: string; caption?: string | undefined; width?: number | undefined; height?: number | undefined }
-const { kind, src, alt, caption, width, height } = Astro.props;
+interface Props { kind: PostImageKind; src?: string | undefined; alt?: string | undefined; caption?: string | undefined; width?: number | undefined; height?: number | undefined }
+const { kind, src, caption, width, height } = Astro.props;
+const alt = imageAlt(Astro.props);
 const spec = IMAGE_SPECS[kind];
 const specText = `${kind === 'info' ? 'Information' : 'Body'} image · ${spec.width} × ${spec.height} (${spec.ratio})${kind === 'info' ? ` · text ≥ ${IMAGE_SPECS.info.minTextPx} px` : ''}`;
 ---
 <figure class="post-block m-0">
   {src ? (
-    <img src={src} alt={alt} width={width} height={height} loading="lazy" decoding="async" class:list={['block w-full rounded-lg border border-border-secondary', kind === 'info' ? 'aspect-video bg-white object-contain' : 'aspect-video object-cover']} />
+    <img src={src} alt={alt} width={width} height={height} loading="lazy" decoding="async" class:list={['block w-full rounded-lg border border-border-secondary', kind === 'info' ? 'h-auto bg-white' : 'aspect-video object-cover']} />
   ) : (
     <div role="img" aria-label={alt} class="relative grid aspect-video place-items-center overflow-hidden rounded-lg border border-border-secondary bg-bg">
       <div class="blog-grid absolute inset-0" aria-hidden="true"></div>

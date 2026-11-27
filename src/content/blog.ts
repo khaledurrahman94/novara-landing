@@ -1,15 +1,17 @@
+import { BLOG_CATEGORIES } from '../lib/blog';
+
 /** Blog hub copy. Layout per "Novara pages layout blog page reference" (docx) and the Claude Design canvas. */
 
 export const blog = {
   seo: {
-    title: 'Recruitment Blog: Hiring Trends, AI Recruiting and HR Tips',
+    title: 'Novara Blog: Recruitment Tips, Ideas and Insights',
     description:
-      'Get updated with the latest recruitment trends. Practical guides on AI recruiting, resume screening, interviews and candidate experience from the Novara team.',
+      'Explore the Novara blog for AI hiring tips, ideas and insights. Learn how to screen faster, interview fairly and shortlist the right candidates with confidence.',
   },
   hero: {
     eyebrow: 'Novara blog',
-    title: 'Get updated with latest recruitment trends',
-    line: 'Practical notes on hiring with AI: how to screen faster, interview fairly and shortlist with evidence. One short email when something new is out.',
+    title: 'Recruitment Resources to Improve Your Hiring',
+    line: 'Explore practical recruitment guides, expert insights, and proven strategies to streamline your hiring process and make better talent acquisition decisions.',
     form: {
       label: 'Work email',
       placeholder: 'Enter your work email',
@@ -22,8 +24,8 @@ export const blog = {
     shotCaption: 'Novara dashboard: open jobs, things to do, the jobs overview chart and recent activity.',
   },
   index: {
-    title: 'Resources and insights',
-    line: 'Guides, trends and playbooks for talent teams hiring with AI.',
+    title: 'Resources and Insights',
+    line: 'Tips, ideas and insights to help you hire smarter with AI.',
     search: 'Search articles',
     sortLabel: 'Sort articles',
     sort: { latest: 'Latest', popular: 'Most read' },
@@ -46,16 +48,19 @@ export const blog = {
     meta: { writtenBy: 'Written by', published: 'Published on', updated: 'Updated on', readTime: 'Time to read', minutes: 'min' },
     share: { label: 'Share', linkedin: 'Share on LinkedIn', x: 'Share on X', facebook: 'Share on Facebook', copy: 'Copy link', copied: 'Copied' },
     toc: 'Table of contents',
+    note: 'Note',
+    faq: 'Frequently asked questions',
     tableHint: 'Swipe the table to see all columns →',
     cta: {
-      title: 'Recruitment Trends Report',
-      line: 'Read the latest data, trends and insights shaping today’s hiring market.',
+      title: 'Hiring Trends You Can Act On',
+      line: 'Explore key data and practical insights to improve your next hiring decision.',
       form: { label: 'Work email', placeholder: 'Enter your email', submit: 'Get started', success: 'Thanks. The report is on its way.', fallback: 'The report opens soon. Please check back.' },
     },
-    related: { title: 'Blogs you may love', line: 'More guides on screening, interviews and hiring with AI.', previous: 'Previous posts', next: 'Next posts', slide: 'Go to slide' },
+    related: { title: 'Explore More Hiring Insights', line: 'Smarter ways to screen, interview and shortlist talent.', previous: 'Previous posts', next: 'Next posts', slide: 'Go to slide' },
     pending: 'The full article is on its way. Subscribe to get it when it is published.',
   },
-  categories: ['Hiring strategy', 'AI in recruiting', 'Resume screening', 'Interviews', 'Candidate experience', 'HR operations'],
+  /** The fixed category list lives in src/lib/blog.ts so posts are type-checked against it. */
+  categories: BLOG_CATEGORIES,
   close: {
     badge: 'Hire with evidence, not guesswork',
     title: 'Ready to Make Hiring Smarter?',

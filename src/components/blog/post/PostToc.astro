@@ -14,7 +14,7 @@ const { entries } = Astro.props;
       <span id="toc-title" class="text-base font-semibold text-primary-700">{blog.post.toc}</span>
       <svg class="post-toc-chev text-primary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6" /></svg>
     </summary>
-    <ol class="m-0 ml-3 mt-2 flex list-none flex-col gap-0.5 border-l-2 border-border-secondary p-0 pl-3">
+    <ol class="post-toc-list m-0 ml-3 mt-2 flex list-none flex-col gap-0.5 border-l-2 border-border-secondary p-0 pl-3">
       {entries.map((e, i) => (
         <li><a href={`#${e.id}`} data-toc-link={e.id} class="post-toc-link"><span class="post-toc-ring" aria-hidden="true"></span><span>{i + 1}. {e.text}</span></a></li>
       ))}
@@ -29,20 +29,34 @@ const { entries } = Astro.props;
     const links = [...nav.querySelectorAll<HTMLAnchorElement>('[data-toc-link]')];
     if (details && window.matchMedia(MOBILE).matches) details.open = false;
 
-    const setActive = (id: string): void => links.forEach((a) => a.toggleAttribute('aria-current', a.dataset.tocLink === id));
+    const list = nav.querySelector<HTMLElement>('.post-toc-list');
+    const setActive = (id: string): void => {
+      links.forEach((a) => a.toggleAttribute('aria-current', a.dataset.tocLink === id));
+      // Keep the active entry visible when the list scrolls inside the card (long articles, desktop).
+      const active = links.find((a) => a.dataset.tocLink === id);
+      if (!list || !active || list.scrollHeight <= list.clientHeight) return;
+      const top = active.getBoundingClientRect().top - list.getBoundingClientRect().top + list.scrollTop;
+      if (top < list.scrollTop || top + active.offsetHeight > list.scrollTop + list.clientHeight) {
+        list.scrollTo({ top: top - list.clientHeight / 3 });
+      }
+    };
     links.forEach((a) => a.addEventListener('click', () => {
       setActive(a.dataset.tocLink ?? '');
       if (details && window.matchMedia(MOBILE).matches) details.open = false;
     }));
 
+    // Scroll-spy: the active section is the last heading above the reading line (works for jumps and fast scrolls).
     const headings = links.map((a) => document.getElementById(a.dataset.tocLink ?? '')).filter((h): h is HTMLElement => h !== null);
-    if (!('IntersectionObserver' in window) || headings.length === 0) return;
-    const visible = new Set<string>();
-    const io = new IntersectionObserver((rows) => {
-      rows.forEach((r) => (r.isIntersecting ? visible.add(r.target.id) : visible.delete(r.target.id)));
-      const first = headings.find((h) => visible.has(h.id));
-      if (first) setActive(first.id);
-    }, { rootMargin: '-80px 0px -60% 0px' });
-    headings.forEach((h) => io.observe(h));
+    if (headings.length === 0) return;
+    let current = '';
+    let raf = 0;
+    const update = (): void => {
+      const line = window.innerHeight * 0.3;
+      const passed = headings.filter((h) => h.getBoundingClientRect().top <= line);
+      const id = passed[passed.length - 1]?.id ?? '';
+      if (id !== current) { current = id; setActive(id); }
+    };
+    window.addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(update); }, { passive: true });
+    update();
   });
 </script>

@@ -7,7 +7,8 @@ import { z } from 'astro/zod';
 import { company } from '../content/company';
 import { blog } from '../content/blog';
 import { blogPosts } from '../data/blog-posts';
-import { bodyLinks, postHref } from './blog';
+import { bodyImages, bodyLinks, imageAlt, postHref } from './blog';
+import { postSeoMeta } from './blog-seo';
 import { home } from '../content/home';
 import { legal } from '../content/legal';
 import { HOME_PATH } from './home-path';
@@ -119,9 +120,12 @@ const blogProvider: PageProvider = {
       route: 'code' as const,
       where: `post "${p.slug}"`,
       title: p.title,
-      seo: seoMetaSchema.parse({ metaTitle: p.title, metaDescription: p.excerpt }),
+      seo: postSeoMeta(p),
       updatedAt: p.updated ?? p.date,
-      images: p.image ? [{ url: p.image.src, alt: p.image.alt, field: 'image' }] : [],
+      images: [
+        ...(p.image ? [{ url: p.image.src, alt: imageAlt(p.image), field: 'image' }] : []),
+        ...bodyImages(p.body).map((i) => ({ url: i.src, alt: i.alt, field: 'body' })),
+      ],
       links: bodyLinks(p.body),
     })),
 };

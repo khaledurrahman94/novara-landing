@@ -5,7 +5,7 @@ import ShareLinks from './ShareLinks.astro';
 import { blog } from '../../../content/blog';
 import { type BlogPost } from '../../../lib/blog';
 /**
- * Post header (no CTA, per the docx): breadcrumb, H1, intro, author/date/read time, share icons; the feature image
+ * Post header (no CTA, no intro paragraph, per marketing): breadcrumb, H1, author/date/read time, share icons; the feature image
  * on the right from lg, below the text on tablet and phone. Feature image size: IMAGE_SPECS.feature.
  */
 interface Props { post: BlogPost; url: string }
@@ -27,13 +27,11 @@ const crumb = 'text-text-tertiary no-underline transition-colors duration-[var(-
         </ol>
       </nav>
       <h1 id="post-title" class="m-0 mt-5 text-balance text-[clamp(2.125rem,1.4rem+3vw,3.75rem)] font-semibold leading-[1.06] tracking-[-0.03em]">{post.title}</h1>
-      <p class="m-0 mt-5 max-w-[34rem] text-pretty text-base leading-relaxed text-text-secondary sm:text-lg">{post.excerpt}</p>
       <div class="mt-7 sm:mt-8"><PostMeta post={post} /></div>
       <div class="mt-6 sm:mt-7"><ShareLinks url={url} title={post.title} /></div>
     </div>
     <figure class="m-0 overflow-hidden rounded-xl shadow-xl">
-      <PostCover post={post} size="lg" aspect="aspect-video" eager class="rounded-xl" />
-      {post.image && <figcaption class="sr-only">{post.image.alt}</figcaption>}
+      <PostCover post={post} size="lg" aspect="aspect-video" eager described class="rounded-xl" />
     </figure>
   </div>
 </section>

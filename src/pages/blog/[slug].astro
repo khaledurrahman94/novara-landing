@@ -8,6 +8,7 @@ import RelatedPosts from '../../components/blog/post/RelatedPosts.astro';
 import { blog } from '../../content/blog';
 import { blogPosts } from '../../data/blog-posts';
 import { postHref, relatedPosts, withHeadingIds, type BlogPost, type PostBlock } from '../../lib/blog';
+import { postSchemas, postSeoMeta } from '../../lib/blog-seo';
 import '../../components/blog/blog.css';
 import '../../components/blog/post/post.css';
 
@@ -25,23 +26,12 @@ const source: PostBlock[] = post.body ?? [
 const { blocks, toc } = withHeadingIds(source);
 const url = new URL(postHref(post.slug), Astro.site ?? Astro.url).href;
 const related = relatedPosts(post, blogPosts);
-const schemas = [{
-  '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
-  headline: post.title,
-  description: post.excerpt,
-  datePublished: post.date,
-  dateModified: post.updated ?? post.date,
-  author: { '@type': 'Person', name: post.author.name },
-  mainEntityOfPage: url,
-  ...(post.image ? { image: new URL(post.image.src, url).href } : {}),
-}];
-const breadcrumbs = [
-  { name: blog.post.crumbs.blog, path: '/blog' },
-  { name: post.title, path: postHref(post.slug) },
-];
+const seo = postSeoMeta(post);
+const schemas = postSchemas(post, blocks, Astro.site ?? Astro.url);
+/** Parents only: Seo adds the post itself from `seo.breadcrumbLabel` or the page title. */
+const breadcrumbs = [{ name: blog.post.crumbs.blog, path: '/blog' }];
 ---
-<Page title={post.title} description={post.excerpt} {schemas} {breadcrumbs}>
+<Page title={post.title} description={post.excerpt} {seo} pageTitle={post.title} {schemas} {breadcrumbs}>
   <PostHero post={post} url={url} />
 
   <section class="border-t border-border-secondary bg-white">

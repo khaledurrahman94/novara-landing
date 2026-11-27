@@ -1,4 +1,4 @@
-import type { BlogPost } from '../lib/blog';
+import { readingMinutes, type BlogPost } from '../lib/blog';
 import { blogArticles } from './blog-articles';
 
 /**
@@ -6,17 +6,30 @@ import { blogArticles } from './blog-articles';
  * (src/lib/blog.ts), so moving to Strapi only changes where this array comes from.
  */
 const team = {
+  novara: { name: 'Novara Team', initials: 'NT' },
   nadia: { name: 'Nadia Rahman', initials: 'NR', role: 'Talent Partner' },
   arif: { name: 'Arif Hossain', initials: 'AH', role: 'Product Lead' },
   sara: { name: 'Sara Chowdhury', initials: 'SC', role: 'HR Consultant' },
 };
 
-const posts: BlogPost[] = [
+/** A post as written here: `readMinutes` only for posts without a body (it is computed from the body otherwise). */
+type PostSeed = Omit<BlogPost, 'readMinutes' | 'body'> & { readMinutes?: number };
+
+const posts: PostSeed[] = [
+  {
+    slug: 'what-is-ai-in-recruitment',
+    title: 'What Is AI in Recruitment?',
+    seoTitle: 'AI in Recruitment: How It Works, Uses, Benefits & Risk 2026',
+    excerpt: 'Learn about AI in recruitment, including how it works, common applications, key benefits, limitations, and ways it improves the hiring process.',
+    category: 'AI in recruiting', author: team.novara, date: '2026-11-27',
+    image: { src: '/blog/what-is-ai-in-recruitment/ai-in-recruitment.webp', width: 1920, height: 1080 },
+    cover: { icon: 'sparkles', label: 'Top candidate', value: '98% match' }, popularity: 95, tags: ['ai interview', 'resume screening'],
+  },
   {
     slug: 'what-is-recruitment-software',
     title: 'What is Recruitment Software?',
     excerpt: 'A plain-English guide to the tools that post jobs, screen applicants and move candidates to an offer, and how to pick the right one for your team.',
-    category: 'HR operations', author: team.nadia, date: '2026-11-19', readMinutes: 8,
+    category: 'HR operations', author: team.nadia, date: '2026-11-19',
     cover: { icon: 'briefcase', label: 'Hiring pipeline', value: 'One place' }, popularity: 65, tags: ['ATS'],
   },
   {
@@ -92,8 +105,8 @@ const posts: BlogPost[] = [
   },
 ];
 
-/** Posts with their article body attached (when one exists). */
+/** Posts with their article body attached (when one exists) and the read time computed from it. */
 export const blogPosts: BlogPost[] = posts.map((p) => {
   const body = blogArticles[p.slug];
-  return body ? { ...p, body } : p;
+  return body ? { ...p, body, readMinutes: readingMinutes(body) } : { ...p, readMinutes: p.readMinutes ?? 1 };
 });
