@@ -1,7 +1,8 @@
 import type { FeaturePageContent } from './types';
 import { DEMO_HREF, demoAndExplore, featureShot } from './shared';
 
-const img = (name: string, alt: string, width: number, height: number) => featureShot('ai-resume-screening', name, alt, width, height);
+const img = (name: string, alt: string, width: number, height: number, ext: 'webp' | 'png' = 'webp') =>
+  featureShot('ai-resume-screening', name, alt, width, height, ext);
 const explore = '#how-it-works';
 const keyElements = 'The Key Elements Novara Highlights:';
 
@@ -18,7 +19,7 @@ export const aiResumeScreening: FeaturePageContent = {
       { label: 'Book Demo', href: DEMO_HREF },
       { label: 'Explore Features', href: '#resume-parsing', variant: 'secondary' },
     ],
-    visual: img('talent-management', 'Novara Talent Management dashboard with resumes uploaded, successfully parsed, most popular skills and a talent overview table', 1600, 510),
+    visual: img('talent-management', 'Talent Management', 769, 636, 'png'),
   },
   groups: [
     {
@@ -29,7 +30,7 @@ export const aiResumeScreening: FeaturePageContent = {
           text: 'AI resume parsing in Novara helps you extract candidate details such as skills, experience, education, and more from resumes and organizes them into structured data for every candidate profile. The resume parser helps recruiters extract candidate information from supported file formats without manually entering every detail. So, the hiring team can easily see applications and compare them in the resume screening software.',
           ctas: demoAndExplore(explore),
           side: 'left',
-          visual: img('resume-parsing', 'Resume upload, AI resume parsing and information extraction producing a structured candidate profile saved to the ATS talent pool', 1600, 1001),
+          visual: img('resume-parsing', 'Extract Candidate Information with AI Resume Parsing', 577, 433, 'png'),
         },
       ],
     },
@@ -43,7 +44,7 @@ export const aiResumeScreening: FeaturePageContent = {
           points: ['Requirement-based matching', 'Resume and portfolio analysis', 'Job Match Score', 'Required vs preferred qualifications'],
           ctas: demoAndExplore(explore),
           side: 'right',
-          visual: img('job-match', 'A candidate resume matched against Senior Data Analyst job requirements, with matched and missing skills and an 86% AI match score', 1600, 1001),
+          visual: img('job-match', 'Match Candidate Resumes with Job Requirements Using AI', 577, 433, 'png'),
         },
       ],
     },
@@ -56,7 +57,7 @@ export const aiResumeScreening: FeaturePageContent = {
           pointsTitle: keyElements,
           points: ['Overall Job Fit Score', 'Matching criteria', 'Missing criteria'],
           side: 'left',
-          visual: img('job-fit-score', 'Auto scheduling by Job Fit Score: a 50% threshold sends AI interview invitations automatically, lower scores join manual review', 1105, 445),
+          visual: img('job-fit-score', 'Job Fit Score', 579, 435, 'png'),
         },
       ],
     },
@@ -70,7 +71,7 @@ export const aiResumeScreening: FeaturePageContent = {
           points: ['Ranked candidate list', 'Resume and portfolio view', 'Application status', 'Shortlist and decide'],
           ctas: demoAndExplore(explore),
           side: 'right',
-          visual: img('candidate-review', 'Candidate list ranked by AI score beside the selected candidate’s resume, AI score breakdown and application status', 1600, 1001),
+          visual: img('candidate-review', 'Review Candidate Resumes Scores and Applications in One Place', 577, 433, 'png'),
         },
       ],
     },
