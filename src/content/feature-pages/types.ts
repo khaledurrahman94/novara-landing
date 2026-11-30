@@ -53,7 +53,8 @@ export interface FaqItem {
 }
 
 export interface FeaturePageContent {
-  seo: { title: string; description: string };
+  /** `keyword` is the page's focus keyword. Documentation only, never rendered as meta (see docs/implementation/05-cms.md). */
+  seo: { title: string; description: string; keyword?: string };
   hero: { title: string; text: string; points?: string[]; ctas: Cta[]; visual: Shot };
   flow?: { id: string; title: string; intro?: string; items: FlowItem[] };
   groups: FeatureGroupContent[];

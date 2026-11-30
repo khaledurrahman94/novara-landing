@@ -6,6 +6,7 @@ const img = (name: string, alt: string, width: number, height: number) => featur
 export const jobCreationAndManagement: FeaturePageContent = {
   seo: {
     title: 'Job Management Software for Recruitment | Novara',
+    keyword: 'Job Management Software',
     description:
       'Create and publish job posts, build a hiring funnel for every role and manage your whole hiring pipeline in one place with Novara job management software.',
   },
