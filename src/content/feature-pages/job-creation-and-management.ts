@@ -1,7 +1,7 @@
 import type { FeaturePageContent } from './types';
 import { DEMO_HREF, featureShot } from './shared';
 
-const img = (name: string, alt: string, width: number, height: number) => featureShot('job-creation-and-management', name, alt, width, height, 'png');
+const img = (name: string, alt: string, width: number, height: number) => featureShot('job-management-software', name, alt, width, height, 'png');
 
 export const jobCreationAndManagement: FeaturePageContent = {
   seo: {

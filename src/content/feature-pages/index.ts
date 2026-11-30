@@ -12,7 +12,7 @@ import { teamSecurityAndPlatform } from './team-security-and-platform';
 export type { FeaturePageContent } from './types';
 
 export const featurePages: Partial<Record<string, FeaturePageContent>> = {
-  'job-creation-and-management': jobCreationAndManagement,
+  'job-management-software': jobCreationAndManagement,
   'ai-resume-screening': aiResumeScreening,
   'ai-interview-and-evaluation': aiInterviewAndEvaluation,
   'anti-cheat-monitoring': antiCheatMonitoring,
