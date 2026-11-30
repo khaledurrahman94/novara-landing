@@ -14,9 +14,10 @@ export const ONBOARDING_HREF = 'https://app.novara.com.my/onboarding';
 
 export const home = {
   seo: {
-    title: 'Novara: try AI resume screening and AI interviews',
+    title: 'AI Recruiting Software to Automate Your Hiring',
     description:
-      'Re-rank resumes, try to cheat an AI interview and make the shortlist call yourself. Novara shows your hiring team the evidence. Request a demo.',
+      'AI recruiting software built for HR teams. Automate candidate sourcing, resume screening, and interview scheduling in one platform. Get started today.',
+    keywords: 'ai recruiting software, ai recruitment platform',
   },
   nav: {
     label: 'Primary',
@@ -35,9 +36,9 @@ export const home = {
     /** Rendered when `live`. Later items (Platform, Features, Solutions, ROI Calculator, Resources) join this list when their pages exist. */
     links: [
       { label: 'Home', href: '/', live: true },
-      { label: 'Contact us', href: '/contact', live: true },
-      { label: 'About us', href: '/about', live: true },
-      { label: 'Pricing', href: '/pricing', live: true },
+      { label: 'Contact us', href: '/contact/', live: true },
+      { label: 'About us', href: '/about/', live: true },
+      { label: 'Pricing', href: '/pricing/', live: true },
     ],
   },
   form: {
@@ -336,24 +337,24 @@ export const home = {
       {
         label: 'Product',
         links: [
-          { label: 'ATS', href: '/ats', live: false },
-          { label: 'AI interview', href: '/ai-interview', live: false },
-          { label: 'Features', href: '/features', live: false },
-          { label: 'Solutions', href: '/solutions', live: false },
-          { label: 'ROI Calculator', href: '/roi-calculator', live: false },
-          { label: 'Integration', href: '/integrations', live: false },
+          { label: 'ATS', href: '/ats/', live: false },
+          { label: 'AI interview', href: '/ai-interview/', live: false },
+          { label: 'Features', href: '/features/', live: false },
+          { label: 'Solutions', href: '/solutions/', live: false },
+          { label: 'ROI Calculator', href: '/roi-calculator/', live: false },
+          { label: 'Integration', href: '/integrations/', live: false },
         ],
       },
       {
         label: 'Company',
         links: [
           { label: 'Home', href: '/', live: true },
-          { label: 'Contact us', href: '/contact', live: true },
-          { label: 'About us', href: '/about', live: true },
-          { label: 'Pricing', href: '/pricing', live: true },
-          { label: 'Terms and policies', href: '/terms-policies', live: true },
-          { label: 'Resources', href: '/resources', live: false },
-          { label: 'Security', href: '/security', live: false },
+          { label: 'Contact us', href: '/contact/', live: true },
+          { label: 'About us', href: '/about/', live: true },
+          { label: 'Pricing', href: '/pricing/', live: true },
+          { label: 'Terms and policies', href: '/terms-policies/', live: true },
+          { label: 'Resources', href: '/resources/', live: false },
+          { label: 'Security', href: '/security/', live: false },
         ],
       },
     ],

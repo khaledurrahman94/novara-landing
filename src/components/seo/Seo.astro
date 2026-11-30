@@ -19,8 +19,10 @@ interface Props {
   breadcrumbs?: Crumb[];
   /** No canonical or og:url (the 404 page, which has no address of its own). */
   noCanonical?: boolean;
+  /** A complete JSON-LD document that replaces the default graph (the home page, src/lib/home-schema.ts). */
+  jsonLd?: Record<string, unknown>;
 }
-const { meta, settings, pageTitle, forceNoindex = false, schemas = [], breadcrumbs = [], noCanonical = false } = Astro.props;
+const { meta, settings, pageTitle, forceNoindex = false, schemas = [], breadcrumbs = [], noCanonical = false, jsonLd: jsonLdOverride } = Astro.props;
 
 const seo = resolveSeo({
   meta,
@@ -40,7 +42,7 @@ const trail: Crumb[] = [
 ];
 const { '@context': _ctx, ...structured } = (meta.structuredData ?? {}) as Record<string, unknown>;
 
-const jsonLd = {
+const jsonLd = jsonLdOverride ?? {
   '@context': 'https://schema.org',
   '@graph': [
     { '@type': 'Organization', '@id': 'https://vivasoftltd.com/#org', name: 'Vivasoft', url: 'https://vivasoftltd.com', logo: abs('/brand/viva-logo.png') },
@@ -58,9 +60,10 @@ const jsonLdText = JSON.stringify(jsonLd).replace(/</g, '\\u003c');
 ---
 <title>{seo.title}</title>
 <meta name="description" content={seo.description} />
+{meta.keywords && <meta name="keywords" content={meta.keywords} />}
 {!noCanonical && <link rel="canonical" href={seo.canonical} />}
 <meta name="theme-color" content="#F9FAFB" />
-{seo.robots && <meta name="robots" content={seo.robots} />}
+<meta name="robots" content={seo.robots ?? 'index, follow'} />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content={settings.siteName} />
 <meta property="og:title" content={seo.og.title} />
