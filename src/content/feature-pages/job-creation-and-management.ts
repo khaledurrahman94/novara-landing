@@ -1,7 +1,7 @@
 import type { FeaturePageContent } from './types';
 import { DEMO_HREF, featureShot } from './shared';
 
-const img = (name: string, alt: string, height: number) => featureShot('job-creation-and-management', name, alt, 1600, height);
+const img = (name: string, alt: string, width: number, height: number) => featureShot('job-creation-and-management', name, alt, width, height, 'png');
 
 export const jobCreationAndManagement: FeaturePageContent = {
   seo: {
@@ -13,7 +13,7 @@ export const jobCreationAndManagement: FeaturePageContent = {
     title: 'Job Management Software for Recruitment',
     text: 'Create and publish job posts with the built-in job management software in Novara. Novara AI recruitment platform gives your hiring team a clear view of open positions and candidate progress. Manage the entire hiring pipeline without switching between tools.',
     ctas: [{ label: 'Explore Features', href: '#create-job-post' }],
-    visual: img('jobs-list', 'Novara Jobs page listing total, active, draft and expired jobs with applicants, shortlist and status for each role', 832),
+    visual: img('job-management-dashboard', 'Job Management Dashboard', 1359, 940),
   },
   groups: [
     {
@@ -26,14 +26,14 @@ export const jobCreationAndManagement: FeaturePageContent = {
           title: 'Add Job Details and Requirements for AI Resume Screening',
           text: "Enter the job title and job description along with the location and employment type. Job posting software allows you to define the key competencies, and include screening questions in the application form. These requirements are used to match up AI resume screening and the relevance of each candidate's resume to the job.",
           side: 'left',
-          visual: img('add-job-details', 'Step 1 of posting a job: the Add job details form with job title, job type, workplace, location, experience, deadline and salary', 825),
+          visual: img('create-job-post', 'Create Job Post', 2248, 1146),
         },
         {
           eyebrow: 'Step 02',
           title: 'Build a Custom Hiring Funnel and Pipeline for Every Job',
           text: 'Create a hiring funnel for every specific job requirement or choose from a hiring funnel template. The hiring workflow software allows you to specify hiring stages and configure recruiting automation within the workflow. This simplifies hiring pipeline management and helps recruiters and hiring managers follow the same evaluation process.',
           side: 'right',
-          visual: img('hiring-funnel', 'Step 2 of posting a job: the hiring funnel with AI interview settings, qualification criteria and interview access mode', 761),
+          visual: img('hiring-funnel', 'Hiring Funnel', 2174, 1574),
         },
         {
           eyebrow: 'Step 03',
@@ -44,7 +44,7 @@ export const jobCreationAndManagement: FeaturePageContent = {
             { label: 'Book Demo', href: DEMO_HREF, variant: 'secondary' },
           ],
           side: 'left',
-          visual: img('review-and-publish', 'Step 3 of posting a job: a summary of every field beside a preview of the post as candidates will see it', 749),
+          visual: img('review-and-publish-job', 'Review and Publish Job', 1613, 914),
         },
       ],
     },
