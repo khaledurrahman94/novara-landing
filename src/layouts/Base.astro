@@ -23,6 +23,8 @@ interface Props {
   /** Code-owned pages (R&D routes, labs): plain title and description, no CMS. */
   title?: string;
   description?: string;
+  /** Code-owned pages: rendered as `<meta name="keywords">`. CMS pages use `seo.meta.keywords` in the SEO panel only. */
+  keywords?: string;
   noindex?: boolean;
   fluid?: boolean;
 }
@@ -36,6 +38,7 @@ const {
   jsonLd,
   title = 'Novara | AI hiring platform',
   description = 'Novara is an AI hiring platform by Vivasoft that helps teams hire smarter and faster.',
+  keywords,
   noindex = false,
   fluid = false,
 } = Astro.props;
