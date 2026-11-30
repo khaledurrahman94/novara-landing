@@ -12,8 +12,8 @@ export const featureCopy = {
   },
 };
 
-export const featureShot = (slug: string, name: string, alt: string, width: number, height: number): Shot => ({
-  src: `/features/${slug}/${name}.webp`,
+export const featureShot = (slug: string, name: string, alt: string, width: number, height: number, ext: 'webp' | 'png' = 'webp'): Shot => ({
+  src: `/features/${slug}/${name}.${ext}`,
   alt,
   width,
   height,

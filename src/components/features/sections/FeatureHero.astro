@@ -1,8 +1,8 @@
 ---
 import type { FeaturePageContent } from '../../../content/feature-pages/types';
 import CtaGroup from '../ui/CtaGroup.astro';
+import PointList from '../ui/PointList.astro';
 import ShotPlate from '../ui/ShotPlate.astro';
-import { bleed } from '../ui/bleed';
 import { type } from '../ui/typography';
 
 interface Props {
@@ -15,8 +15,14 @@ const { hero } = Astro.props;
     <div class="flex flex-col gap-6 max-lg:mx-auto max-lg:max-w-[38rem] max-lg:items-center max-lg:text-center max-sm:items-start max-sm:text-left">
       <h1 id="feature-title" class={type.h1}>{hero.title}</h1>
       <p class={type.lead}>{hero.text}</p>
+      {hero.points && <PointList points={hero.points} />}
       <CtaGroup ctas={hero.ctas} stackOnPhone class="pt-2 max-lg:justify-center" />
     </div>
-    <ShotPlate shot={hero.visual} priority class={bleed.right} />
+    <ShotPlate
+      shot={hero.visual}
+      max={765}
+      priority
+      class="lg:-mr-[max(0px,min(4.5rem,calc((100vw-min(100vw,75rem))/2+0.5rem)))] lg:*:mr-0"
+    />
   </div>
 </section>
