@@ -38,10 +38,11 @@ const breadcrumbs = [{ name: blog.post.crumbs.blog, path: '/blog' }];
     <div class="mx-auto grid w-full max-w-[75rem] grid-cols-1 gap-8 border-x border-border-secondary px-5 pb-14 pt-8 sm:px-8 md:px-12 md:pb-20 md:pt-12 lg:grid-cols-[18rem_minmax(0,1fr)] lg:gap-14 lg:pb-24 lg:pt-16">
       <aside class="flex min-w-0 flex-col gap-5 lg:sticky lg:top-[calc(var(--nav-h,4rem)+1.5rem)] lg:self-start">
         {toc.length > 0 && <PostToc entries={toc} />}
-        <PostCta />
+        <PostCta class="hidden lg:block" />
       </aside>
       <article class="min-w-0 max-w-[48rem] border-t border-border-secondary pt-7 md:pt-10" aria-labelledby="post-title">
         <PostBody blocks={blocks} />
+        <PostCta id="post-report-mobile" class="mt-10 lg:hidden" />
       </article>
     </div>
   </section>
