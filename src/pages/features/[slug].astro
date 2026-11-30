@@ -14,6 +14,6 @@ export const getStaticPaths = (() =>
 
 const { slug, page } = Astro.props;
 ---
-<Page title={page.seo.title} description={page.seo.description} currentFeature={slug}>
+<Page title={page.seo.title} description={page.seo.description} {...(page.seo.keyword ? { keywords: page.seo.keyword } : {})} currentFeature={slug}>
   <FeaturePage {page} />
 </Page>

@@ -21,6 +21,8 @@ interface Props {
   /** Code-owned pages (R&D routes, labs): plain title and description, no CMS. */
   title?: string;
   description?: string;
+  /** Code-owned pages: rendered as `<meta name="keywords">`. CMS pages use `seo.meta.keywords` in the SEO panel only. */
+  keywords?: string;
   noindex?: boolean;
   fluid?: boolean;
 }
@@ -33,6 +35,7 @@ const {
   noCanonical = false,
   title = 'Novara | AI hiring platform',
   description = 'Novara is an AI hiring platform by Vivasoft that helps teams hire smarter and faster.',
+  keywords,
   noindex = false,
   fluid = false,
 } = Astro.props;
@@ -46,6 +49,7 @@ const meta: SeoMeta = seo ?? { metaTitle: title, metaDescription: description, i
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/brand/novara-mark.svg" />
+    {keywords && <meta name="keywords" content={keywords} />}
     <Seo {meta} {settings} forceNoindex={forceNoindex || (!seo && noindex)} noCanonical={noCanonical || forceNoindex} {...(pageTitle ? { pageTitle } : {})} {...(schemas ? { schemas } : {})} {...(breadcrumbs ? { breadcrumbs } : {})} />
   </head>
   <body class="bg-bg text-text-primary font-sans">
