@@ -13,7 +13,7 @@ export const featurePath = (slug: string): string => `${FEATURES_BASE}/${slug}`;
 
 export const features: Feature[] = [
   { slug: 'job-management-software', name: 'Job Creation and Management', summary: 'Create, publish and manage job openings in one place.', icon: 'briefcase', live: true },
-  { slug: 'ai-resume-screening', name: 'AI Resume Screening', summary: 'Score and shortlist every applicant against the role.', icon: 'file', live: false },
+  { slug: 'ai-resume-screening-software', name: 'AI Resume Screening', summary: 'Score and shortlist every applicant against the role.', icon: 'file', live: true },
   { slug: 'ai-interview-and-evaluation', name: 'AI Interview and Evaluation', summary: 'Run AI interviews and get structured, rubric-based scores.', icon: 'mic', live: false },
   { slug: 'anti-cheat-monitoring', name: 'Anti-Cheat Monitoring', summary: 'Flag tab switches, focus loss and other integrity events.', icon: 'shield', live: false },
   { slug: 'interview-dashboard', name: 'Interview Dashboard', summary: 'Review recordings, scores and reports side by side.', icon: 'grid', live: false },

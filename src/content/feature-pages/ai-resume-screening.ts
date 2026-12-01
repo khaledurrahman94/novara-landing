@@ -2,15 +2,16 @@ import type { FeaturePageContent } from './types';
 import { DEMO_HREF, demoAndExplore, featureShot } from './shared';
 
 const img = (name: string, alt: string, width: number, height: number, ext: 'webp' | 'png' = 'webp') =>
-  featureShot('ai-resume-screening', name, alt, width, height, ext);
+  featureShot('ai-resume-screening-software', name, alt, width, height, ext);
 const explore = '#how-it-works';
 const keyElements = 'The Key Elements Novara Highlights:';
 
 export const aiResumeScreening: FeaturePageContent = {
   seo: {
-    title: 'AI Resume Screening Software | Novara',
+    title: 'AI Resume Screening Software for Recruiters | Novara',
+    keyword: 'AI Resume Screening Software',
     description:
-      'Parse resumes automatically, match candidates against job requirements and rank every applicant with explainable AI Job Fit Scores in Novara.',
+      'Simplify candidate shortlisting with AI resume screening software. Automate CV reviews, match skills to job requirements and identify top candidates faster.',
   },
   hero: {
     title: 'AI Resume Screening Software to Identify Best-Fit Candidates',

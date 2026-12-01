@@ -13,7 +13,7 @@ export type { FeaturePageContent } from './types';
 
 export const featurePages: Partial<Record<string, FeaturePageContent>> = {
   'job-management-software': jobCreationAndManagement,
-  'ai-resume-screening': aiResumeScreening,
+  'ai-resume-screening-software': aiResumeScreening,
   'ai-interview-and-evaluation': aiInterviewAndEvaluation,
   'anti-cheat-monitoring': antiCheatMonitoring,
   'interview-dashboard': interviewDashboard,
