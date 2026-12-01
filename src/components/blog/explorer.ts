@@ -1,11 +1,11 @@
 /**
- * Blog explorer in the browser: category, search, sort, popular tags and numbered pagination over the cards the
- * server rendered. All rules come from src/lib/blog.ts; this file only reads and writes the DOM.
+ * Blog explorer in the browser: category, search and numbered pagination over the cards the server rendered.
+ * All rules come from src/lib/blog.ts; this file only reads and writes the DOM.
  */
 import { blog } from '../../content/blog';
-import { DEFAULT_QUERY, isFiltering, pageItems, paginate, showsFeatured, sortPosts, type BlogQuery, type BlogSort } from '../../lib/blog';
+import { DEFAULT_QUERY, isFiltering, pageItems, paginate, showsFeatured, sortPosts, type BlogQuery } from '../../lib/blog';
 
-interface Card { el: HTMLElement; featured: boolean; category: string; date: string; popularity: number; search: string }
+interface Card { el: HTMLElement; featured: boolean; category: string; date: string; search: string }
 
 export function initBlogExplorer(root: HTMLElement): void {
   const list = root.querySelector<HTMLElement>('[data-blog-list]');
@@ -25,11 +25,9 @@ export function initBlogExplorer(root: HTMLElement): void {
     featured: el.dataset.featured !== undefined,
     category: el.dataset.category ?? '',
     date: el.dataset.date ?? '',
-    popularity: Number(el.dataset.popularity) || 0,
     search: el.dataset.search ?? '',
   }));
   const catButtons = [...root.querySelectorAll<HTMLButtonElement>('[data-blog-cat]')];
-  const sortButtons = [...root.querySelectorAll<HTMLButtonElement>('[data-blog-sort]')];
 
   const query: BlogQuery = { ...DEFAULT_QUERY };
   let page = 1;
@@ -42,7 +40,7 @@ export function initBlogExplorer(root: HTMLElement): void {
     const q = query.search.trim().toLowerCase();
     const matches = cards.filter((c) => (!query.category || c.category === query.category) && (!q || c.search.includes(q)));
     const withFeatured = showsFeatured(query, 1);
-    const pool = sortPosts(withFeatured ? matches.filter((c) => !c.featured) : matches, query.sort);
+    const pool = sortPosts(withFeatured ? matches.filter((c) => !c.featured) : matches);
     const paged = paginate(pool, page, size);
     page = paged.page;
     const showFeature = showsFeatured(query, page);
@@ -65,7 +63,7 @@ export function initBlogExplorer(root: HTMLElement): void {
     const n = matches.length;
     const what = isFiltering(query)
       ? `${n} article${n === 1 ? '' : 's'}${query.category ? ` in ${query.category}` : ''}${q ? ` for “${query.search.trim()}”` : ''}`
-      : query.sort === 'popular' ? copy.popular : copy.latest;
+      : copy.latest;
     status!.textContent = paged.pages > 1 ? `${what} · ${copy.pagination.page} ${paged.page} of ${paged.pages}` : what;
     if (scroll) root.closest('section')?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
   }
@@ -103,15 +101,6 @@ export function initBlogExplorer(root: HTMLElement): void {
   catButtons.forEach((b) => b.addEventListener('click', () => {
     pressed(catButtons, (x) => x === b);
     update({ category: b.dataset.blogCat ?? '' });
-  }));
-  sortButtons.forEach((b) => b.addEventListener('click', () => {
-    pressed(sortButtons, (x) => x === b);
-    update({ sort: (b.dataset.blogSort as BlogSort) ?? 'latest' });
-  }));
-  root.querySelectorAll<HTMLButtonElement>('[data-blog-tag]').forEach((b) => b.addEventListener('click', () => {
-    search!.value = b.dataset.blogTag ?? '';
-    pressed(catButtons, (x) => x.dataset.blogCat === '');
-    update({ search: search!.value, category: '' });
   }));
   let t: number | undefined;
   search.addEventListener('input', () => {

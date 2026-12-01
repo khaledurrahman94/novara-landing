@@ -1,6 +1,5 @@
 import type { PostBlock } from '../lib/blog';
 import { whatIsAiInRecruitment } from './articles/what-is-ai-in-recruitment';
-import { whatIsRecruitmentSoftware } from './articles/what-is-recruitment-software';
 
 /**
  * PENDING CMS: article bodies keyed by post slug, one file per article in ./articles. In Strapi these become the
@@ -10,5 +9,4 @@ import { whatIsRecruitmentSoftware } from './articles/what-is-recruitment-softwa
  */
 export const blogArticles: Record<string, PostBlock[]> = {
   'what-is-ai-in-recruitment': whatIsAiInRecruitment,
-  'what-is-recruitment-software': whatIsRecruitmentSoftware,
 };

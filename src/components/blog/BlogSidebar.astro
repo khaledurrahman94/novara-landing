@@ -3,9 +3,9 @@ import Icon from '../shared/ui/Icon.astro';
 import { blog } from '../../content/blog';
 import { countBy, type BlogPost } from '../../lib/blog';
 /**
- * Filters for the blog explorer. Desktop (lg+): a sticky white panel with search, sort, categories, popular tags and
- * a subscribe card. Tablet and phone: the Vivasoft pattern, search then wrapping category pills; sort, tags and the
- * subscribe card hide. One DOM for every size, so state never forks.
+ * Filters for the blog explorer. Desktop (lg+): a sticky white panel with search, categories and a subscribe card.
+ * Tablet and phone: the Vivasoft pattern, search then wrapping category pills; the subscribe card hides.
+ * One DOM for every size, so state never forks.
  */
 interface Props { posts: BlogPost[] }
 const { posts } = Astro.props;
@@ -26,11 +26,6 @@ const cats = [{ key: '', label: index.all }, ...categories.map((c) => ({ key: c,
       />
     </label>
 
-    <div role="group" aria-label={index.sortLabel} class="hidden grid-cols-2 gap-1 rounded-md bg-bg-tertiary p-1 text-[0.8125rem] font-medium lg:grid">
-      <button type="button" data-blog-sort="latest" aria-pressed="true" class="blog-seg">{index.sort.latest}</button>
-      <button type="button" data-blog-sort="popular" aria-pressed="false" class="blog-seg">{index.sort.popular}</button>
-    </div>
-
     <div role="group" aria-labelledby="blog-cats-label">
       <p id="blog-cats-label" class="blog-cats-label m-0">{index.categoriesLabel}</p>
       <div class="blog-cats">
@@ -40,15 +35,6 @@ const cats = [{ key: '', label: index.all }, ...categories.map((c) => ({ key: c,
             <span class="blog-cat-label">{c.label}</span>
             <span class="blog-cat-count font-ui">{countBy(posts, c.key)}</span>
           </button>
-        ))}
-      </div>
-    </div>
-
-    <div class="hidden border-t border-border-secondary pt-4 lg:block">
-      <p class="m-0 mb-2.5 text-[0.8125rem] font-semibold">{index.tagsLabel}</p>
-      <div class="flex flex-wrap gap-1.5">
-        {index.tags.map((t) => (
-          <button type="button" data-blog-tag={t} class="blog-tag">#{t}</button>
         ))}
       </div>
     </div>

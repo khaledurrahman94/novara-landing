@@ -29,6 +29,7 @@ export function postSeoMeta(post: BlogPost): SeoMeta {
     metaDescription: post.excerpt,
     ...(post.title.length <= 40 ? { breadcrumbLabel: post.title } : {}),
     ...(post.image ? { ogImage: imageMedia(post.image) } : {}),
+    ...(post.keywords ? { keywords: post.keywords } : {}),
   });
 }
 

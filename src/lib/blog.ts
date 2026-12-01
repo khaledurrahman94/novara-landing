@@ -63,6 +63,8 @@ export interface BlogPost {
   title: string;
   /** `<title>` when it should differ from the H1 (max 70 characters). */
   seoTitle?: string;
+  /** Meta keywords tag (comma-separated). Most search engines ignore it; set it only if marketing asks for it. */
+  keywords?: string;
   /** Card summary and meta description (50–170 characters). */
   excerpt: string;
   category: BlogCategory;
@@ -75,8 +77,6 @@ export interface BlogPost {
   /** Feature image: post header, card thumbnail and social share image. */
   image?: BlogImage;
   featured?: boolean;
-  /** Higher reads first under "Most read". */
-  popularity?: number;
   tags?: string[];
   /** Article body. PENDING CMS: posts without one render their excerpt and a short note. */
   body?: PostBlock[];
@@ -185,15 +185,12 @@ export function readingMinutes(blocks: readonly PostBlock[]): number {
 export const faqItems = (blocks: readonly PostBlock[] = []): FaqItem[] =>
   blocks.flatMap((b) => (b.type === 'faq' ? b.items : [])).map((i) => ({ question: i.question, answer: plainText(i.answer) }));
 
-export type BlogSort = 'latest' | 'popular';
-
 export interface BlogQuery {
   category: string;
   search: string;
-  sort: BlogSort;
 }
 
-export const DEFAULT_QUERY: BlogQuery = { category: '', search: '', sort: 'latest' };
+export const DEFAULT_QUERY: BlogQuery = { category: '', search: '' };
 
 export const postHref = (slug: string): string => `/blog/${slug}`;
 
@@ -207,14 +204,12 @@ export const searchText = (p: BlogPost): string =>
 
 export const isFiltering = (q: BlogQuery): boolean => q.category !== '' || q.search.trim() !== '';
 
-/** The featured card shows only on the default view: no filter, newest first. */
-export const showsFeatured = (q: BlogQuery, page: number): boolean => !isFiltering(q) && q.sort === 'latest' && page === 1;
+/** The featured card shows only on the default view: no filter. */
+export const showsFeatured = (q: BlogQuery, page: number): boolean => !isFiltering(q) && page === 1;
 
-export function sortPosts<T extends Pick<BlogPost, 'date' | 'popularity'>>(posts: readonly T[], sort: BlogSort): T[] {
-  const list = [...posts];
-  return sort === 'popular'
-    ? list.sort((a, b) => (b.popularity ?? 0) - (a.popularity ?? 0))
-    : list.sort((a, b) => b.date.localeCompare(a.date));
+/** Posts newest first. */
+export function sortPosts<T extends Pick<BlogPost, 'date'>>(posts: readonly T[]): T[] {
+  return [...posts].sort((a, b) => b.date.localeCompare(a.date));
 }
 
 export interface Paged<T> {

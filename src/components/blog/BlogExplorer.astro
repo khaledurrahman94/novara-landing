@@ -14,7 +14,7 @@ const { posts } = Astro.props;
 const { index } = blog;
 const size = index.pageSize;
 const featured = posts.find((p) => p.featured);
-const rest = sortPosts(posts.filter((p) => p !== featured), 'latest');
+const rest = sortPosts(posts.filter((p) => p !== featured));
 const first = paginate(rest, 1, size);
 ---
 <section id="articles" aria-labelledby="articles-title" class="relative scroll-mt-16 border-t border-border-secondary bg-bg">
