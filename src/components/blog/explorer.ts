@@ -30,7 +30,8 @@ export function initBlogExplorer(root: HTMLElement): void {
   const catButtons = [...root.querySelectorAll<HTMLButtonElement>('[data-blog-cat]')];
 
   const query: BlogQuery = { ...DEFAULT_QUERY };
-  let page = 1;
+  /** The real page this route rendered (1 for /blog, N for /blog/page/N); filtering always restarts at 1. */
+  let page = Number(root.dataset.page) || 1;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   const pressed = (buttons: HTMLButtonElement[], match: (b: HTMLButtonElement) => boolean): void =>
@@ -59,7 +60,9 @@ export function initBlogExplorer(root: HTMLElement): void {
     });
 
     empty!.hidden = matches.length > 0;
-    renderPager(paged.page, paged.pages);
+    const filtering = isFiltering(query);
+    pager!.hidden = !filtering || paged.pages <= 1;
+    if (filtering) renderPager(paged.page, paged.pages);
     const n = matches.length;
     const what = isFiltering(query)
       ? `${n} article${n === 1 ? '' : 's'}${query.category ? ` in ${query.category}` : ''}${q ? ` for “${query.search.trim()}”` : ''}`

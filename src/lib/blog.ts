@@ -194,6 +194,9 @@ export const DEFAULT_QUERY: BlogQuery = { category: '', search: '' };
 
 export const postHref = (slug: string): string => `/blog/${slug}`;
 
+/** Hub pagination URL: page 1 is /blog itself, later pages are real static routes. */
+export const blogPageHref = (page: number): string => (page <= 1 ? '/blog' : `/blog/page/${page}`);
+
 /** Short date for cards: 12 Nov 2026. */
 export const formatDate = (iso: string): string =>
   new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
