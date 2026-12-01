@@ -5,6 +5,10 @@
  */
 import { z } from 'astro/zod';
 import { company } from '../content/company';
+import { blog } from '../content/blog';
+import { blogPosts } from '../data/blog-posts';
+import { bodyImages, bodyLinks, imageAlt, postHref } from './blog';
+import { postSeoMeta } from './blog-seo';
 import { home } from '../content/home';
 import { featurePath, features } from '../content/features';
 import { featurePages } from '../content/feature-pages';
@@ -80,7 +84,7 @@ const homeProvider: PageProvider = {
   pages: () => [{ type: 'home', path: HOME_PATH, route: 'code', where: 'home', seo: homeSeoMeta(), images: [], links: homeLiveLinks() }],
 };
 
-/** Code-owned content pages (About, Contact, Pricing, Terms and policies): copy in src/content/company.ts and legal.ts. */
+/** Code-owned content pages (About, Contact, Pricing, Terms and policies, Blog): copy in src/content/company.ts and legal.ts. */
 const companyProvider: PageProvider = {
   type: 'company',
   pages: () =>
@@ -89,6 +93,7 @@ const companyProvider: PageProvider = {
       { path: '/contact', label: 'Contact', seo: company.contact.seo },
       { path: '/pricing', label: 'Pricing', seo: company.pricing.seo },
       { path: '/terms-policies', label: 'Terms and policies', seo: legal.seo },
+      { path: '/blog', label: 'Blog', seo: blog.seo },
     ].map((p) => ({
       type: 'company',
       path: p.path,
@@ -128,7 +133,28 @@ const fixturePagesProvider: PageProvider = {
   pages: (data) => data.fixturePages,
 };
 
-export const pageProviders: PageProvider[] = [homeProvider, companyProvider, featuresProvider, fixturePagesProvider];
+/** Blog posts (/blog/[slug]). PENDING CMS: placeholder posts in src/data/blog-posts.ts. */
+const blogProvider: PageProvider = {
+  type: 'post',
+  pages: () =>
+    blogPosts.map((p) => ({
+      type: 'post',
+      path: postHref(p.slug),
+      slug: p.slug,
+      route: 'code' as const,
+      where: `post "${p.slug}"`,
+      title: p.title,
+      seo: postSeoMeta(p),
+      updatedAt: p.updated ?? p.date,
+      images: [
+        ...(p.image ? [{ url: p.image.src, alt: imageAlt(p.image), field: 'image' }] : []),
+        ...bodyImages(p.body).map((i) => ({ url: i.src, alt: i.alt, field: 'body' })),
+      ],
+      links: bodyLinks(p.body),
+    })),
+};
+
+export const pageProviders: PageProvider[] = [homeProvider, companyProvider, featuresProvider, blogProvider, fixturePagesProvider];
 
 // ---- fixture page parsing -------------------------------------------------------------------
 

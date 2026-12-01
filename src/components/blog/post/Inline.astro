@@ -1,0 +1,13 @@
+---
+import { inlineParts, linkAttrs } from '../../../lib/blog';
+/**
+ * Renders body text with **bold** and [label](url) links. Link behaviour comes from `linkAttrs`: external links open
+ * in a new tab, `{newtab}` forces it for internal ones, `{nofollow}` adds rel="nofollow"; everything else is dofollow.
+ */
+interface Props { text: string }
+const { text } = Astro.props;
+---
+{inlineParts(text).map((p) =>
+  p.kind === 'bold' ? <strong>{p.text}</strong>
+  : p.kind === 'link' ? <a href={p.href} {...linkAttrs(p.href, p.flags)}>{p.text}</a>
+  : p.text)}

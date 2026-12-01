@@ -1,0 +1,18 @@
+---
+import Inline from '../Inline.astro';
+import type { FaqItem } from '../../../../lib/blog';
+/** FAQ as native <details> rows (works without JS), styled like the home page FAQ. FAQPage JSON-LD: lib/blog-seo.ts. */
+interface Props { items: FaqItem[] }
+const { items } = Astro.props;
+---
+<div class="post-block post-faq">
+  {items.map((it) => (
+    <details>
+      <summary>
+        <svg class="post-faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14" /><path class="post-faq-v" d="M12 5v14" /></svg>
+        <span>{it.question}</span>
+      </summary>
+      <p><Inline text={it.answer} /></p>
+    </details>
+  ))}
+</div>

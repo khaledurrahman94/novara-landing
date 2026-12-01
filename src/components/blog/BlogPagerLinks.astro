@@ -1,0 +1,43 @@
+---
+import Icon from '../shared/ui/Icon.astro';
+import { blog } from '../../content/blog';
+import { blogPageHref, pageItems } from '../../lib/blog';
+/**
+ * Real paginated navigation for the default, unfiltered view: plain <a> links to /blog and /blog/page/N, so
+ * every post is reachable by crawlers and works with no JS. explorer.ts hides this once a filter or search is
+ * active and shows BlogPagination's in-place JS pager instead, since a filtered result set has no page of its
+ * own to link to.
+ */
+interface Props { page: number; pages: number }
+const { page, pages } = Astro.props;
+const { pagination } = blog.index;
+const href = (n: number) => `${blogPageHref(n)}#articles`;
+const nav = 'blog-page-nav inline-flex h-11 items-center justify-center gap-2 rounded-md border border-border-primary bg-white px-3 text-[0.9375rem] font-medium text-text-secondary no-underline shadow-xs sm:px-4';
+---
+<nav data-blog-pager-links aria-label={pagination.label} hidden={pages <= 1} class="mt-10 border-t border-border-secondary pt-8">
+  <div class="flex items-center justify-center gap-1 sm:gap-2">
+    {page <= 1 ? (
+      <span aria-disabled="true" class={`${nav} sm:mr-3 opacity-45`}>
+        <Icon name="arrow-left" size={16} /><span class="sr-only sm:not-sr-only">{pagination.previous}</span>
+      </span>
+    ) : (
+      <a href={href(page - 1)} rel="prev" class={`${nav} sm:mr-3`}>
+        <Icon name="arrow-left" size={16} class="blog-arr-l" /><span class="sr-only sm:not-sr-only">{pagination.previous}</span>
+      </a>
+    )}
+    <ol class="m-0 flex list-none items-center gap-0.5 p-0 sm:gap-1">
+      {pageItems(page, pages).map((n) => n === 0
+        ? <li aria-hidden="true" class="blog-gap">…</li>
+        : <li><a href={href(n)} class="blog-page inline-flex items-center justify-center no-underline" aria-current={n === page ? 'page' : undefined} aria-label={`${pagination.page} ${n}`}>{n}</a></li>)}
+    </ol>
+    {page >= pages ? (
+      <span aria-disabled="true" class={`${nav} sm:ml-3 opacity-45`}>
+        <span class="sr-only sm:not-sr-only">{pagination.next}</span><Icon name="arrow-right" size={16} />
+      </span>
+    ) : (
+      <a href={href(page + 1)} rel="next" class={`${nav} sm:ml-3`}>
+        <span class="sr-only sm:not-sr-only">{pagination.next}</span><Icon name="arrow-right" size={16} class="blog-arr-r" />
+      </a>
+    )}
+  </div>
+</nav>

@@ -1,0 +1,21 @@
+---
+import Page from '../../layouts/Page.astro';
+import BlogHero from './BlogHero.astro';
+import BlogExplorer from './BlogExplorer.astro';
+import BlogClose from './BlogClose.astro';
+import { blog } from '../../content/blog';
+import { blogPosts } from '../../data/blog-posts';
+import './blog.css';
+/**
+ * The blog hub's page shell, shared by /blog (page 1) and /blog/page/[page].astro (page 2+), so both routes
+ * stay in lockstep. Each real page gets its own <title> so paginated pages aren't duplicate content.
+ */
+interface Props { page?: number }
+const { page = 1 } = Astro.props;
+const title = page > 1 ? `${blog.seo.title} — Page ${page}` : blog.seo.title;
+---
+<Page title={title} description={blog.seo.description}>
+  <BlogHero />
+  <BlogExplorer posts={blogPosts} page={page} />
+  <BlogClose />
+</Page>

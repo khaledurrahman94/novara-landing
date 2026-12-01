@@ -1,0 +1,12 @@
+import type { PostBlock } from '../lib/blog';
+import { whatIsAiInRecruitment } from './articles/what-is-ai-in-recruitment';
+
+/**
+ * PENDING CMS: article bodies keyed by post slug, one file per article in ./articles. In Strapi these become the
+ * post's rich-text/blocks field; the block shapes are documented in src/lib/blog.ts (`PostBlock`).
+ * Adding an article: create ./articles/<slug>.ts exporting PostBlock[], register it here, add the post to
+ * blog-posts.ts. See docs/implementation/blog-content.md.
+ */
+export const blogArticles: Record<string, PostBlock[]> = {
+  'what-is-ai-in-recruitment': whatIsAiInRecruitment,
+};
