@@ -52,6 +52,7 @@ const meta: SeoMeta = seo ?? { metaTitle: title, metaDescription: description, i
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/brand/novara-mark.svg" />
+    {keywords && <meta name="keywords" content={keywords} />}
     <Seo {meta} {settings} forceNoindex={forceNoindex || (!seo && noindex)} noCanonical={noCanonical || forceNoindex} {...(pageTitle ? { pageTitle } : {})} {...(schemas ? { schemas } : {})} {...(breadcrumbs ? { breadcrumbs } : {})} {...(jsonLd ? { jsonLd } : {})} />
     {/* Google Analytics 4, on staging and production. Only the CMS preview route sets forceNoindex, so editors are not counted. */}
     {!forceNoindex && (
