@@ -10,6 +10,8 @@ import { blogPosts } from '../data/blog-posts';
 import { bodyImages, bodyLinks, imageAlt, postHref } from './blog';
 import { postSeoMeta } from './blog-seo';
 import { home } from '../content/home';
+import { featurePath, features } from '../content/features';
+import { featurePages } from '../content/feature-pages';
 import { legal } from '../content/legal';
 import { HOME_PATH } from './home-path';
 import { error, fromZod, type Issue } from './issues';
@@ -74,7 +76,7 @@ const homeLiveLinks = (): string[] => {
     home.hero.pricing,
     ...home.footer.columns.flatMap((c): readonly { href: string; live: boolean }[] => c.links),
   ];
-  return all.filter((l) => l.live).map((l) => l.href);
+  return [...all.filter((l) => l.live).map((l) => l.href), ...features.filter((f) => f.live).map((f) => featurePath(f.slug))];
 };
 
 const homeProvider: PageProvider = {
@@ -101,6 +103,28 @@ const companyProvider: PageProvider = {
       images: [],
       links: [],
     })),
+};
+
+const featuresProvider: PageProvider = {
+  type: 'feature',
+  pages: () =>
+    features.flatMap((f) => {
+      const page = featurePages[f.slug];
+      if (!f.live || !page) return [];
+      return [
+        {
+          type: 'feature',
+          path: featurePath(f.slug),
+          slug: f.slug,
+          route: 'code' as const,
+          where: `feature "${f.slug}"`,
+          title: f.name,
+          seo: seoMetaSchema.parse({ metaTitle: page.seo.title, metaDescription: page.seo.description, breadcrumbLabel: f.name }),
+          images: [],
+          links: [],
+        },
+      ];
+    }),
 };
 
 /** Stand-in pages from `synthetic-pages.json` in a fixtures dir. Exercises the checks; never reaches the site. */
@@ -130,7 +154,7 @@ const blogProvider: PageProvider = {
     })),
 };
 
-export const pageProviders: PageProvider[] = [homeProvider, companyProvider, blogProvider, fixturePagesProvider];
+export const pageProviders: PageProvider[] = [homeProvider, companyProvider, featuresProvider, blogProvider, fixturePagesProvider];
 
 // ---- fixture page parsing -------------------------------------------------------------------
 

@@ -1,10 +1,10 @@
 ---
 /**
- * Shell for code-owned content pages (About, Contact, Terms and policies, blog): the home Nav and Footer around a
- * `<main>`. Nav links are root-relative, so they work from any page.
+ * Shell for code-owned content pages (About, Contact, Terms and policies, blog, feature pages): the home Nav and
+ * Footer around a `<main>`. Nav links are root-relative, so they work from any page.
  */
 import Base from './Base.astro';
-import Nav from '../components/home/Nav.astro';
+import Nav from '../components/shared/nav/Nav.astro';
 import Footer from '../components/home/Footer.astro';
 import '../components/home/home.css';
 import type { SeoMeta } from '../lib/schemas';
@@ -19,12 +19,25 @@ interface Props {
   pageTitle?: string;
   schemas?: Record<string, unknown>[];
   breadcrumbs?: Crumb[];
+  /** Code-owned pages: rendered as `<meta name="keywords">`. */
+  keywords?: string;
+  /** Feature pages: highlights the matching item in the Features nav menu. */
+  currentFeature?: string;
 }
-const { title, description, seo, pageTitle, schemas, breadcrumbs } = Astro.props;
+const { title, description, seo, pageTitle, schemas, breadcrumbs, keywords, currentFeature } = Astro.props;
 ---
-<Base {title} {description} fluid {...(seo ? { seo } : {})} {...(pageTitle ? { pageTitle } : {})} {...(schemas ? { schemas } : {})} {...(breadcrumbs ? { breadcrumbs } : {})}>
+<Base
+  {title}
+  {description}
+  fluid
+  {...(seo ? { seo } : {})}
+  {...(pageTitle ? { pageTitle } : {})}
+  {...(schemas ? { schemas } : {})}
+  {...(breadcrumbs ? { breadcrumbs } : {})}
+  {...(keywords ? { keywords } : {})}
+>
   <div class="home bg-white text-text-primary">
-    <Nav solid />
+    <Nav solid {currentFeature} />
     <main id="main">
       <slot />
     </main>

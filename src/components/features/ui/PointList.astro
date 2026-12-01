@@ -1,0 +1,18 @@
+---
+import Icon from '../../shared/ui/Icon.astro';
+import { type } from './typography';
+
+interface Props {
+  points: string[];
+  class?: string | undefined;
+}
+const { points, class: cls } = Astro.props;
+---
+<ul class:list={['m-0 flex list-none flex-col gap-2.5 p-0 text-left', cls]}>
+  {points.map((point) => (
+    <li class:list={['flex items-start gap-3 text-text-secondary', type.bodySize]}>
+      <span class="mt-[0.3em] grid size-5 shrink-0 place-items-center rounded-full bg-primary-50 text-primary-700 lg:size-6"><Icon name="check" size={14} /></span>
+      {point}
+    </li>
+  ))}
+</ul>

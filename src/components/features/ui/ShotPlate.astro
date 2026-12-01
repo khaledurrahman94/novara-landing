@@ -1,0 +1,30 @@
+---
+import type { Shot } from '../../../content/feature-pages/types';
+
+interface Props {
+  shot: Shot;
+  /** Largest width the image may show at, in px (the design size). */
+  max: number;
+  /** Laptop: a fixed 575 × 431 box; desktop (1536px+): 720 × 540. Never wider than the file itself; whole image visible, centred. */
+  boxed?: boolean;
+  priority?: boolean;
+  class?: string | undefined;
+}
+const { shot, max, boxed = false, priority = false, class: cls } = Astro.props;
+---
+<figure class:list={['m-0 min-w-0', cls]}>
+  <img
+    src={shot.src}
+    alt={shot.alt}
+    width={shot.width}
+    height={shot.height}
+    loading={priority ? 'eager' : 'lazy'}
+    fetchpriority={priority ? 'high' : undefined}
+    decoding="async"
+    class:list={[
+      'mx-auto block h-auto w-full max-w-(--shot-max)',
+      boxed && 'lg:h-[431px] lg:object-contain 2xl:h-[540px] 2xl:max-w-[min(720px,var(--shot-w))]',
+    ]}
+    style={`--shot-w: ${shot.width}px; --shot-max: ${Math.min(shot.width, max)}px`}
+  />
+</figure>

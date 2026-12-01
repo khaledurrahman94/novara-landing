@@ -1,0 +1,29 @@
+---
+import type { FeaturePageContent } from '../../../content/feature-pages/types';
+import Icon from '../../shared/ui/Icon.astro';
+import FeatureBand from '../ui/FeatureBand.astro';
+import SectionHeading from '../ui/SectionHeading.astro';
+
+interface Props {
+  flow: NonNullable<FeaturePageContent['flow']>;
+  tone: 'white' | 'plate';
+}
+const { flow, tone } = Astro.props;
+const headingId = `${flow.id}-title`;
+const pad = (n: number) => String(n).padStart(2, '0');
+---
+<FeatureBand id={flow.id} {tone} labelledby={headingId} class="flex flex-col gap-12 md:gap-14">
+  <SectionHeading id={headingId} title={flow.title} intro={flow.intro} />
+  <ol class="m-0 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
+    {flow.items.map((item, i) => (
+      <li class:list={['flex flex-col gap-3 rounded-xl border border-border-secondary p-7', tone === 'plate' ? 'bg-white' : 'bg-bg']}>
+        <div class="flex items-center justify-between">
+          <span class="grid size-11 place-items-center rounded-md bg-primary-50 text-primary-700"><Icon name={item.icon} size={22} /></span>
+          <span class="text-sm font-semibold tabular-nums text-primary-700">{pad(i + 1)}</span>
+        </div>
+        <h3 class="m-0 mt-3 text-lg font-semibold leading-snug tracking-[-0.01em] text-text-primary">{item.title}</h3>
+        <p class="m-0 text-[0.9375rem] leading-relaxed text-text-tertiary">{item.text}</p>
+      </li>
+    ))}
+  </ol>
+</FeatureBand>
