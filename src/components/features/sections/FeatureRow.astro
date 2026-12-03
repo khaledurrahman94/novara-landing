@@ -1,0 +1,33 @@
+---
+import type { FeatureRowContent } from '../../../content/feature-pages/types';
+import CtaGroup from '../ui/CtaGroup.astro';
+import PointList from '../ui/PointList.astro';
+import ShotPlate from '../ui/ShotPlate.astro';
+import { type } from '../ui/typography';
+
+interface Props {
+  row: FeatureRowContent;
+  level?: 2 | 3;
+}
+const { row, level = 2 } = Astro.props;
+const Heading = level === 3 ? 'h3' : 'h2';
+const visualFirst = row.side !== 'right';
+---
+<div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
+  <div class:list={['flex flex-col gap-4 lg:col-span-5', visualFirst && 'lg:order-2']}>
+    {row.badge && (
+      <span class="self-start rounded-full border border-primary-200 bg-primary-50 px-3 py-1 text-[0.8125rem] font-semibold text-primary-700">{row.badge}</span>
+    )}
+    {row.eyebrow && <p class={type.eyebrow}>{row.eyebrow}</p>}
+    <Heading class={level === 3 ? type.h3 : type.h2}>{row.title}</Heading>
+    <p class:list={[level === 3 ? type.body : type.lead, 'max-w-[32rem]']}>{row.text}</p>
+    {row.pointsTitle && row.points && <p class:list={['m-0 mt-1 font-semibold text-text-primary', type.bodySize]}>{row.pointsTitle}</p>}
+    {row.points && <PointList points={row.points} class="mt-1" />}
+    {row.ctas && <CtaGroup ctas={row.ctas} stackOnPhone class="pt-3" />}
+  </div>
+  <div class:list={['min-w-0 lg:col-span-7', visualFirst && 'lg:order-1']}>
+    <slot name="visual">
+      <ShotPlate shot={row.visual} max={575} boxed />
+    </slot>
+  </div>
+</div>
