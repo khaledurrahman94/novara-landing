@@ -14,6 +14,15 @@ type PostSeed = Omit<BlogPost, 'readMinutes' | 'body'> & { readMinutes?: number 
 
 const posts: PostSeed[] = [
   {
+    slug: 'recruitment-funnel',
+    title: 'Recruitment Funnel: Stages & Metrics Explained',
+    keywords: 'recruitment funnel',
+    excerpt: 'Learn the seven recruitment funnel stages, the metrics and formulas to track at each one, and how to find and fix the stage where candidates drop out.',
+    category: 'Hiring strategy', author: team.novara, date: '2026-12-03',
+    image: { src: '/blog/recruitment-funnel/build-an-effective-recruitment-funnel-for-better-hiring.webp', alt: 'Build an effective recruitment funnel for better hiring', width: 1920, height: 1080 },
+    cover: { icon: 'filter', label: 'Applicants per hire', value: '40' }, tags: ['recruitment funnel', 'hiring metrics'],
+  },
+  {
     slug: 'what-is-ai-in-recruitment',
     title: 'What Is AI in Recruitment?',
     seoTitle: 'AI in Recruitment: How It Works, Uses, Benefits & Risk 2026',
