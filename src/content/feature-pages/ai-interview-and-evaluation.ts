@@ -2,13 +2,14 @@ import type { Cta, FeaturePageContent } from './types';
 import { DEMO_HREF, demoAndExplore, featureShot } from './shared';
 
 const img = (name: string, alt: string, width: number, height: number, ext: 'webp' | 'png' = 'webp') =>
-  featureShot('ai-interview-and-evaluation', name, alt, width, height, ext);
+  featureShot('ai-interview-platform', name, alt, width, height, ext);
 const explore = '#why-novara';
 const rowCtas: Cta[] = demoAndExplore(explore);
 
 export const aiInterviewAndEvaluation: FeaturePageContent = {
   seo: {
     title: 'AI Interview Platform for Candidate Assessment | Novara',
+    keyword: 'AI Interview Platform',
     description:
       'Streamline your hiring process with an AI interview platform. Automate candidate interviews, evaluate responses and make faster, data-driven hiring decisions.',
   },
