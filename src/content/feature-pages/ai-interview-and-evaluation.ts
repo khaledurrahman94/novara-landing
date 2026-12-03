@@ -2,13 +2,14 @@ import type { Cta, FeaturePageContent } from './types';
 import { DEMO_HREF, demoAndExplore, featureShot } from './shared';
 
 const img = (name: string, alt: string, width: number, height: number, ext: 'webp' | 'png' = 'webp') =>
-  featureShot('ai-interview-and-evaluation', name, alt, width, height, ext);
+  featureShot('ai-interview-platform', name, alt, width, height, ext);
 const explore = '#why-novara';
 const rowCtas: Cta[] = demoAndExplore(explore);
 
 export const aiInterviewAndEvaluation: FeaturePageContent = {
   seo: {
     title: 'AI Interview Platform for Candidate Assessment | Novara',
+    keyword: 'AI Interview Platform',
     description:
       'Streamline your hiring process with an AI interview platform. Automate candidate interviews, evaluate responses and make faster, data-driven hiring decisions.',
   },
@@ -59,7 +60,7 @@ export const aiInterviewAndEvaluation: FeaturePageContent = {
           points: ["Generate interview questions directly from the job description", "Edit AI-generated questions or write your own", "Align interview questions with evaluation criteria"],
           ctas: rowCtas,
           side: 'right',
-          visual: img('interview-questions', 'AI question builder generating role-specific interview questions from the job description, with question categories and settings', 1600, 1192),
+          visual: img('interview-questions', 'AI question builder generating role-specific interview questions from the job description, with question categories and settings', 575, 431, 'png'),
         },
       ],
     },
@@ -72,7 +73,7 @@ export const aiInterviewAndEvaluation: FeaturePageContent = {
           points: ["Send interview invitations in a few clicks", "Let candidates complete interviews on their own time", "Track invitation status and interview completion"],
           ctas: rowCtas,
           side: 'left',
-          visual: img('interview-schedule', 'Interview Schedule', 1201, 1280, 'png'),
+          visual: img('interview-schedule', 'Invite candidates to complete an AI-powered interview', 577, 433, 'png'),
         },
       ],
     },
@@ -85,7 +86,7 @@ export const aiInterviewAndEvaluation: FeaturePageContent = {
           points: ["Evaluation rubrics tied to job-specific skills", "Consistent scoring criteria for every candidate", "Supporting evidence behind each interview score"],
           ctas: rowCtas,
           side: 'right',
-          visual: img('evaluation-rubrics', 'Evaluate Candidate Interview Responses with AI-Powered Rubrics', 744, 67, 'png'),
+          visual: img('evaluation-rubrics', 'Evaluate Candidate Interview Responses with AI-Powered Rubrics', 579, 435, 'png'),
         },
       ],
     },
@@ -111,7 +112,7 @@ export const aiInterviewAndEvaluation: FeaturePageContent = {
           points: ["Watch interview recordings or read response transcripts", "Review the evidence behind each interview score", "Share assessments and collaborate with the hiring team"],
           ctas: rowCtas,
           side: 'left',
-          visual: img('interview-recordings-responses', 'Review Interview Recordings and Candidate Responses Together', 951, 443, 'png'),
+          visual: img('interview-recordings-responses', 'Review Interview Recordings and Candidate Responses Together', 579, 435, 'png'),
         },
       ],
     },

@@ -14,11 +14,11 @@ export type { FeaturePageContent } from './types';
 export const featurePages: Partial<Record<string, FeaturePageContent>> = {
   'job-management-software': jobCreationAndManagement,
   'ai-resume-screening-software': aiResumeScreening,
-  'ai-interview-and-evaluation': aiInterviewAndEvaluation,
+  'ai-interview-platform': aiInterviewAndEvaluation,
   'anti-cheat-monitoring': antiCheatMonitoring,
-  'interview-dashboard': interviewDashboard,
+  'interview-scheduling-software': interviewDashboard,
   'pipeline-and-candidate-management': pipelineAndCandidateManagement,
-  'candidate-experience': candidateExperience,
+  'candidate-experience-software': candidateExperience,
   'career-page-and-branding': careerPageAndBranding,
   'team-security-and-platform': teamSecurityAndPlatform,
 };

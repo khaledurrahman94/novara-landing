@@ -1,8 +1,8 @@
 const bodySize = 'text-[min(1.125rem,18px)] leading-relaxed';
 
 export const type = {
-  h1: 'm-0 text-[min(1.875rem,30px)] font-semibold leading-[1.1] tracking-[-0.03em] text-text-primary xl:text-[min(3.125rem,50px)]',
-  h2: 'm-0 text-[min(1.75rem,28px)] font-semibold leading-[1.1] tracking-[-0.03em] text-text-primary xl:text-[min(3rem,48px)]',
+  h1: 'm-0 text-[30px] font-semibold leading-[1.1] tracking-[-0.03em] text-text-primary md:text-[50px]',
+  h2: 'm-0 text-[28px] font-semibold leading-[1.1] tracking-[-0.03em] text-text-primary md:text-[48px]',
   h3: 'm-0 text-[min(1.625rem,26px)] font-semibold leading-[1.15] tracking-[-0.02em] text-text-primary xl:text-[min(2.8125rem,45px)]',
   bodySize,
   body: `m-0 ${bodySize} text-text-secondary`,

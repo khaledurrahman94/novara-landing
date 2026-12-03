@@ -14,11 +14,11 @@ export const featurePath = (slug: string): string => `${FEATURES_BASE}/${slug}`;
 export const features: Feature[] = [
   { slug: 'job-management-software', name: 'Job Creation and Management', summary: 'Create, publish and manage job openings in one place.', icon: 'briefcase', live: true },
   { slug: 'ai-resume-screening-software', name: 'AI Resume Screening', summary: 'Score and shortlist every applicant against the role.', icon: 'file', live: true },
-  { slug: 'ai-interview-and-evaluation', name: 'AI Interview and Evaluation', summary: 'Run AI interviews and get structured, rubric-based scores.', icon: 'mic', live: false },
-  { slug: 'anti-cheat-monitoring', name: 'Anti-Cheat Monitoring', summary: 'Flag tab switches, focus loss and other integrity events.', icon: 'shield', live: false },
-  { slug: 'interview-dashboard', name: 'Interview Dashboard', summary: 'Review recordings, scores and reports side by side.', icon: 'grid', live: false },
+  { slug: 'ai-interview-platform', name: 'AI Interview and Evaluation', summary: 'Run AI interviews and get structured, rubric-based scores.', icon: 'mic', live: true },
+  { slug: 'anti-cheat-monitoring', name: 'Anti-Cheat Monitoring', summary: 'Flag tab switches, focus loss and other integrity events.', icon: 'shield', live: true },
+  { slug: 'interview-scheduling-software', name: 'Interview Scheduling', summary: 'Set time slots, let candidates book and track every interview.', icon: 'grid', live: true },
   { slug: 'pipeline-and-candidate-management', name: 'Pipeline and Candidate Management', summary: 'Move candidates through every stage of hiring.', icon: 'kanban', live: false },
-  { slug: 'candidate-experience', name: 'Candidate Experience', summary: 'One portal for candidates to apply and track status.', icon: 'smile', live: false },
+  { slug: 'candidate-experience-software', name: 'Candidate Experience', summary: 'One portal for candidates to apply and track status.', icon: 'smile', live: true },
   { slug: 'career-page-and-branding', name: 'Career Page and Branding', summary: 'Branded career pages, job links and email templates.', icon: 'globe', live: false },
   { slug: 'team-security-and-platform', name: 'Team, Security and Platform', summary: 'Roles, permissions, data isolation and AI settings.', icon: 'lock', live: false },
 ];
