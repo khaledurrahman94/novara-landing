@@ -1,8 +1,8 @@
 import type { FeaturePageContent } from './types';
 import { DEMO_HREF, demoAndExplore, featureShot } from './shared';
 
-const img = (name: string, alt: string, width: number, height: number) => featureShot('candidate-experience-software', name, alt, width, height);
-const overview = (alt: string) => img('candidate-overview', alt, 1200, 1048);
+const img = (name: string, alt: string, width: number, height: number, ext: 'webp' | 'png' = 'webp') =>
+  featureShot('candidate-experience-software', name, alt, width, height, ext);
 
 export const candidateExperience: FeaturePageContent = {
   seo: {
@@ -15,7 +15,7 @@ export const candidateExperience: FeaturePageContent = {
     title: 'Candidate Experience Software for a Smoother Hiring Journey',
     text: 'Give candidates a dedicated portal to register, find jobs and submit applications. Novara offers a candidate portal that allows candidates to view recommended jobs, track application status and receive interview invitations. This reduces follow-up questions for recruiters and improves the candidate experience.',
     ctas: demoAndExplore('#registration'),
-    visual: overview('Candidate overview with an applications summary, an interview invitation, deadlines and recommended jobs'),
+    visual: img('candidate-overview', 'Candidate portal showing application progress, an interview reminder, and a cover letter upload', 767, 634, 'png'),
   },
   groups: [
     {
@@ -26,7 +26,7 @@ export const candidateExperience: FeaturePageContent = {
           text: 'A candidate self-service portal allows to simplify the registration process and account onboarding for its candidates. Candidates can register their accounts and use the job application and interview facilities without the help of the recruiters.',
           points: ['Register with basic personal information.', 'Log in to the candidate account.', 'Complete onboarding to start applying for jobs.'],
           side: 'left',
-          visual: img('registration', 'Create account form for candidates with LinkedIn and Google sign-up, name, username, email and password', 1214, 1008),
+          visual: img('registration', 'Candidate sign-in with email, Google, and LinkedIn, plus a link to create an account', 579, 435, 'png'),
         },
       ],
     },
@@ -38,7 +38,7 @@ export const candidateExperience: FeaturePageContent = {
           text: 'Simplify the process of finding jobs for candidates by having access to multiple job openings in one place. The candidate portal allows candidates to explore job listings and find suitable positions directly from their candidate accounts.',
           points: ['Browse available job openings.', 'Search for relevant job opportunities.', 'View job details and requirements before applying.'],
           side: 'right',
-          visual: img('job-search', 'Job search with filters for salary, job type, location and experience beside a grid of open roles', 1474, 890),
+          visual: img('job-search', 'Candidate skills matched to relevant open roles, with a match score for each job', 577, 433, 'png'),
         },
       ],
     },
@@ -50,7 +50,7 @@ export const candidateExperience: FeaturePageContent = {
           text: 'Designed as enterprise candidate experience software, Novara provides a single job application portal across multiple open roles and recruiting teams. Candidates may apply for jobs with their existing profile and CV without re-entering the same data again.',
           points: ['Apply using the existing candidate profile.', 'Reuse uploaded resumes.', 'Access submitted job applications.'],
           side: 'left',
-          visual: img('job-application', 'Two steps of an online job application: a referral question and a cover letter with CV upload', 1064, 884),
+          visual: img('job-application', 'Candidate home with recent applications, recommended jobs, and a resume score', 579, 435, 'png'),
         },
       ],
     },
@@ -62,7 +62,7 @@ export const candidateExperience: FeaturePageContent = {
           text: 'Guide candidates to find the most suitable positions that match their candidate profiles. Personalized job recommendations for candidates push them to consider other positions where they might fit without having to search through every job listing.',
           points: ['View recommended jobs.', 'Discover relevant open positions.', 'Explore additional job opportunities.'],
           side: 'right',
-          visual: img('recommended-jobs', 'Candidate dashboard with job matches, application stats, recommended jobs and an application tracker', 1336, 1248),
+          visual: img('recommended-jobs', 'Recommended job with a skill match score and a prompt to view or apply', 577, 433, 'png'),
         },
       ],
     },
@@ -74,7 +74,7 @@ export const candidateExperience: FeaturePageContent = {
           text: "Provide candidates with visibility of the status of each job application without contacting recruiters. Novara's built-in job application status tracking keeps candidates informed about their application progress and reduces repetitive status enquiries to recruiters.",
           points: ['View all submitted job applications.', 'Check the current application status.', 'Follow hiring progress through ATS.'],
           side: 'left',
-          visual: img('application-status', 'Applied jobs list showing each role, the date applied and its current status', 1236, 1234),
+          visual: img('application-status', 'Application status for a role, including job fit score and current interview stage', 579, 435, 'png'),
         },
       ],
     },
@@ -86,7 +86,7 @@ export const candidateExperience: FeaturePageContent = {
           text: 'Maintain clear communication with candidates during the process. Invitations sent through the interview scheduling software appear in the candidate portal, reducing the need for individual follow-ups from recruiters.',
           points: ['Receive candidate notifications for interview invitations.', 'View interview details directly from the account.', 'Access interview invitations in one place.'],
           side: 'right',
-          visual: img('interview-invitation', "Interview invitation showing the candidate's stage progress, a welcome message and the interview time with interviewers", 1124, 728),
+          visual: img('interview-invitation', 'Interview invitation with the time, meeting link, and options to accept or reschedule', 577, 433, 'png'),
         },
       ],
     },
@@ -98,7 +98,7 @@ export const candidateExperience: FeaturePageContent = {
           text: 'Novara brings recommended jobs, job applications and interview invitations all in a single dashboard. By tracking the rate of application status inquiries, candidate feedback, and survey scores, recruiters can measure candidate experience.',
           points: ['Discover recommended jobs.', 'Track submitted applications.', 'View interview invitations and details.'],
           side: 'left',
-          visual: overview('Candidate dashboard bringing together applications, an interview invitation and recommended jobs'),
+          visual: img('candidate-dashboard', 'Candidate dashboard with applications, the next interview, and a new offer', 577, 433, 'png'),
         },
       ],
     },

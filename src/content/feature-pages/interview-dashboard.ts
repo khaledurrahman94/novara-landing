@@ -1,7 +1,8 @@
 import type { FeaturePageContent } from './types';
 import { DEMO_HREF, demoAndExplore, featureShot } from './shared';
 
-const img = (name: string, alt: string, width: number, height: number) => featureShot('interview-scheduling-software', name, alt, width, height);
+const img = (name: string, alt: string, width: number, height: number, ext: 'webp' | 'png' = 'webp') =>
+  featureShot('interview-scheduling-software', name, alt, width, height, ext);
 
 export const interviewDashboard: FeaturePageContent = {
   seo: {
@@ -14,7 +15,7 @@ export const interviewDashboard: FeaturePageContent = {
     title: 'Automated Interview Scheduling Software with a Centralized Dashboard',
     text: 'Novara helps in automated interview scheduling to schedule candidate interviews and bring them into one interview dashboard. Recruiters retain control over interview time slots and track interview status. They access interview history without the hassle of multiple emails.',
     ctas: demoAndExplore('#interview-requests'),
-    visual: img('interview-calendar', 'Novara Interviews week view with a mini calendar, today’s interviews and scheduled sessions for each day', 1528, 962),
+    visual: img('interview-calendar', 'Interview dashboard listing scheduled interviews with job, date and status filters', 769, 636, 'png'),
   },
   groups: [
     {
@@ -25,7 +26,7 @@ export const interviewDashboard: FeaturePageContent = {
           text: 'Send interview scheduling requests directly to candidates. Recruiters can track every request from a centralized interview dashboard. Recruiters can also manage candidate responses and monitor pending or confirmed interview requests, eliminating email threads.',
           points: ['Create & preschedule candidate interviews.', 'Track interview requests & confirmation status.', 'Edit, reschedule interviews from the dashboard.'],
           side: 'left',
-          visual: img('interview-requests', 'Interview requests list with times and statuses, and a menu to edit the event, create a new link or cancel', 1310, 800),
+          visual: img('interview-requests', 'Scheduling requests with pending, confirmed and rescheduled candidates, and actions to approve, reschedule or cancel', 577, 433, 'png'),
         },
       ],
     },
@@ -37,7 +38,7 @@ export const interviewDashboard: FeaturePageContent = {
           text: "Recruiters can set interview time slots based on their team's availability. Candidates can only select from the available time slots shared with them. Novara makes scheduling interviews easy and eliminates the need to call each candidate to confirm a time for an interview.",
           points: ['Configure interview dates & time slots.', 'Manage time slot availability.', 'Align schedules with team availability.'],
           side: 'right',
-          visual: img('time-slots', 'Interview slot picker with an April calendar and a list of available times', 1600, 1197),
+          visual: img('time-slots', 'Weekly interview availability with open time slots and the times a candidate can choose', 577, 433, 'png'),
         },
       ],
     },
@@ -49,7 +50,7 @@ export const interviewDashboard: FeaturePageContent = {
           text: "Novara makes appointment scheduling for interviews easy through the candidate portal where candidates can select their preferred interview time. Once a candidate chooses a slot the interview is automatically confirmed. Recruiters don't need to make individual appointments with candidates for confirmed interviews.",
           points: ['Schedule interviews based on candidate availability.', 'Receive automatic interview confirmation.', 'View confirmed interview appointments from the dashboard.'],
           side: 'left',
-          visual: img('choose-slot', 'Candidate choosing 9:30 am on 28 April from the available interview times', 1600, 1196),
+          visual: img('choose-slot', 'Date range picker for selecting interview dates', 502, 406, 'png'),
         },
       ],
     },
@@ -61,7 +62,7 @@ export const interviewDashboard: FeaturePageContent = {
           text: 'Reschedule interviews or change interview time if there are scheduling discrepancies. Novara updates the current appointment while preserving earlier time slots in the interview history. Recruiters can access previous interview records and check the latest interview status without maintaining separate records manually.',
           points: ['Update interview dates & time slots.', 'Retain previous interview scheduling records.', 'Review rescheduling history.'],
           side: 'left',
-          visual: img('reschedule', 'Rescheduling an interview: a date and time picker with planned interviews and the history of earlier interview times', 1556, 1120),
+          visual: img('reschedule', 'Rescheduling an interview to a new time while keeping the earlier appointment in the activity history', 577, 433, 'png'),
         },
       ],
     },
@@ -73,7 +74,7 @@ export const interviewDashboard: FeaturePageContent = {
           text: "From a single dashboard, recruiters and hiring managers can view all their scheduled interviews. This eliminates the need to review each job's individual candidate pipeline for scheduling changes.",
           points: ['View scheduled interviews', 'Filter interviews by date & status.', 'Monitor interview appointments and time slots.'],
           side: 'left',
-          visual: img('all-jobs-calendar', 'Interview calendar for April with job filters and interviews for every open role', 1148, 1014),
+          visual: img('all-jobs-calendar', 'Scheduled interviews across jobs, filtered by job, week and status', 577, 433, 'png'),
         },
       ],
     },
@@ -86,7 +87,7 @@ export const interviewDashboard: FeaturePageContent = {
           points: ['Filter interviews by date range.', 'Find interviews based on their current status.', 'Review filtered interview schedules.'],
           ctas: demoAndExplore('#how-it-works'),
           side: 'left',
-          visual: img('interview-list', 'Interview scheduler list showing candidates, roles, interview stage, date and time, interviewers and mode', 1396, 1220),
+          visual: img('interview-list', 'Interview list with job, date and status filters', 579, 435, 'png'),
         },
       ],
     },

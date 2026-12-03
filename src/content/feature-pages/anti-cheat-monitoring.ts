@@ -1,7 +1,8 @@
 import type { FeaturePageContent } from './types';
 import { DEMO_HREF, demoAndExplore, featureShot } from './shared';
 
-const img = (name: string, alt: string, width: number, height: number) => featureShot('anti-cheat-monitoring', name, alt, width, height);
+const img = (name: string, alt: string, width: number, height: number, ext: 'webp' | 'png' = 'webp') =>
+  featureShot('anti-cheat-monitoring', name, alt, width, height, ext);
 
 export const antiCheatMonitoring: FeaturePageContent = {
   seo: {
@@ -15,7 +16,7 @@ export const antiCheatMonitoring: FeaturePageContent = {
     title: 'AI Interview Proctoring Software for Interview Integrity',
     text: "Anti-cheat monitoring tracks the candidate's activity while interacting with an AI interviewer during the interview. Novara's AI interview cheating detection flags activity which can suggest that someone is using an unauthorized AI tool, a second device or a proxy candidate. Each flag provides evidence for recruiter review, not automatic rejection.",
     ctas: demoAndExplore('#tab-switching'),
-    visual: img('interview-monitoring', 'An AI interview under review: the candidate video with a session timeline beside integrity events such as tab switches and full-screen exits', 1528, 864),
+    visual: img('interview-monitoring', 'Live AI interview with face detection, an integrity monitor, and a tab-switch alert', 767, 634, 'png'),
   },
   groups: [
     {
@@ -26,7 +27,7 @@ export const antiCheatMonitoring: FeaturePageContent = {
           text: 'Novara employs Browser tab monitoring to identify when a candidate has exited the interview and is likely to be using AI tools or searching the web. Recruiters can review the frequency and duration of tab switches to distinguish accidental clicks from potentially suspicious activity.',
           points: ['Timestamped tab switching detection', 'Total tab switch count', 'Targeted review of flagged activity'],
           side: 'left',
-          visual: img('tab-switching', 'Remote proctoring session with the candidate on webcam, live monitoring status and an activity log', 1600, 1230),
+          visual: img('tab-switching', 'Assessment integrity summary with tab switches, full-screen exits, focus loss and other flagged activity', 575, 431, 'png'),
         },
       ],
     },
@@ -38,7 +39,7 @@ export const antiCheatMonitoring: FeaturePageContent = {
           text: 'Full-screen mode keeps the interview in focus. Novara records exits that may indicate access to other applications or windows. Recruiters can review these exits alongside other signs of suspicious activity to assess potential unauthorized assistance.',
           points: ['Timestamped full-screen exit detection', 'Window focus review', 'Combined review with other online interview monitoring signals'],
           side: 'right',
-          visual: img('fullscreen-exits', 'Full-screen mode timeline for an interview with one exit at 00:14:32, returned after 8 seconds', 1148, 482),
+          visual: img('fullscreen-exits', 'Full-screen exit detected during a live interview, with exit attempts and an interview timeline', 577, 433, 'png'),
         },
       ],
     },
@@ -50,7 +51,7 @@ export const antiCheatMonitoring: FeaturePageContent = {
           text: 'Candidates may use ChatGPT or other generative AI tools to generate answers. Novara records when text is pasted into an answer field rather than typed.',
           points: ['Clipboard copy activity monitoring', 'Paste tracking for recruiter review', 'Compare flags with answer content'],
           side: 'left',
-          visual: img('copy-paste', 'Interview review with the candidate video, alert logs and snapshots taken during the session', 1600, 1212),
+          visual: img('copy-paste', 'Copy-paste activity detected in an AI interview answer, with an activity log of pasted text', 577, 433, 'png'),
         },
       ],
     },
@@ -62,7 +63,7 @@ export const antiCheatMonitoring: FeaturePageContent = {
           text: "Novara monitors the candidate's camera status to identify missing or obstructed video feeds. Technical problems may stop the webcam from working so recruiters can check flags on the camera before making a judgement.",
           points: ['Camera off detection', 'Device permission interruption alerts', 'Video evidence continuity monitoring'],
           side: 'right',
-          visual: img('camera-status', 'Interview intelligence panel listing integrity signals such as tab changes, face out of view and multiple faces detected', 1600, 1183),
+          visual: img('camera-status', 'Camera status during an interview: camera off, camera active, and a disconnected camera', 577, 433, 'png'),
         },
       ],
     },
@@ -74,7 +75,7 @@ export const antiCheatMonitoring: FeaturePageContent = {
           text: 'Novara employs several face detection methods to mark frames captured by the webcam that contain more than one face. This helps recruiters identify potential cases of in-room coaching or impersonation during online interviews.',
           points: ['Extra person detection', 'Proxy candidate risk identification', 'Visual evidence of potential external assistance'],
           side: 'left',
-          visual: img('multiple-faces', 'Interview video with candidate and device detection boxes, ID and photo verification, chat and alert logs', 1600, 1208),
+          visual: img('multiple-faces', 'Multiple faces detected in an interview frame, with a recruiter alert that two faces were found', 577, 433, 'png'),
         },
       ],
     },
@@ -90,7 +91,7 @@ export const antiCheatMonitoring: FeaturePageContent = {
             { label: 'Explore Anti-Cheat Monitoring', href: '#how-it-works', variant: 'secondary' },
           ],
           side: 'right',
-          visual: img('focus-looking-away', 'Focus summary for an interview: 92% on screen, looking away 3 times, and focus in 5-minute blocks', 1148, 462),
+          visual: img('focus-looking-away', 'Eye gaze and head direction during an interview, with looking-away detection and focus history', 577, 433, 'png'),
         },
       ],
     },
