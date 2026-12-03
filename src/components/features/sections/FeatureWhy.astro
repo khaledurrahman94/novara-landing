@@ -23,7 +23,7 @@ const id = featureCopy.sectionIds.why;
     {why.reasons.map((reason) => (
       <li class="flex flex-col gap-3 border-t border-border-secondary pt-5">
         <span class="grid size-10 place-items-center rounded-md bg-primary-50 text-primary-700"><Icon name={reason.icon} size={20} /></span>
-        <h3 class={type.h3}>{reason.title}</h3>
+        <h3 class="m-0 text-base font-medium leading-snug text-text-primary">{reason.title}</h3>
         <p class="m-0 text-[0.9375rem] leading-relaxed text-text-tertiary">{reason.text}</p>
       </li>
     ))}

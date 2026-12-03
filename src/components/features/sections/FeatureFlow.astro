@@ -3,7 +3,6 @@ import type { FeaturePageContent } from '../../../content/feature-pages/types';
 import Icon from '../../shared/ui/Icon.astro';
 import FeatureBand from '../ui/FeatureBand.astro';
 import SectionHeading from '../ui/SectionHeading.astro';
-import { type } from '../ui/typography';
 
 interface Props {
   flow: NonNullable<FeaturePageContent['flow']>;
@@ -22,7 +21,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
           <span class="grid size-11 place-items-center rounded-md bg-primary-50 text-primary-700"><Icon name={item.icon} size={22} /></span>
           <span class="text-sm font-semibold tabular-nums text-primary-700">{pad(i + 1)}</span>
         </div>
-        <h3 class:list={['mt-3', type.h3]}>{item.title}</h3>
+        <h3 class="m-0 mt-3 text-lg font-semibold leading-snug tracking-[-0.01em] text-text-primary">{item.title}</h3>
         <p class="m-0 text-[0.9375rem] leading-relaxed text-text-tertiary">{item.text}</p>
       </li>
     ))}

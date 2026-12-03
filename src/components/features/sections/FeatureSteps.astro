@@ -4,7 +4,6 @@ import { featureCopy } from '../../../content/feature-pages/shared';
 import Icon from '../../shared/ui/Icon.astro';
 import FeatureBand from '../ui/FeatureBand.astro';
 import SectionHeading from '../ui/SectionHeading.astro';
-import { type } from '../ui/typography';
 
 interface Props {
   how: NonNullable<FeaturePageContent['how']>;
@@ -23,7 +22,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
     {how.steps.map((step, i) => (
       <li class="relative flex flex-col gap-3 rounded-lg bg-white p-6 shadow-xs">
         <span class="self-start rounded-full bg-primary-50 px-3 py-1 text-[0.8125rem] font-semibold tabular-nums text-primary-700">{featureCopy.step} {pad(i + 1)}</span>
-        <h3 class:list={['mt-3', type.h3]}>{step.title}</h3>
+        <h3 class="m-0 mt-3 text-lg font-semibold leading-snug tracking-[-0.01em] text-text-primary">{step.title}</h3>
         <p class="m-0 text-[0.9375rem] leading-relaxed text-text-secondary">{step.text}</p>
         {showArrows && i < count - 1 && (
           <span aria-hidden="true" class="absolute top-1/2 -right-5 z-10 hidden size-6 -translate-y-1/2 place-items-center rounded-full bg-primary text-white lg:grid">
