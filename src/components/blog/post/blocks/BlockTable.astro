@@ -1,5 +1,6 @@
 ---
 import { blog } from '../../../../content/blog';
+import Inline from '../Inline.astro';
 /**
  * Comparison table: header row, zebra rows, hairline grid. Its minimum width follows the column count (about 10rem a
  * column), so 2-column tables fit a phone and wider ones scroll sideways with a hint.
@@ -14,7 +15,7 @@ const scrolls = head.length > 2;
     <table class="post-table" style={`--cols:${head.length}`}>
       {caption && <caption class="sr-only">{caption}</caption>}
       <thead><tr>{head.map((h) => <th scope="col">{h}</th>)}</tr></thead>
-      <tbody>{rows.map((r) => <tr>{r.map((c, i) => (i === 0 ? <th scope="row">{c}</th> : <td>{c}</td>))}</tr>)}</tbody>
+      <tbody>{rows.map((r) => <tr>{r.map((c, i) => (i === 0 ? <th scope="row"><Inline text={c} /></th> : <td><Inline text={c} /></td>))}</tr>)}</tbody>
     </table>
   </div>
 </div>

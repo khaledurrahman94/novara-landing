@@ -19,8 +19,8 @@ const posts: PostSeed[] = [
     keywords: 'sourcing in recruitment',
     excerpt: 'Learn what sourcing in recruitment means, the types and five-step process, and how to measure which channels produce hires.',
     category: 'Hiring strategy', author: team.novara, date: '2026-12-04',
+    image: { src: '/blog/what-is-sourcing-in-recruitment/what-is-sourcing-in-recruitment.webp', alt: 'What is sourcing in recruitment: a search for a Senior React Developer showing a 92% match candidate', width: 1920, height: 1080 },
     cover: { icon: 'search', label: 'Outbound share', value: '35%' }, tags: ['sourcing', 'talent pipeline'],
-    live: false,
   },
   {
     slug: 'recruitment-funnel',
