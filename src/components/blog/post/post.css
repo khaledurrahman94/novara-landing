@@ -90,6 +90,8 @@
 /* Table: header, zebra rows, hairlines; min width per column so it scrolls on phones instead of squashing */
 .post-table { width: 100%; min-width: calc(var(--cols, 3) * 10rem); border-collapse: separate; border-spacing: 0; font-size: 0.9375rem; line-height: 1.5; }
 .post-table th, .post-table td { padding: 0.875rem 1rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--color-border-secondary); }
+/* First column holds short labels ("Metric Name", "Time to hire"). Keep them on one line when the other columns are long. */
+.post-table > * > tr > :first-child { min-width: 11.5rem; }
 .post-table thead th { background: var(--color-bg); font-weight: 600; color: var(--color-text-primary); }
 .post-table tbody th { font-weight: 500; color: var(--color-text-primary); }
 .post-table td { color: var(--color-text-secondary); }
