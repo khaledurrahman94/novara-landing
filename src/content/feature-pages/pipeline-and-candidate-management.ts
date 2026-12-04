@@ -1,19 +1,19 @@
 import type { FeaturePageContent } from './types';
 import { DEMO_HREF, demoAndExplore, featureShot } from './shared';
 
-const img = (name: string, alt: string, width: number, height: number) => featureShot('pipeline-and-candidate-management', name, alt, width, height);
+const img = (name: string, alt: string, width: number, height: number) => featureShot('pipeline-and-candidate-management', name, alt, width, height, 'png');
 
 export const pipelineAndCandidateManagement: FeaturePageContent = {
   seo: {
-    title: 'Candidate Pipeline Management Software | Novara',
+    title: 'Recruitment Pipeline Management Software | Novara',
     description:
-      'Move candidates through every hiring stage on a Kanban pipeline, with profiles, resumes, evaluation scores and application status in one Novara view.',
+      'Organize and track candidates across every hiring stage, see where each one stands, and catch pending actions before follow-ups are missed.',
   },
   hero: {
-    title: 'Candidate Pipeline Management Software to Streamline Hiring',
-    text: "Manage candidates across every recruitment stage with Novara's Kanban pipeline. Track applications, review candidate profiles, monitor hiring status, and access evaluation scores from one centralized recruitment platform.",
+    title: 'Recruitment Pipeline Management Software',
+    text: "Organize and track candidates across every hiring stage. Hiring teams can view each candidate's position in the recruitment pipeline, identify pending actions and prevent missed follow-ups.",
     ctas: demoAndExplore('#kanban-pipeline'),
-    visual: img('pipeline-board', 'Novara pipeline board with Applied, Screening and Interview columns, each holding candidate cards with role and match score', 1306, 1260),
+    visual: img('pipeline-board', 'Candidate pipeline for a QA Engineer role, with shortlisted, interview and offered columns, a hiring-stages summary and an 18-day average time to hire', 767, 634),
   },
   groups: [
     {
@@ -21,9 +21,10 @@ export const pipelineAndCandidateManagement: FeaturePageContent = {
       rows: [
         {
           title: 'Visualize Your Entire Recruitment Pipeline with Kanban Boards',
-          text: "Organize candidates across different hiring stages using Novara's visual recruitment pipeline, from initial application to final hiring decisions.",
+          text: 'When candidate lists are spread out, it can be difficult to identify stalled applications. The Kanban board shows the candidate pipeline with each column signifying a stage in the hiring process and each card a candidate.',
+          points: ['Drag and drop cards between stages.', 'Spot bottlenecks at a glance.', 'Keep recruiters and hiring managers aligned.'],
           side: 'left',
-          visual: img('kanban-board', 'Kanban board for a Senior Front-end Engineer role with candidates grouped by stage and an interview plan panel', 1600, 1244),
+          visual: img('kanban-board', 'Kanban cards for screening and interview stages, with a candidate being dropped into the interview column and a hiring-stages count', 577, 433),
         },
       ],
     },
@@ -32,9 +33,10 @@ export const pipelineAndCandidateManagement: FeaturePageContent = {
       rows: [
         {
           title: 'Manage Candidate Profiles, Resumes, and Applications in One Place',
-          text: 'Access candidate information, uploaded resumes, job applications, recruitment status, and evaluation scores through a centralized candidate management interface.',
+          text: 'Scattered emails, spreadsheets and chats complicate candidate management. Candidate profiles put that information in one place. Recruiters can view profiles directly from the candidate pipeline, which saves time searching for candidates and supports faster decisions.',
+          points: ['Access uploaded resumes.', 'Review job application details.', 'Check candidate evaluation scores.'],
           side: 'right',
-          visual: img('candidate-profile', 'Candidate profile with contact details, application details, stage tabs and a match breakdown', 1444, 1174),
+          visual: img('candidate-profile', 'Candidate list with profile, experience, extracted skills and source for 173 candidates', 577, 433),
         },
       ],
     },
@@ -43,9 +45,10 @@ export const pipelineAndCandidateManagement: FeaturePageContent = {
       rows: [
         {
           title: 'Track Candidate Progress Across Every Hiring Stage',
-          text: 'Follow candidates through application, AI interview scheduling, interview completion, HR rounds, and final hiring outcomes with clear recruitment stage visibility.',
+          text: 'How many candidates are in each stage, and where are they getting stuck? The hiring pipeline dashboard shows how many candidates are in each stage. Use that pipeline information for sourcing and follow-ups.',
+          points: ['Track AI interview requests.', 'Review prescheduled interviews.', 'Monitor completed interviews.'],
           side: 'left',
-          visual: img('candidate-progress', "Candidate list showing each candidate's role, hiring stage, AI score, rating and applied date, with AI recommendations", 1600, 931),
+          visual: img('candidate-progress', 'Candidate stage timeline from applied to hired, with interview in progress, 57 percent stage progress and the next assessment', 577, 433),
         },
       ],
     },
@@ -54,9 +57,10 @@ export const pipelineAndCandidateManagement: FeaturePageContent = {
       rows: [
         {
           title: 'Organize and Filter Candidates by Job Opening',
-          text: 'View candidates associated with specific job openings and access their applications, resumes, recruitment stages, and evaluation scores to manage applicants more efficiently.',
+          text: 'Resumes and applications can get mixed up across multiple roles. Recruiters can narrow down the candidate pipeline based on job opening and view the relevant resumes. This simplifies shortlisting and handovers to hiring managers.',
+          points: ['Switch between job openings.', 'Compare applicants against role requirements.', 'Reduce unnecessary scrolling.'],
           side: 'right',
-          visual: img('job-filter', 'Candidate table filtered for one job opening, with location, skills and invitation status for each applicant', 1548, 1080),
+          visual: img('job-filter', 'Job opening filter set to QA Engineer, with the matching candidates and their AI scores', 577, 433),
         },
       ],
     },
@@ -65,9 +69,10 @@ export const pipelineAndCandidateManagement: FeaturePageContent = {
       rows: [
         {
           title: 'Review Candidate Evaluation Scores Alongside Hiring Status',
-          text: 'Access candidate evaluation scores, application details, and recruitment stages in one place to support informed decisions about candidate progression.',
+          text: 'Using separate tools for scores, applications and hiring status makes decisions more complex. The candidate pipeline page displays all three in one view, allowing consistent comparisons without switching screens.',
+          points: ['Review assessment evidence before advancing candidates.', 'Identify candidates needing further assessment.', 'Discuss borderline scores with hiring managers.'],
           side: 'left',
-          visual: img('evaluation-scores', 'Candidate card with resume fit, AI interview and overall scores beside the current hiring stage and application details', 1148, 690),
+          visual: img('evaluation-scores', 'Score comparison of AI score and interview score, with a candidate marked as a strong fit and offered', 577, 433),
         },
       ],
     },
@@ -76,49 +81,53 @@ export const pipelineAndCandidateManagement: FeaturePageContent = {
       rows: [
         {
           title: 'Keep Candidate Application Status Organized Throughout Recruitment',
-          text: 'Monitor the current status of candidate applications and understand where each applicant stands in the recruitment process.',
+          text: 'Application statuses such as Applied and Scheduled stay up to date as candidates move through the recruitment pipeline. With centralized candidate pipeline management, recruiters can easily identify pending actions and avoid missed follow-ups.',
+          points: ['Prioritize pending application reviews.', 'Avoid duplicate follow-ups.', 'Keep candidates informed.'],
           ctas: demoAndExplore('#how-it-works'),
           side: 'right',
-          visual: img('application-status', 'Approval board with Applied, Screening, Interview and Offer columns and status tabs for pending and completed approvals', 1440, 1050),
+          visual: img('application-status', 'Applications list with status filters, a status menu, and confirmation that a candidate moved to interview', 577, 433),
         },
       ],
     },
   ],
   how: {
     title: 'How Novara Candidate Pipeline Management Software Works?',
-    intro: 'Every candidate moves through the same clear path, from the moment they apply to the final decision.',
+    intro: 'The recruitment process breaks down into five steps, from job openings to hiring decisions. Recruiters can manage applications, evaluate candidates and control their movement through the hiring pipeline.',
     steps: [
-      { title: 'Candidate Applies', text: 'Candidate submits a job application.' },
-      { title: 'Manage Candidate', text: 'Review profile, resume, and application details.' },
-      { title: 'Track Progress', text: 'Follow interview and recruitment stages in the Kanban pipeline.' },
-      { title: 'Review Outcome', text: 'Review scores and track final hiring status.' },
+      { title: 'Set Up a Job Opening and Hiring Stages', text: 'Create a job opening and define hiring stages based on your recruitment process.' },
+      { title: 'Bring Candidates and Applications into the Pipeline', text: 'Gather applications and group candidates by their job postings.' },
+      { title: 'Review Resumes and Evaluate Candidates', text: 'Review resumes, application details and evaluation scores to identify suitable candidates.' },
+      { title: 'Move Candidates Through Each Stage', text: 'Drag and drop candidate cards across hiring stages on the Kanban board.' },
+      { title: 'Track Progress and Make Hiring Decisions', text: 'Monitor candidate performance through the dashboard and make informed hiring decisions.' },
     ],
   },
   why: {
     title: 'Why Choose Novara for Candidate Pipeline Management?',
-    text: 'See every candidate, every stage and every score in one place, so no applicant slips through the cracks.',
+    text: 'Novara recruitment pipeline management software is designed for recruiters, HR teams and hiring managers. It replaces scattered spreadsheets and manual tracking with a centralized candidate management system.',
     cta: { label: 'Book Now', href: DEMO_HREF },
     reasons: [
-      { icon: 'kanban', title: 'Your whole pipeline at a glance', text: 'See every candidate in every stage on one visual board.' },
-      { icon: 'user', title: 'Profiles that tell the full story', text: 'Resume, application details, scores and status sit together.' },
-      { icon: 'filter', title: 'Focus on one job at a time', text: 'Filter candidates by job opening to review the right people.' },
-      { icon: 'gauge', title: 'Scores beside status', text: 'Evaluation scores and hiring stage in one view make decisions easier.' },
-      { icon: 'eye', title: 'Nothing slips through', text: 'Clear status for every application means no candidate is forgotten.' },
-      { icon: 'users', title: 'One source of truth for the team', text: 'Recruiters and hiring managers work from the same pipeline.' },
+      { icon: 'kanban', title: 'Visual Hiring Pipeline', text: "Identify candidates' status and track their progress on an interactive Kanban board." },
+      { icon: 'user', title: 'Complete Candidate Profiles', text: 'Access relevant candidate information without searching through multiple files and email conversations.' },
+      { icon: 'eye', title: 'Clear Progress Tracking', text: 'Recognize any delays in hiring and decide on the areas to focus on.' },
+      { icon: 'filter', title: 'Job-Based Organization', text: 'Organize applicants by job opening to simplify dealing with multiple job openings.' },
+      { icon: 'gauge', title: 'Scores and Status Together', text: 'Make more informed shortlisting decisions by comparing candidate performance to hiring status.' },
+      { icon: 'users', title: 'Organized Application Status', text: 'Keep a record of applications to ensure that candidates are not missed in recruitment.' },
     ],
   },
   faq: {
     title: 'Frequently Asked Questions',
     items: [
-      { q: 'What is a candidate pipeline?', a: 'It is the set of hiring stages your candidates move through for a job, from application to the final decision, shown as columns on a Kanban board.' },
-      { q: 'Can I move candidates between stages?', a: 'Yes. Move a candidate to the next stage from the board or from their profile, and their status updates everywhere.' },
-      { q: 'Can I see a candidate’s resume and scores together?', a: 'Yes. The candidate profile brings the resume, application details, evaluation scores and current stage into one view.' },
-      { q: 'Can I filter candidates by job opening?', a: 'Yes. Pick a job to see only the candidates who applied to it, with their stages and scores.' },
+      { q: 'What is candidate pipeline management?', a: "Candidate pipeline management is the process of organizing, tracking and managing candidates throughout recruitment. It helps recruiters to keep track of applications, track the applicant's progression and ensure applicants are not overlooked during the hiring process." },
+      { q: 'What are the stages of a candidate pipeline?', a: 'A typical candidate pipeline includes application, resume screening, shortlisting, interviews, candidate evaluation, job offer and hiring. Recruiters can set the stages of hiring to suit the needs of the job and the recruitment process.' },
+      { q: 'How can recruiters track candidates at each hiring stage?', a: 'Recruiters can use a visual Kanban board and recruitment dashboard to track candidate progress. Novara displays candidate profiles, application status, evaluation scores and current hiring stages within a centralized platform.' },
+      { q: 'How can recruiters automate candidate pipeline management?', a: 'Recruiters can automate resume screening, interview scheduling and candidate evaluation using recruitment pipeline management software like Novara. This reduces manual work while keeping recruiters in control of candidate progression and hiring decisions.' },
+      { q: 'How can you identify and fix recruitment pipeline bottlenecks?', a: 'Track the number of candidates on each stage of the hiring process to find out where the applications are slowing down. Review the causes of delays, such as pending resume reviews or unscheduled interviews. Prioritize those tasks to keep candidates moving through the recruitment pipeline.' },
+      { q: 'How can AI improve candidate pipeline visibility and efficiency?', a: 'AI-powered recruitment software helps recruiters evaluate resumes, conduct interviews and generate candidate evaluation scores. Novara brings these results into the candidate pipeline, helping hiring teams identify suitable applicants and make hiring decisions without reviewing every application manually.' },
     ],
   },
   close: {
     title: 'Manage Your Entire Candidate Pipeline with Novara',
-    text: 'Move candidates through every stage on one board, with profiles, scores and status always a click away.',
+    text: "Simplify candidate pipeline management by keeping every candidate and hiring stage organized in one place. Request a demo and experience Novara in your team's recruitment workflow.",
     cta: { label: 'Book Demo', href: DEMO_HREF },
   },
 };
