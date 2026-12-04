@@ -20,6 +20,7 @@ const posts: PostSeed[] = [
     excerpt: 'Learn what sourcing in recruitment means, the types and five-step process, and how to measure which channels produce hires.',
     category: 'Hiring strategy', author: team.novara, date: '2026-12-04',
     cover: { icon: 'search', label: 'Outbound share', value: '35%' }, tags: ['sourcing', 'talent pipeline'],
+    live: false,
   },
   {
     slug: 'recruitment-funnel',
@@ -43,7 +44,10 @@ const posts: PostSeed[] = [
 ];
 
 /** Posts with their article body attached (when one exists) and the read time computed from it. */
-export const blogPosts: BlogPost[] = posts.map((p) => {
+const allPosts: BlogPost[] = posts.map((p) => {
   const body = blogArticles[p.slug];
   return body ? { ...p, body, readMinutes: readingMinutes(body) } : { ...p, readMinutes: p.readMinutes ?? 1 };
 });
+
+/** Unpublished posts (`live: false`) stay on the dev server and are omitted from the production build. */
+export const blogPosts: BlogPost[] = allPosts.filter((p) => p.live !== false || import.meta.env.DEV);

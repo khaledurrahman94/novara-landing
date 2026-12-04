@@ -82,6 +82,11 @@ export interface BlogPost {
   body?: PostBlock[];
   /** ISO date of the last edit, when it differs from `date`. */
   updated?: string;
+  /**
+   * `false` keeps the post out of the production build: no page, blog card, or sitemap entry.
+   * Dev still serves it, same as an unpublished feature page.
+   */
+  live?: boolean;
 }
 
 /* ---------- Article body: a small block model a CMS rich-text field maps onto ---------- */
