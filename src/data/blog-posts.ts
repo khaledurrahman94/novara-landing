@@ -14,6 +14,14 @@ type PostSeed = Omit<BlogPost, 'readMinutes' | 'body'> & { readMinutes?: number 
 
 const posts: PostSeed[] = [
   {
+    slug: 'what-is-sourcing-in-recruitment',
+    title: 'What Is Sourcing in Recruitment? Process, Types & Strategy',
+    keywords: 'sourcing in recruitment',
+    excerpt: 'Learn what sourcing in recruitment means, the types and five-step process, and how to measure which channels produce hires.',
+    category: 'Hiring strategy', author: team.novara, date: '2026-12-04',
+    cover: { icon: 'search', label: 'Outbound share', value: '35%' }, tags: ['sourcing', 'talent pipeline'],
+  },
+  {
     slug: 'recruitment-funnel',
     title: 'Recruitment Funnel: Stages & Metrics Explained',
     keywords: 'recruitment funnel',

@@ -44,7 +44,7 @@
 .post-body .post-lead { font-size: 1.0625rem; color: var(--color-text-primary); }
 .post-body h2 {
   margin: 2.5rem 0 0; font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.125rem); line-height: 1.25; font-weight: 600;
-  letter-spacing: -0.02em; text-wrap: balance; scroll-margin-top: calc(var(--nav-h, 4rem) + 1.5rem);
+  letter-spacing: -0.02em; text-wrap: pretty; scroll-margin-top: calc(var(--nav-h, 4rem) + 1.5rem);
 }
 .post-body h3 { margin: 2rem 0 0; font-size: 1.25rem; line-height: 1.35; font-weight: 600; scroll-margin-top: calc(var(--nav-h, 4rem) + 1.5rem); }
 .post-body h4 { margin: 1.75rem 0 0; font-size: 1.0625rem; line-height: 1.4; font-weight: 600; color: var(--color-text-primary); scroll-margin-top: calc(var(--nav-h, 4rem) + 1.5rem); }

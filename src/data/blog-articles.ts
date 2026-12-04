@@ -1,6 +1,7 @@
 import type { PostBlock } from '../lib/blog';
 import { recruitmentFunnel } from './articles/recruitment-funnel';
 import { whatIsAiInRecruitment } from './articles/what-is-ai-in-recruitment';
+import { whatIsSourcingInRecruitment } from './articles/what-is-sourcing-in-recruitment';
 
 /**
  * PENDING CMS: article bodies keyed by post slug, one file per article in ./articles. In Strapi these become the
@@ -9,6 +10,7 @@ import { whatIsAiInRecruitment } from './articles/what-is-ai-in-recruitment';
  * blog-posts.ts. See docs/implementation/blog-content.md.
  */
 export const blogArticles: Record<string, PostBlock[]> = {
+  'what-is-sourcing-in-recruitment': whatIsSourcingInRecruitment,
   'recruitment-funnel': recruitmentFunnel,
   'what-is-ai-in-recruitment': whatIsAiInRecruitment,
 };
