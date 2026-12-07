@@ -1,5 +1,6 @@
 ---
 import type { Shot } from '../../../content/feature-pages/types';
+import Icon from '../../shared/ui/Icon.astro';
 
 interface Props {
   shot: Shot;
@@ -12,19 +13,57 @@ interface Props {
 }
 const { shot, max, boxed = false, priority = false, class: cls } = Astro.props;
 ---
-<figure class:list={['m-0 min-w-0', cls]}>
-  <img
-    src={shot.src}
-    alt={shot.alt}
-    width={shot.width}
-    height={shot.height}
-    loading={priority ? 'eager' : 'lazy'}
-    fetchpriority={priority ? 'high' : undefined}
-    decoding="async"
-    class:list={[
-      'mx-auto block h-auto w-full max-w-(--shot-max)',
-      boxed && 'lg:h-[431px] lg:object-contain 2xl:h-[540px] 2xl:max-w-[min(720px,var(--shot-w))]',
-    ]}
+<figure class:list={['m-0 min-w-0', cls]} data-feature-shot>
+  <div
+    class:list={['group relative mx-auto w-full max-w-(--shot-max)', boxed && '2xl:max-w-[min(720px,var(--shot-w))]']}
     style={`--shot-w: ${shot.width}px; --shot-max: ${Math.min(shot.width, max)}px`}
-  />
+  >
+    <button type="button" class="m-0 block w-full cursor-zoom-in border-0 bg-transparent p-0" style="cursor: zoom-in" data-feature-shot-open aria-label={`Preview ${shot.alt}`}>
+      <img
+        src={shot.src}
+        alt=""
+        width={shot.width}
+        height={shot.height}
+        loading={priority ? 'eager' : 'lazy'}
+        fetchpriority={priority ? 'high' : undefined}
+        decoding="async"
+        class:list={['pointer-events-none block h-auto w-full', boxed && 'lg:h-[431px] lg:object-contain 2xl:h-[540px]']}
+      />
+    </button>
+    <button
+      type="button"
+      class="absolute right-2.5 bottom-2.5 grid size-8 cursor-zoom-in place-items-center rounded-full border border-black/10 bg-white text-text-primary opacity-0 shadow-sm transition-opacity duration-150 group-hover:opacity-100 focus-visible:opacity-100"
+      style="cursor: zoom-in"
+      data-feature-shot-open
+      aria-label="Preview image"
+    >
+      <Icon name="zoom-in" size={16} />
+    </button>
+  </div>
+  <dialog class="fixed inset-0 m-0 h-full w-full max-h-none max-w-none border-0 bg-transparent p-0 backdrop:bg-black/70" aria-label={shot.alt}>
+    <img src={shot.src} alt={shot.alt} class="absolute top-1/2 left-1/2 max-h-[90vh] max-w-[min(92vw,72rem)] -translate-x-1/2 -translate-y-1/2 rounded-lg bg-white object-contain" />
+    <form method="dialog" class="absolute top-4 right-4">
+      <button type="submit" class="grid size-9 place-items-center rounded-full border border-black/10 bg-white text-text-primary shadow-sm" aria-label="Close preview">
+        <Icon name="x" size={16} />
+      </button>
+    </form>
+  </dialog>
 </figure>
+
+<script>
+  for (const figure of document.querySelectorAll<HTMLElement>('[data-feature-shot]')) {
+    const dialog = figure.querySelector('dialog');
+    if (!dialog) continue;
+    const open = () => {
+      document.body.append(dialog);
+      dialog.showModal();
+    };
+    for (const button of figure.querySelectorAll<HTMLButtonElement>('[data-feature-shot-open]')) {
+      button.addEventListener('click', open);
+    }
+    dialog.addEventListener('click', (event) => {
+      if (event.target === dialog) dialog.close();
+    });
+    dialog.addEventListener('close', () => figure.append(dialog));
+  }
+</script>

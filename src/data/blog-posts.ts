@@ -14,6 +14,15 @@ type PostSeed = Omit<BlogPost, 'readMinutes' | 'body'> & { readMinutes?: number 
 
 const posts: PostSeed[] = [
   {
+    slug: 'customizable-recruitment-workflows',
+    title: 'Customizable Recruitment Workflows Guide 2026',
+    keywords: 'customizable recruitment workflows',
+    excerpt: 'Learn how to tailor recruitment workflows by role, automate routine hiring tasks, and tell real customization from a renamed pipeline.',
+    category: 'Hiring strategy', author: team.novara, date: '2026-12-07',
+    image: { src: '/blog/customizable-recruitment-workflows/customizable-recruitment-workflows.webp', alt: 'Customizable recruitment workflows: a hiring workflow with stages for AI interview, resume screening, technical interview, and offered or rejected', width: 1920, height: 1080 },
+    cover: { icon: 'kanban', label: 'Stages per role', value: '3 to 8' }, tags: ['recruitment workflow', 'hiring automation'],
+  },
+  {
     slug: 'what-is-sourcing-in-recruitment',
     title: 'What Is Sourcing in Recruitment? Process, Types & Strategy',
     keywords: 'sourcing in recruitment',
