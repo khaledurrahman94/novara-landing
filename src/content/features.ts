@@ -19,8 +19,8 @@ export const features: Feature[] = [
   { slug: 'interview-scheduling-software', name: 'Interview Scheduling', summary: 'Set time slots, let candidates book and track every interview.', icon: 'grid', live: true },
   { slug: 'pipeline-and-candidate-management', name: 'Pipeline and Candidate Management', summary: 'Move candidates through every stage of hiring.', icon: 'kanban', live: true },
   { slug: 'candidate-experience-software', name: 'Candidate Experience', summary: 'One portal for candidates to apply and track status.', icon: 'smile', live: true },
-  { slug: 'career-page-and-branding', name: 'Career Page and Branding', summary: 'Branded career pages, job links and email templates.', icon: 'globe', live: false },
-  { slug: 'team-security-and-platform', name: 'Team, Security and Platform', summary: 'Roles, permissions, data isolation and AI settings.', icon: 'lock', live: false },
+  { slug: 'career-page-and-branding', name: 'Career Page and Branding', summary: 'Branded career pages, job links and email templates.', icon: 'globe', live: true },
+  { slug: 'team-security-and-platform', name: 'Team, Security and Platform', summary: 'Roles, permissions, data isolation and AI settings.', icon: 'lock', live: true },
 ];
 
 export const featureMenu = {

@@ -7,11 +7,11 @@ export const pipelineAndCandidateManagement: FeaturePageContent = {
   seo: {
     title: 'Recruitment Pipeline Management Software | Novara',
     description:
-      'Organize and track candidates across every hiring stage, see where each one stands, and catch pending actions before follow-ups are missed.',
+      'Candidate pipeline management software helps recruiters organize and track candidates across every hiring stage and prevent missed follow-ups.',
   },
   hero: {
     title: 'Recruitment Pipeline Management Software',
-    text: "Organize and track candidates across every hiring stage. Hiring teams can view each candidate's position in the recruitment pipeline, identify pending actions and prevent missed follow-ups.",
+    text: "Candidate pipeline management software helps recruiters organize and track candidates across every hiring stage. Hiring teams can view the candidate's position in the recruitment pipeline, identify pending actions and prevent missed follow-ups.",
     ctas: demoAndExplore('#kanban-pipeline'),
     visual: img('pipeline-board', 'Candidate pipeline for a QA Engineer role, with shortlisted, interview and offered columns, a hiring-stages summary and an 18-day average time to hire', 767, 634),
   },
@@ -33,7 +33,7 @@ export const pipelineAndCandidateManagement: FeaturePageContent = {
       rows: [
         {
           title: 'Manage Candidate Profiles, Resumes, and Applications in One Place',
-          text: 'Scattered emails, spreadsheets and chats complicate candidate management. Candidate profiles put that information in one place. Recruiters can view profiles directly from the candidate pipeline, which saves time searching for candidates and supports faster decisions.',
+          text: 'Scattered emails, spreadsheets and chats complicate candidate management. Candidate pipeline management puts information into individual candidate profiles. Recruiters can view profiles directly from the candidate pipeline which saves recruiters time in searching for candidates and supports faster decisions.',
           points: ['Access uploaded resumes.', 'Review job application details.', 'Check candidate evaluation scores.'],
           side: 'right',
           visual: img('candidate-profile', 'Candidate list with profile, experience, extracted skills and source for 173 candidates', 577, 433),
@@ -45,7 +45,7 @@ export const pipelineAndCandidateManagement: FeaturePageContent = {
       rows: [
         {
           title: 'Track Candidate Progress Across Every Hiring Stage',
-          text: 'How many candidates are in each stage, and where are they getting stuck? The hiring pipeline dashboard shows how many candidates are in each stage. Use that pipeline information for sourcing and follow-ups.',
+          text: 'How many candidates are in each stage, and where are they getting stuck? Candidate pipeline management shows numbers of stages on the hiring pipeline dashboard. Utilize candidate pipeline information for sourcing and follow-ups.',
           points: ['Track AI interview requests.', 'Review prescheduled interviews.', 'Monitor completed interviews.'],
           side: 'left',
           visual: img('candidate-progress', 'Candidate stage timeline from applied to hired, with interview in progress, 57 percent stage progress and the next assessment', 577, 433),
@@ -57,7 +57,7 @@ export const pipelineAndCandidateManagement: FeaturePageContent = {
       rows: [
         {
           title: 'Organize and Filter Candidates by Job Opening',
-          text: 'Resumes and applications can get mixed up across multiple roles. Recruiters can narrow down the candidate pipeline based on job opening and view the relevant resumes. This simplifies shortlisting and handovers to hiring managers.',
+          text: 'Resumes and applications can get mixed up across multiple roles. With Novara, recruiters can narrow down the candidate pipeline based on job opening and view the relevant resumes. This simplifies shortlisting and handovers to hiring managers.',
           points: ['Switch between job openings.', 'Compare applicants against role requirements.', 'Reduce unnecessary scrolling.'],
           side: 'right',
           visual: img('job-filter', 'Job opening filter set to QA Engineer, with the matching candidates and their AI scores', 577, 433),
@@ -69,7 +69,7 @@ export const pipelineAndCandidateManagement: FeaturePageContent = {
       rows: [
         {
           title: 'Review Candidate Evaluation Scores Alongside Hiring Status',
-          text: 'Using separate tools for scores, applications and hiring status makes decisions more complex. The candidate pipeline page displays all three in one view, allowing consistent comparisons without switching screens.',
+          text: 'Using separate tools for scores, applications and hiring status makes decisions more complex. A candidate pipeline management solution displays all three on one candidate pipeline page, allowing consistent comparisons without switching screens.',
           points: ['Review assessment evidence before advancing candidates.', 'Identify candidates needing further assessment.', 'Discuss borderline scores with hiring managers.'],
           side: 'left',
           visual: img('evaluation-scores', 'Score comparison of AI score and interview score, with a candidate marked as a strong fit and offered', 577, 433),
@@ -81,7 +81,7 @@ export const pipelineAndCandidateManagement: FeaturePageContent = {
       rows: [
         {
           title: 'Keep Candidate Application Status Organized Throughout Recruitment',
-          text: 'Application statuses such as Applied and Scheduled stay up to date as candidates move through the recruitment pipeline. With centralized candidate pipeline management, recruiters can easily identify pending actions and avoid missed follow-ups.',
+          text: 'The recruitment pipeline management software keeps application statuses such as Applied and Scheduled up to date as candidates move through the recruitment pipeline. With centralized candidate pipeline management, recruiters can easily identify pending actions and avoid missed follow-ups.',
           points: ['Prioritize pending application reviews.', 'Avoid duplicate follow-ups.', 'Keep candidates informed.'],
           ctas: demoAndExplore('#how-it-works'),
           side: 'right',
@@ -92,7 +92,7 @@ export const pipelineAndCandidateManagement: FeaturePageContent = {
   ],
   how: {
     title: 'How Novara Candidate Pipeline Management Software Works?',
-    intro: 'The recruitment process breaks down into five steps, from job openings to hiring decisions. Recruiters can manage applications, evaluate candidates and control their movement through the hiring pipeline.',
+    intro: 'Novara breaks down the recruitment process into five easy-to-follow steps, from job openings to hiring decisions. Recruiters can manage applications, evaluate candidates and control their movement through the hiring pipeline.',
     steps: [
       { title: 'Set Up a Job Opening and Hiring Stages', text: 'Create a job opening and define hiring stages based on your recruitment process.' },
       { title: 'Bring Candidates and Applications into the Pipeline', text: 'Gather applications and group candidates by their job postings.' },
