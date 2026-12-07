@@ -197,7 +197,7 @@ export interface BlogQuery {
 
 export const DEFAULT_QUERY: BlogQuery = { category: '', search: '' };
 
-export const postHref = (slug: string): string => `/blog/${slug}`;
+export const postHref = (slug: string): string => `/blog/${slug}/`;
 
 /** Hub pagination URL: page 1 is /blog itself, later pages are real static routes. */
 export const blogPageHref = (page: number): string => (page <= 1 ? '/blog' : `/blog/page/${page}`);

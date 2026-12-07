@@ -9,7 +9,7 @@ export interface Feature {
 }
 
 export const FEATURES_BASE = '/features';
-export const featurePath = (slug: string): string => `${FEATURES_BASE}/${slug}`;
+export const featurePath = (slug: string): string => `${FEATURES_BASE}/${slug}/`;
 
 export const features: Feature[] = [
   { slug: 'job-management-software', name: 'Job Creation and Management', summary: 'Create, publish and manage job openings in one place.', icon: 'briefcase', live: true },
@@ -27,7 +27,7 @@ export const featureMenu = {
   label: 'Features',
   heading: 'Features',
   line: 'See how Novara screens, interviews and ranks every applicant the same way.',
-  demo: { label: 'Book a demo', href: '/contact' },
+  demo: { label: 'Book a demo', href: '/contact/' },
   back: 'Back',
   open: 'Open menu',
   close: 'Close menu',

@@ -1,4 +1,5 @@
 import type { PostBlock } from '../lib/blog';
+import { customizableRecruitmentWorkflows } from './articles/customizable-recruitment-workflows';
 import { recruitmentFunnel } from './articles/recruitment-funnel';
 import { whatIsAiInRecruitment } from './articles/what-is-ai-in-recruitment';
 import { whatIsSourcingInRecruitment } from './articles/what-is-sourcing-in-recruitment';
@@ -10,6 +11,7 @@ import { whatIsSourcingInRecruitment } from './articles/what-is-sourcing-in-recr
  * blog-posts.ts. See docs/implementation/blog-content.md.
  */
 export const blogArticles: Record<string, PostBlock[]> = {
+  'customizable-recruitment-workflows': customizableRecruitmentWorkflows,
   'what-is-sourcing-in-recruitment': whatIsSourcingInRecruitment,
   'recruitment-funnel': recruitmentFunnel,
   'what-is-ai-in-recruitment': whatIsAiInRecruitment,

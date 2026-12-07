@@ -114,7 +114,7 @@ const featuresProvider: PageProvider = {
       return [
         {
           type: 'feature',
-          path: featurePath(f.slug),
+          path: normalizePath(featurePath(f.slug)),
           slug: f.slug,
           route: 'code' as const,
           where: `feature "${f.slug}"`,
@@ -139,7 +139,7 @@ const blogProvider: PageProvider = {
   pages: () =>
     blogPosts.map((p) => ({
       type: 'post',
-      path: postHref(p.slug),
+      path: normalizePath(postHref(p.slug)),
       slug: p.slug,
       route: 'code' as const,
       where: `post "${p.slug}"`,
