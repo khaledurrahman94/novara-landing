@@ -19,6 +19,7 @@ const posts: PostSeed[] = [
     keywords: 'AI recruiting trends',
     excerpt: 'Learn the 2026 AI recruiting trends, from agentic workflows and skills-based hiring to bias audits, and how to protect candidate trust.',
     category: 'AI in recruiting', author: team.novara, date: '2026-12-08',
+    image: { src: '/blog/ai-recruiting-trends/ai-recruiting-trends-every-recruiter-should-know.webp', alt: 'AI recruiting trends every recruiter should know: a recruiter at a laptop beside hiring efficiency growth and key recruiting trend icons', width: 1920, height: 1080 },
     cover: { icon: 'chart', label: 'Plan agentic AI', value: '82%' }, tags: ['ai recruiting', 'talent trends'],
   },
   {

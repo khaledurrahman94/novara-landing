@@ -2,7 +2,7 @@ import type { PostBlock } from '../../lib/blog';
 
 /**
  * "AI Recruiting Trends Every Recruiter Should Know [2026]". Converted from the marketing Google Doc
- * (docs.google.com/document/d/12pI6EXtJQhB5OYUWnRt1vdDk9zKBxO-8l52_6lne2ds). The doc has no images, so the post uses the generated cover.
+ * (docs.google.com/document/d/12pI6EXtJQhB5OYUWnRt1vdDk9zKBxO-8l52_6lne2ds). Images live in public/blog/ai-recruiting-trends/ (1920 x 1080).
  */
 export const aiRecruitingTrends: PostBlock[] = [
   {"type": "paragraph", "text": "More than 90% of organizations have already deployed AI in talent acquisition, yet adoption does not automatically create better hiring experiences. According to Lighthouse Research & Advisory's 2026 Talent Acquisition Trends Study, only 13% of candidates are comfortable with AI making the final hiring decision. Therefore, it is vital that businesses use AI appropriately to maintain candidate confidence."},
@@ -10,6 +10,7 @@ export const aiRecruitingTrends: PostBlock[] = [
   {"type": "heading", "text": "What Are the Top AI Recruiting Trends?"},
   {"type": "paragraph", "text": "The top AI recruiting trends reflect a shift towards agentic hiring workflows, skills-based candidate evaluation, predictive talent analytics, and integrated recruitment platforms. All these areas transform how people are recruited, analysed and selected."},
   {"type": "paragraph", "text": "Let's explore each of these in depth below."},
+  {"type": "image", "kind": "info", "src": "/blog/ai-recruiting-trends/top-ai-recruiting-trend.webp", "alt": "Top AI recruiting trends: agentic workflows, generative job descriptions, skills-based hiring, interview intelligence, predictive analytics, talent intelligence platforms, governance, and the human recruiter role", "width": 1920, "height": 1080},
   {"type": "heading", "text": "1: Agentic AI Automating End-to-End Recruiting Workflows", "level": 3},
   {"type": "paragraph", "text": "An agentic AI analyses applications, identifies the ideal candidate profile and checks against in-house talent. It then sends personalised messages, arranges interviews and updates an applicant tracking system (ATS). Research from Gartner suggests that 82% of HR leaders plan to implement agentic AI within 12 months."},
   {"type": "paragraph", "text": "Whilst traditional automated recruitment enables people to carry out discrete activities (such as arranging interviews), agentic AI autonomously designs and implements joined-up processes to achieve recruitment targets, without needing human intervention for each activity."},
