@@ -14,6 +14,14 @@ type PostSeed = Omit<BlogPost, 'readMinutes' | 'body'> & { readMinutes?: number 
 
 const posts: PostSeed[] = [
   {
+    slug: 'ai-recruiting-trends',
+    title: 'AI Recruiting Trends Every Recruiter Should Know [2026]',
+    keywords: 'AI recruiting trends',
+    excerpt: 'Learn the 2026 AI recruiting trends, from agentic workflows and skills-based hiring to bias audits, and how to protect candidate trust.',
+    category: 'AI in recruiting', author: team.novara, date: '2026-12-08',
+    cover: { icon: 'chart', label: 'Plan agentic AI', value: '82%' }, tags: ['ai recruiting', 'talent trends'],
+  },
+  {
     slug: 'customizable-recruitment-workflows',
     title: 'Customizable Recruitment Workflows Guide 2026',
     keywords: 'customizable recruitment workflows',
