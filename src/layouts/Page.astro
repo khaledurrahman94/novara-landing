@@ -18,13 +18,15 @@ interface Props {
   /** The page's own title, used for the breadcrumb when `seo.breadcrumbLabel` is empty. */
   pageTitle?: string;
   schemas?: Record<string, unknown>[];
+  /** Replaces the default JSON-LD graph. Feature pages use this so only the marketing schema is emitted. */
+  jsonLd?: Record<string, unknown>;
   breadcrumbs?: Crumb[];
   /** Code-owned pages: rendered as `<meta name="keywords">`. */
   keywords?: string;
   /** Feature pages: highlights the matching item in the Features nav menu. */
   currentFeature?: string;
 }
-const { title, description, seo, pageTitle, schemas, breadcrumbs, keywords, currentFeature } = Astro.props;
+const { title, description, seo, pageTitle, schemas, jsonLd, breadcrumbs, keywords, currentFeature } = Astro.props;
 ---
 <Base
   {title}
@@ -33,6 +35,7 @@ const { title, description, seo, pageTitle, schemas, breadcrumbs, keywords, curr
   {...(seo ? { seo } : {})}
   {...(pageTitle ? { pageTitle } : {})}
   {...(schemas ? { schemas } : {})}
+  {...(jsonLd ? { jsonLd } : {})}
   {...(breadcrumbs ? { breadcrumbs } : {})}
   {...(keywords ? { keywords } : {})}
 >

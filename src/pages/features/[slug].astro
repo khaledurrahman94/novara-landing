@@ -14,7 +14,9 @@ export const getStaticPaths = (() =>
   })) satisfies GetStaticPaths;
 
 const { slug, page } = Astro.props;
+const graph = featureSchemas[slug];
+const jsonLd = graph ? { '@context': 'https://schema.org', '@graph': graph } : undefined;
 ---
-<Page title={page.seo.title} description={page.seo.description} {...(page.seo.keyword ? { keywords: page.seo.keyword } : {})} {...(featureSchemas[slug] ? { schemas: featureSchemas[slug] } : {})} currentFeature={slug}>
+<Page title={page.seo.title} description={page.seo.description} {...(page.seo.keyword ? { keywords: page.seo.keyword } : {})} {...(jsonLd ? { jsonLd } : {})} currentFeature={slug}>
   <FeaturePage {page} />
 </Page>
