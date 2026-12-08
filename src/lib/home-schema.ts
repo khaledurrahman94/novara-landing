@@ -1,6 +1,6 @@
 /**
  * JSON-LD for the home page only (`/`). Seo.astro uses it in place of the default graph, so the home page has one
- * Organization, one SoftwareApplication and one FAQPage. Other pages keep the default graph from Seo.astro.
+ * Organization, one SoftwareApplication and one FAQPage. Feature pages use their own graph. Other pages keep the default graph from Seo.astro.
  */
 export const homeSchema: Record<string, unknown> = {
   "@context": "https://schema.org",

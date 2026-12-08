@@ -1,6 +1,8 @@
 /**
- * JSON-LD for feature pages, from the marketing schema doc.
- * Each entry is the page graph (SoftwareApplication + FAQPage) and is added to the default graph in Seo.astro.
+ * JSON-LD for feature pages, from the marketing schema doc
+ * (docs.google.com/document/d/1bO0KY_Sp13WxJZyNaRWabdzAWctT5HE8FMemEtaxNaQ).
+ * Each entry is that page's whole graph. Feature pages pass it as jsonLd so nodes
+ * that are not in the doc are not added.
  */
 export const featureSchemas: Record<string, Record<string, unknown>[]> = {
   "job-management-software": [
@@ -541,6 +543,374 @@ export const featureSchemas: Record<string, Record<string, unknown>[]> = {
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "No. An applicant tracking system (ATS) helps recruiters manage job applications and candidate progress. Candidate experience software is designed to optimize the user experience of the applicants. Novara connects both functions within a single recruitment platform."
+          }
+        }
+      ]
+    }
+  ],
+  "recruitment-pipeline-management-software": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://novara.my/features/recruitment-pipeline-management-software/#software",
+      "name": "Recruitment Pipeline Management Software",
+      "url": "https://novara.my/features/recruitment-pipeline-management-software/",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Recruitment Pipeline Management Software",
+      "operatingSystem": "Web browser",
+      "description": "Candidate pipeline management software helps recruiters organize and track candidates across every hiring stage. Hiring teams can view the candidate's position in the recruitment pipeline, identify pending actions and prevent missed follow-ups.",
+      "keywords": "recruitment pipeline management software, candidate pipeline management, candidate management, hiring pipeline, Kanban boards, candidate profiles, candidate resumes, candidate applications, candidate evaluation scores, recruitment dashboard",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Recruiters, HR teams and hiring managers."
+      },
+      "featureList": [
+        "Visualize Your Entire Recruitment Pipeline with Kanban Boards",
+        "Drag and drop cards between stages.",
+        "Spot bottlenecks at a glance.",
+        "Keep recruiters and hiring managers aligned.",
+        "Manage Candidate Profiles, Resumes, and Applications in One Place",
+        "Access uploaded resumes.",
+        "Review job application details.",
+        "Check candidate evaluation scores.",
+        "Track Candidate Progress Across Every Hiring Stage",
+        "Track AI interview requests.",
+        "Review prescheduled interviews.",
+        "Monitor completed interviews.",
+        "Organize and Filter Candidates by Job Opening",
+        "Switch between job openings.",
+        "Compare applicants against role requirements.",
+        "Reduce unnecessary scrolling.",
+        "Review Candidate Evaluation Scores Alongside Hiring Status",
+        "Review assessment evidence before advancing candidates.",
+        "Identify candidates needing further assessment.",
+        "Discuss borderline scores with hiring managers.",
+        "Keep Candidate Application Status Organized Throughout Recruitment",
+        "Prioritize pending application reviews.",
+        "Avoid duplicate follow-ups.",
+        "Keep candidates informed.",
+        "Set Up a Job Opening and Hiring Stages",
+        "Bring Candidates and Applications into the Pipeline",
+        "Review Resumes and Evaluate Candidates",
+        "Move Candidates Through Each Stage",
+        "Track Progress and Make Hiring Decisions",
+        "Visual Hiring Pipeline",
+        "Complete Candidate Profiles",
+        "Clear Progress Tracking",
+        "Job-Based Organization",
+        "Scores and Status Together",
+        "Organized Application Status"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Novara",
+        "url": "https://novara.my/",
+        "description": "Resume screening, AI interviews and your hiring pipeline in one platform."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://novara.my/features/recruitment-pipeline-management-software/#faq",
+      "url": "https://novara.my/features/recruitment-pipeline-management-software/",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is candidate pipeline management?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Candidate pipeline management is the process of organizing, tracking and managing candidates throughout recruitment. It helps recruiters to keep track of applications, track the applicant's progression and ensure applicants are not overlooked during the hiring process."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the stages of a candidate pipeline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A typical candidate pipeline includes application, resume screening, shortlisting, interviews, candidate evaluation, job offer and hiring. Recruiters can set the stages of hiring to suit the needs of the job and the recruitment process."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can recruiters track candidates at each hiring stage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Recruiters can use a visual Kanban board and recruitment dashboard to track candidate progress. Novara displays candidate profiles, application status, evaluation scores and current hiring stages within a centralized platform."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can recruiters automate candidate pipeline management?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Recruiters can automate resume screening, interview scheduling and candidate evaluation using recruitment pipeline management software like Novara. This reduces manual work while keeping recruiters in control of candidate progression and hiring decisions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can you identify and fix recruitment pipeline bottlenecks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Track the number of candidates on each stage of the hiring process to find out where the applications are slowing down. Review the causes of delays, such as pending resume reviews or unscheduled interviews. Prioritize those tasks to keep candidates moving through the recruitment pipeline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can AI improve candidate pipeline visibility and efficiency?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI-powered recruitment software helps recruiters evaluate resumes, conduct interviews and generate candidate evaluation scores. Novara brings these results into the candidate pipeline, helping hiring teams identify suitable applicants and make hiring decisions without reviewing every application manually."
+          }
+        }
+      ]
+    }
+  ],
+  "career-page-builder": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://novara.my/features/career-page-builder/#software",
+      "name": "Career Page Builder for Engaging Candidate Experiences | Novara",
+      "url": "https://novara.my/features/career-page-builder/",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Recruitment Software",
+      "operatingSystem": "Web browser",
+      "description": "A career page builder helps recruiters and small hiring teams to create a branded career page and publish job listings without a developer. It ensures a consistent employer brand throughout your careers site, shared career links and recruitment emails.",
+      "keywords": "career page builder, recruitment career page, branded career page, career site builder, employer branding, recruitment branding, job application links, recruitment email templates, career page software, recruitment software",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Recruiters, small hiring teams and HR managers."
+      },
+      "featureList": [
+        "Create a Branded Career Page With No Coding Required",
+        "Customize your logo, brand colors and banner image.",
+        "Add your company description and job listings.",
+        "Keep the page mobile-friendly.",
+        "Embed Your Career Page on Your Website With a Simple Code Snippet",
+        "Copy the career page embed code.",
+        "Paste the snippet to create a careers landing page.",
+        "Keep job listings automatically updated.",
+        "Share Job Openings with Direct Application Links",
+        "Open the job and copy its URL.",
+        "Share via email, social media, messaging apps or employee referrals.",
+        "Receive applications directly through Novara.",
+        "Customize Recruitment Emails with Editable Templates",
+        "Personalize recruitment email templates.",
+        "Customize the wording to match your brand's tone of voice.",
+        "Reuse templates for recurring candidate communications.",
+        "Manage Candidate and Team Invitations Through Email",
+        "Send interview invitations with relevant instructions.",
+        "Let candidates access their interview details.",
+        "Invite recruiters and hiring managers via email.",
+        "Set Up Your Career Page Branding",
+        "Set up your logo, company colours and company details in the career page settings to represent your employer brand.",
+        "Add and Publish Your Job Openings",
+        "Create and publish job openings so that candidates can see available positions on your career page.",
+        "Embed the Page or Share Job Links",
+        "Include the embed code on your company's website or share the direct application links to attract potential candidates.",
+        "Send Recruitment Emails and Invite Your Team",
+        "Customize email templates and manage invitations to keep candidates and hiring team members connected.",
+        "No Developer Needed",
+        "Build and update your career page without coding or technical assistance.",
+        "Consistent Employer Branding",
+        "Maintain your brand identity across career pages and recruitment emails.",
+        "Flexible Job Sharing",
+        "Embed your career page on your website or share direct application links.",
+        "Editable Recruitment Email Templates",
+        "Personalize reusable email templates to match your company's tone of voice.",
+        "Easy Team Invitations",
+        "Invite hiring managers and team members to collaborate through email.",
+        "Built for Small Hiring Teams",
+        "Manage career pages and recruitment communications without jumping between multiple tools."
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Novara",
+        "url": "https://novara.my/",
+        "description": "Resume screening, AI interviews and your hiring pipeline in one platform."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://novara.my/features/career-page-builder/#faq",
+      "url": "https://novara.my/features/career-page-builder/",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a career page builder, and how does it differ from a general website builder?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A career page builder is a solution for building a company career site, posting job opportunities and accepting candidate applications. Unlike a general website builder, it is specifically designed for candidate recruitment and employer branding."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does a career page builder support employer branding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A career page builder allows companies to customize their logo, brand colors, imagery and company description. It helps candidates understand the company's identity, culture and work environment before applying."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a career page builder, an ATS, and a job board?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A career page builder creates a dedicated recruitment page for your company. An applicant tracking system (ATS) manages applications and candidate progress throughout the hiring process. A job board helps to advertise job vacancies to a larger audience of individuals looking for employment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to launch a basic branded career page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The setup time for a basic branded career page depends on your branding materials and job listings. With a no-code career page builder like Novara, recruiters can easily build and publish a career page without waiting for a developer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should a small business put on its career page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A small business should include its company introduction, workplace culture, employee benefits, open positions and clear application instructions. The career page should also be mobile-friendly and easy to navigate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the career page included in my Novara plan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check your Novara subscription details or contact the sales team to confirm career page builder availability under your plan."
+          }
+        }
+      ]
+    }
+  ],
+  "secure-recruitment-platform": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://novara.my/features/secure-recruitment-platform/#software",
+      "name": "Secure Recruitment Platform with Team and Access Controls | Novara",
+      "url": "https://novara.my/features/secure-recruitment-platform/",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Recruitment Software",
+      "operatingSystem": "Web browser",
+      "description": "Novara is a secure recruitment platform where you decide who joins your recruitment team and what each person sees. Role-based permissions control is managed from a single admin dashboard. The candidate information for each company remains isolated from the other accounts.",
+      "keywords": [
+        "secure recruitment platform",
+        "recruitment platform access control",
+        "role-based access control",
+        "recruitment team management",
+        "multi-tenant recruitment platform",
+        "recruitment software security",
+        "company data isolation",
+        "AI provider configuration"
+      ],
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Recruitment agencies, employers, recruiters, hiring managers and platform administrators"
+      },
+      "featureList": [
+        "Set Up Company Profiles and Recruitment Settings in One Place",
+        "Keep company information up to date.",
+        "Configure company-specific recruitment settings.",
+        "Maintain separate company configurations.",
+        "Invite and Manage Your Recruitment Team in One Place",
+        "Send and manage team invitations.",
+        "Track individual user status.",
+        "Deactivate access when employees leave.",
+        "Control Recruitment Platform Access with Role-Based Permissions",
+        "Assign permissions based on job responsibilities.",
+        "Apply the principle of least privilege.",
+        "Prevent unauthorized access to recruitment data.",
+        "Multi-Tenant Recruitment Platform: Keep Each Company's Data Isolated",
+        "Separate candidate pools",
+        "Private hiring pipelines",
+        "Isolated resumes and files",
+        "No cross-company search",
+        "Configure Your Preferred AI Provider and Model",
+        "Avoid dependency on a single AI provider.",
+        "Select AI models based on recruitment needs.",
+        "Align AI configuration with security policies.",
+        "Oversee Companies, Users and Settings from a Central Admin Panel",
+        "Oversee company configurations.",
+        "Manage team access and role-based permissions.",
+        "Review AI provider and model configurations.",
+        "Secure Employer Registration and Account Login",
+        "Verification at sign-up",
+        "Encrypted password storage",
+        "Self-service password reset",
+        "Automatic session timeout",
+        "Register Your Company Account",
+        "Set Up Your Company Profile and Settings",
+        "Invite Your Recruitment Team",
+        "Assign Roles and Permissions",
+        "Configure Your AI Provider",
+        "Work in an Isolated Company Workspace"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Novara",
+        "url": "https://novara.my/",
+        "description": "Resume screening, AI interviews and your hiring pipeline in one platform."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://novara.my/features/secure-recruitment-platform/#faq",
+      "url": "https://novara.my/features/secure-recruitment-platform/",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What makes a recruitment platform secure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A secure recruitment platform controls who gets in and what each user can see. It also separates each company's candidate data from the others, ensuring that no company can see another company's candidate records. Novara does this with authenticated login, team invitations, role-based permissions and data isolation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is role-based access control in recruitment software?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Role-based access control (RBAC) gives users permissions based on their role, not one by one. A recruiter and a hiring manager can each see different modules. When someone's job changes, their role is updated instead of editing every setting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I control what each recruiter or hiring manager can see?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Admins use a permission matrix to decide what each role can view, create, edit or manage. After assigning a role, the assigned person will only see the different modules that are available in the role."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I choose which AI provider and model my team uses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can keep the default AI configuration or connect your own provider, such as OpenAI, Anthropic, Mistral or xAI, with your API key. Admins set the provider and model from AI Configuration Settings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Novara offer company-specific file storage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Resumes and other files uploaded by a company stay inside that company's workspace. They're not accessible to users from other companies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get started with Novara?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Register your employer account, then set up your company profile and recruitment settings. Next, invite your team and assign their roles. If you want to see the setup first, book a demo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Novara keep each company's data separate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Companies are all tenants of the platform. Each candidate record, job, and file is associated with one company workspace, and access to them is validated for every request. A user in one company cannot access the data of another company."
           }
         }
       ]

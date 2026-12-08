@@ -27,11 +27,9 @@ const { blocks, toc } = withHeadingIds(source);
 const url = new URL(postHref(post.slug), Astro.site ?? Astro.url).href;
 const related = relatedPosts(post, blogPosts);
 const seo = postSeoMeta(post);
-const schemas = postSchemas(post, blocks, Astro.site ?? Astro.url);
-/** Parents only: Seo adds the post itself from `seo.breadcrumbLabel` or the page title. */
-const breadcrumbs = [{ name: blog.post.crumbs.blog, path: '/blog' }];
+const jsonLd = { '@context': 'https://schema.org', '@graph': postSchemas(post, blocks, Astro.site ?? Astro.url) };
 ---
-<Page title={post.title} description={post.excerpt} {seo} pageTitle={post.title} {schemas} {breadcrumbs}>
+<Page title={post.title} description={post.excerpt} {seo} pageTitle={post.title} {jsonLd}>
   <PostHero post={post} url={url} />
 
   <section class="border-t border-border-secondary bg-white">
