@@ -59,9 +59,23 @@ const schemaCopy: Record<string, { description: string; caption: string; section
     keywords: ['sourcing in recruitment', 'recruitment sourcing', 'candidate sourcing', 'talent sourcing', 'recruitment sourcing strategy', 'types of sourcing in recruitment', 'candidate sourcing process', 'automated sourcing', 'talent acquisition', 'sourcing metrics'],
     minutes: 14,
   },
+  'customizable-recruitment-workflows': {
+    description: 'Customizable recruitment workflows help businesses build a hiring process around the actual work. Learn how to customize, build, and automate recruitment workflows for different hiring needs.',
+    caption: 'Customizable Recruitment Workflows',
+    sections: ['What Are Customizable Recruitment Workflows?', "Why One Pipeline Breaks When You're Hiring for More Than One Kind of Role?", 'What You Should Be Able to Change in a Recruitment Workflow?', 'How Do Customizable Recruitment Workflows Improve Your Hiring Process?', 'How to Build Recruitment Workflows for Different Hiring Needs?', 'When Customizable Recruitment Workflows Go Too Far?', 'How Can You Automate Recruitment Tasks to Save Time?', 'How Does Recruitment Automation Improve Hiring Results?', 'How to Evaluate Recruitment Platforms for Workflow Automation?', 'Essential Integrations for Recruitment Workflow Automation', 'Build a More Flexible and Efficient Recruitment Process', 'Frequently Asked Questions'],
+    keywords: ['customizable recruitment workflows', 'recruitment workflows', 'customizable hiring workflows', 'recruitment workflow automation', 'recruitment automation', 'recruitment process', 'ATS workflow customization', 'hiring workflow', 'recruitment workflow management', 'recruitment platform', 'automated recruitment tasks', 'recruitment workflow integrations'],
+    minutes: 16,
+  },
+  'ai-recruiting-trends': {
+    description: 'Explore the top AI recruiting trends for 2026, including agentic AI, generative AI, skills-based hiring, interview intelligence, predictive analytics, AI governance and the changing role of human recruiters.',
+    caption: 'AI recruiting trends every recruiter should know',
+    sections: ['What Are the Top AI Recruiting Trends?', 'Agentic AI Automating End-to-End Recruiting Workflows', 'Generative AI for Job Descriptions and Outreach', 'Skills Based Hiring Powered by AI Skills Taxonomy', 'AI Interview Intelligence and Adaptive Screening', 'Predictive Analytics for Quality of Hire and Retention', 'Talent Intelligence Platforms Replacing Point Solutions', 'Talent Intelligence Platforms Are Replacing Fragmented Tools', 'AI Governance, Bias Audits & Compliance Mandates', 'The Human Recruiter Renaissance', 'Why the Candidate Trust Gap Could Be Your Biggest AI Recruiting Risk?', 'Summing Up'],
+    keywords: ['AI recruiting trends', 'AI recruitment trends 2026', 'AI in recruitment', 'agentic AI in recruitment', 'generative AI recruiting', 'AI powered skills based hiring', 'AI interview intelligence', 'predictive talent analytics', 'talent intelligence platforms', 'AI recruitment automation', 'AI recruitment governance', 'AI hiring bias', 'candidate trust', 'AI recruiting software', 'future of recruitment'],
+    minutes: 12,
+  },
 };
 
-/** JSON-LD nodes for a post, added to the page graph. Shape from the blog schema doc. */
+/** JSON-LD nodes for a post. The post page passes these as its whole graph, so nodes that are not in the marketing doc are not added. */
 export function postSchemas(post: BlogPost, blocks: readonly PostBlock[], site: URL | string): Record<string, unknown>[] {
   const origin = new URL(site).origin;
   const page = new URL(postHref(post.slug), site).href;
