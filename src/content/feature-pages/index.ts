@@ -17,8 +17,8 @@ export const featurePages: Partial<Record<string, FeaturePageContent>> = {
   'ai-interview-platform': aiInterviewAndEvaluation,
   'anti-cheat-monitoring': antiCheatMonitoring,
   'interview-scheduling-software': interviewDashboard,
-  'pipeline-and-candidate-management': pipelineAndCandidateManagement,
+  'recruitment-pipeline-management-software': pipelineAndCandidateManagement,
   'candidate-experience-software': candidateExperience,
-  'career-page-and-branding': careerPageAndBranding,
-  'team-security-and-platform': teamSecurityAndPlatform,
+  'career-page-builder': careerPageAndBranding,
+  'secure-recruitment-platform': teamSecurityAndPlatform,
 };
