@@ -16,7 +16,7 @@
       "type": "text",
       "required": true,
       "minLength": 1,
-      "maxLength": 63
+      "maxLength": 145
     }
   }
 }

@@ -10,7 +10,7 @@
       "type": "string",
       "required": true,
       "minLength": 1,
-      "maxLength": 46
+      "maxLength": 71
     },
     "intro": {
       "type": "text",

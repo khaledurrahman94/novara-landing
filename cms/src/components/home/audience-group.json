@@ -16,7 +16,7 @@
       "type": "text",
       "required": true,
       "minLength": 1,
-      "maxLength": 130
+      "maxLength": 220
     },
     "built": {
       "type": "component",
@@ -36,7 +36,7 @@
     },
     "tagline": {
       "type": "string",
-      "maxLength": 40
+      "maxLength": 63
     }
   }
 }

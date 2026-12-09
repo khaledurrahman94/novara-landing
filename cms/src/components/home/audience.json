@@ -28,7 +28,7 @@
     },
     "intro": {
       "type": "text",
-      "maxLength": 120
+      "maxLength": 277
     }
   }
 }

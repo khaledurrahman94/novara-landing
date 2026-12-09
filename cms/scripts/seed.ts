@@ -4,8 +4,9 @@
  *   pnpm seed            create what is missing, leave anything that exists alone
  *   pnpm seed --force    overwrite the draft with the copy files and publish again
  *
- * Reads src/content/home.ts and public/robots.txt from SEED_SRC_DIR
- * (default: the repo root; the Docker image ships them under /seed). No strings are duplicated here.
+ * Reads src/content/home.ts from SEED_SRC_DIR (default: the repo root; the Docker image ships it
+ * under /seed). robots.txt is read from public/robots.txt there if it exists, otherwise it gets the
+ * same allow-all default the site's src/pages/robots.txt.ts serves without Strapi.
  * A seed run never triggers a deploy, whatever DEPLOY_HOOK_URL says.
  */
 import fs from 'node:fs';
@@ -15,6 +16,8 @@ import { compileStrapi, createStrapi } from '@strapi/strapi';
 
 const srcDir = path.resolve(process.env.SEED_SRC_DIR ?? path.join(__dirname, '..', '..'));
 const force = process.argv.includes('--force');
+/** Same fallback as the site's src/pages/robots.txt.ts. */
+const DEFAULT_ROBOTS_TXT = 'User-agent: *\nAllow: /\n';
 
 type Copy = typeof import('../../src/content/home').home;
 
@@ -88,10 +91,11 @@ const homeData = (copy: Copy) => ({
 });
 
 const siteSettingsData = () => {
+  // public/robots.txt left git when the site started generating it; keep reading it only as an override.
   const robots = path.join(srcDir, 'public', 'robots.txt');
-  if (!fs.existsSync(robots)) throw new Error(`robots.txt not found: ${robots}`);
+  const robotsTxt = fs.existsSync(robots) ? fs.readFileSync(robots, 'utf8') : DEFAULT_ROBOTS_TXT;
   // defaultOgImage stays empty until the 1200x630 PNG exists.
-  return { siteName: 'Novara', titleTemplate: '%s | Novara', robotsTxt: fs.readFileSync(robots, 'utf8') };
+  return { siteName: 'Novara', titleTemplate: '%s | Novara', robotsTxt };
 };
 
 async function main() {
@@ -137,6 +141,13 @@ async function main() {
 main()
   .then(() => process.exit(0))
   .catch((error) => {
+    // Strapi validation errors nest the useful part (field path + message) where console.error elides it.
+    const fieldErrors = error?.details?.errors as { path?: string[]; message?: string }[] | undefined;
+    if (fieldErrors?.length) {
+      console.error(`${error.message}:`);
+      for (const e of fieldErrors) console.error(`  ${(e.path ?? []).join('.')}: ${e.message}`);
+      process.exit(1);
+    }
     console.error(error);
     process.exit(1);
   });
