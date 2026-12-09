@@ -14,6 +14,15 @@ type PostSeed = Omit<BlogPost, 'readMinutes' | 'body'> & { readMinutes?: number 
 
 const posts: PostSeed[] = [
   {
+    slug: 'applicant-tracking-system',
+    title: 'Applicant Tracking System: How It Works and Key Benefits',
+    keywords: 'applicant tracking system',
+    excerpt: 'Learn how an applicant tracking system (ATS) helps businesses manage job applications, screen candidates, organise hiring workflows and improve recruitment efficiency.',
+    category: 'HR operations', author: team.novara, date: '2026-12-09',
+    image: { src: '/blog/applicant-tracking-system/applicant-tracking-system.webp', alt: 'Understanding an application tracking system: a Senior QA Engineer candidate card with a 92% AI match, marked moved to interview', width: 1920, height: 1080 },
+    cover: { icon: 'kanban', label: 'Hiring stages', value: '7' }, tags: ['applicant tracking system', 'hiring software'],
+  },
+  {
     slug: 'ai-recruiting-trends',
     title: 'AI Recruiting Trends Every Recruiter Should Know [2026]',
     keywords: 'AI recruiting trends',
