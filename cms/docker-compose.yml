@@ -1,4 +1,4 @@
-# Novara CMS: Strapi + Postgres 16. Run from cms/ after `cp .env.example .env` and filling it in.
+# Novara CMS: Strapi + MySQL 8. Run from cms/ after `cp .env.example .env` and filling it in.
 #   docker compose up -d --build
 #   docker compose exec strapi npm run seed     # once, on the first deploy
 # Settings in `environment:` below beat the same names in .env.
@@ -16,12 +16,12 @@ services:
       NODE_ENV: production
       HOST: 0.0.0.0
       PORT: "1337"
-      DATABASE_CLIENT: postgres
+      DATABASE_CLIENT: mysql
       DATABASE_HOST: db
-      DATABASE_PORT: "5432"
-      DATABASE_NAME: ${POSTGRES_DB:-strapi}
-      DATABASE_USERNAME: ${POSTGRES_USER:-strapi}
-      DATABASE_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      DATABASE_PORT: "3306"
+      DATABASE_NAME: ${MYSQL_DATABASE:-strapi}
+      DATABASE_USERNAME: ${MYSQL_USER:-strapi}
+      DATABASE_PASSWORD: ${MYSQL_PASSWORD:?Set MYSQL_PASSWORD in .env}
     depends_on:
       db:
         condition: service_healthy
@@ -33,21 +33,29 @@ services:
       - uploads:/app/public/uploads
 
   db:
-    image: postgres:16-alpine
+    image: mysql:8
     restart: unless-stopped
     environment:
-      POSTGRES_DB: ${POSTGRES_DB:-strapi}
-      POSTGRES_USER: ${POSTGRES_USER:-strapi}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-strapi}
+      MYSQL_USER: ${MYSQL_USER:-strapi}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?Set MYSQL_PASSWORD in .env}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Set MYSQL_ROOT_PASSWORD in .env}
+    command:
+      # utf8mb4 end to end: Strapi stores emoji and non-latin copy in the same columns as ASCII.
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
     volumes:
-      - pgdata:/var/lib/postgresql/data
+      - mysqldata:/var/lib/mysql
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u root -p\"$$MYSQL_ROOT_PASSWORD\" --silent"]
       interval: 5s
       timeout: 5s
       retries: 10
-    # No published ports: only the strapi service reaches the database.
+    # Published on localhost so Strapi can also run on the host (pnpm dev, pnpm seed) against the same
+    # database. The strapi service always uses db. Remove this when nothing on the host needs MySQL.
+    ports:
+      - "127.0.0.1:3306:3306"
 
 volumes:
-  pgdata:
+  mysqldata:
   uploads:

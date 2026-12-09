@@ -19,7 +19,7 @@ Fill `.env`. Every variable is explained in `cms/.env.example`; the ones you mus
 |---|---|
 | `APP_KEYS` | four secrets, comma-separated |
 | `API_TOKEN_SALT`, `ADMIN_JWT_SECRET`, `TRANSFER_TOKEN_SALT`, `ENCRYPTION_KEY` | one secret each |
-| `POSTGRES_PASSWORD` | one secret (`POSTGRES_DB` and `POSTGRES_USER` default to `strapi`) |
+| `MYSQL_PASSWORD`, `MYSQL_ROOT_PASSWORD` | one secret each (`MYSQL_DATABASE` and `MYSQL_USER` default to `strapi`) |
 | `PUBLIC_URL`, `IS_PROXIED` | `https://cms.novara.my`, `true` |
 | `S3_BUCKET`, `S3_ENDPOINT`, `S3_REGION`, `S3_ACCESS_KEY_ID`, `S3_SECRET_ACCESS_KEY`, `S3_PUBLIC_URL` | your bucket. Leave `S3_ACL` empty unless the bucket needs ACLs |
 | `SITE_URL`, `PREVIEW_SECRET` | the site's origin, and one secret you also set on the site |
@@ -29,7 +29,7 @@ Never commit `.env`. Keep a copy in your password manager: losing `ENCRYPTION_KE
 
 ### Start
 ```bash
-docker compose up -d --build        # Strapi on 127.0.0.1:1337, Postgres 16 on a volume
+docker compose up -d --build        # Strapi on 127.0.0.1:1337, MySQL 8 on a volume
 docker compose logs -f strapi       # wait for "Strapi started successfully"
 ```
 Strapi listens on localhost only. Point a reverse proxy at it. Caddy is one line: `cms.novara.my { reverse_proxy 127.0.0.1:1337 }`. A cloud load balancer works too; keep `IS_PROXIED=true`.
@@ -63,21 +63,21 @@ After a publish, unpublish, delete or media change, Strapi waits 60 seconds, the
 Which one applies depends on how the site deploys (see Site, below). Check it: publish something, wait a minute, then `docker compose logs strapi | grep rebuild`. A failed hook is retried twice and then logged; trigger the deploy by hand.
 
 ### Backups
-Nightly `pg_dump` on the VM (`/opt/novara/backup.sh`, mode 755):
+Nightly `mysqldump` on the VM (`/opt/novara/backup.sh`, mode 755):
 ```bash
 #!/bin/sh
 set -eu
 cd /opt/novara/cms
-docker compose exec -T db pg_dump -U strapi -d strapi -Fc > "/var/backups/novara/strapi-$(date +%F).dump"
-find /var/backups/novara -name 'strapi-*.dump' -mtime +14 -delete
+docker compose exec -T db sh -c 'exec mysqldump -u"$MYSQL_USER" -p"$MYSQL_PASSWORD" --single-transaction --routines --triggers "$MYSQL_DATABASE"' > "/var/backups/novara/strapi-$(date +%F).sql"
+find /var/backups/novara -name 'strapi-*.sql' -mtime +14 -delete
 ```
-`0 2 * * * /opt/novara/backup.sh` in the crontab, and copy `/var/backups/novara` off the VM. Media lives in the bucket: turn on versioning there. Restore into an empty database: `docker compose exec -T db pg_restore -U strapi -d strapi --clean --if-exists < strapi-YYYY-MM-DD.dump`. Test a restore before you need one.
+`0 2 * * * /opt/novara/backup.sh` in the crontab, and copy `/var/backups/novara` off the VM. Media lives in the bucket: turn on versioning there. Restore into an empty database: `docker compose exec -T db sh -c 'exec mysql -u"$MYSQL_USER" -p"$MYSQL_PASSWORD" "$MYSQL_DATABASE"' < strapi-YYYY-MM-DD.sql`. Test a restore before you need one.
 
 ### Upgrades
 1. Take a backup (above).
-2. `cd cms && pnpm run upgrade:dry`, read it, then `pnpm run upgrade` (Strapi's codemods; plain `pnpm upgrade` is pnpm's own command, not this one). Run `pnpm build` and `pnpm seed` locally on SQLite first. Commit `package.json` and `pnpm-lock.yaml`.
+2. `cd cms && pnpm run upgrade:dry`, read it, then `pnpm run upgrade` (Strapi's codemods; plain `pnpm upgrade` is pnpm's own command, not this one). Run `pnpm build` and `pnpm seed` locally on MySQL first. Commit `package.json` and `pnpm-lock.yaml`.
 3. On the VM: `git pull && cd cms && docker compose up -d --build`.
-4. Postgres 16 minor updates: `docker compose pull db && docker compose up -d db`. A major version needs a dump and restore into a new volume.
+4. MySQL 8 minor updates: `docker compose pull db && docker compose up -d db`. A major version needs a dump and restore into a new volume.
 5. Roll back: check out the previous commit, `docker compose up -d --build`, and restore the dump if the schema moved.
 
 Schemas are code (`cms/src/api/*/content-types`, `cms/src/components`). The Content-Type Builder only works in local dev. Change a schema locally, commit it, deploy.

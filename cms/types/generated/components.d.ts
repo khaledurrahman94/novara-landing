@@ -57,10 +57,6 @@ export interface HomeAudienceGroup extends Struct.ComponentSchema {
         maxLength: 130;
         minLength: 1;
       }>;
-    tagline: Schema.Attribute.String &
-      Schema.Attribute.SetMinMaxLength<{
-        maxLength: 40;
-      }>;
     label: Schema.Attribute.String &
       Schema.Attribute.Required &
       Schema.Attribute.SetMinMaxLength<{
@@ -71,11 +67,15 @@ export interface HomeAudienceGroup extends Struct.ComponentSchema {
       Schema.Attribute.Required &
       Schema.Attribute.SetMinMax<
         {
-          max: 5;
+          max: 9;
           min: 3;
         },
         number
       >;
+    tagline: Schema.Attribute.String &
+      Schema.Attribute.SetMinMaxLength<{
+        maxLength: 40;
+      }>;
   };
 }
 
@@ -111,13 +111,13 @@ export interface HomeClose extends Struct.ComponentSchema {
     line: Schema.Attribute.Text &
       Schema.Attribute.Required &
       Schema.Attribute.SetMinMaxLength<{
-        maxLength: 77;
+        maxLength: 100;
         minLength: 1;
       }>;
     title: Schema.Attribute.String &
       Schema.Attribute.Required &
       Schema.Attribute.SetMinMaxLength<{
-        maxLength: 46;
+        maxLength: 60;
         minLength: 1;
       }>;
   };
@@ -164,7 +164,7 @@ export interface HomeFaq extends Struct.ComponentSchema {
     title: Schema.Attribute.String &
       Schema.Attribute.Required &
       Schema.Attribute.SetMinMaxLength<{
-        maxLength: 34;
+        maxLength: 45;
         minLength: 1;
       }>;
   };
@@ -186,7 +186,7 @@ export interface HomeFaqItem extends Struct.ComponentSchema {
     question: Schema.Attribute.String &
       Schema.Attribute.Required &
       Schema.Attribute.SetMinMaxLength<{
-        maxLength: 62;
+        maxLength: 80;
         minLength: 1;
       }>;
   };
@@ -199,23 +199,19 @@ export interface HomeFooter extends Struct.ComponentSchema {
     displayName: 'Footer';
   };
   attributes: {
+    address: Schema.Attribute.Text &
+      Schema.Attribute.SetMinMaxLength<{
+        maxLength: 120;
+      }>;
     copyright: Schema.Attribute.String &
       Schema.Attribute.Required &
       Schema.Attribute.SetMinMaxLength<{
         maxLength: 17;
         minLength: 1;
       }>;
-    address: Schema.Attribute.Text &
-      Schema.Attribute.SetMinMaxLength<{
-        maxLength: 120;
-      }>;
     email: Schema.Attribute.String &
       Schema.Attribute.SetMinMaxLength<{
         maxLength: 80;
-      }>;
-    phone: Schema.Attribute.String &
-      Schema.Attribute.SetMinMaxLength<{
-        maxLength: 30;
       }>;
     line: Schema.Attribute.Text &
       Schema.Attribute.Required &
@@ -234,6 +230,10 @@ export interface HomeFooter extends Struct.ComponentSchema {
       Schema.Attribute.SetMinMaxLength<{
         maxLength: 200;
         minLength: 1;
+      }>;
+    phone: Schema.Attribute.String &
+      Schema.Attribute.SetMinMaxLength<{
+        maxLength: 30;
       }>;
   };
 }
@@ -352,18 +352,18 @@ export interface HomePlatform extends Struct.ComponentSchema {
       Schema.Attribute.Required;
     interviews: Schema.Attribute.Component<'home.tile', false> &
       Schema.Attribute.Required;
-    jobs: Schema.Attribute.Component<'home.tile', false> &
-      Schema.Attribute.Required;
-    pipeline: Schema.Attribute.Component<'home.tile', false> &
-      Schema.Attribute.Required;
-    scheduling: Schema.Attribute.Component<'home.tile', false> &
-      Schema.Attribute.Required;
     intro: Schema.Attribute.Text &
       Schema.Attribute.Required &
       Schema.Attribute.SetMinMaxLength<{
         maxLength: 230;
         minLength: 1;
       }>;
+    jobs: Schema.Attribute.Component<'home.tile', false> &
+      Schema.Attribute.Required;
+    pipeline: Schema.Attribute.Component<'home.tile', false> &
+      Schema.Attribute.Required;
+    scheduling: Schema.Attribute.Component<'home.tile', false> &
+      Schema.Attribute.Required;
     title: Schema.Attribute.String &
       Schema.Attribute.Required &
       Schema.Attribute.SetMinMaxLength<{

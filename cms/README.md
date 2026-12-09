@@ -2,15 +2,20 @@
 
 Strapi 5 (TypeScript) for the Novara marketing site. Editors change words, images and SEO here. Structure and motion live in the Astro site. Rules and contracts: `docs/implementation/05-cms.md`. Home fields: `docs/implementation/05a-home-fields.md`. Deploying: `docs/deploy.md`.
 
-## Run locally (SQLite, no Docker)
+## Run locally (MySQL via Docker)
+
+Start the database, then Strapi against it:
 
 ```bash
 cd cms
-cp .env.example .env     # then fill the five secrets; see the comment at the top of the file
+cp .env.example .env     # then fill the five secrets plus MYSQL_PASSWORD; see the comment at the top of the file
+docker compose up -d db  # MySQL 8 on a volume, published on 127.0.0.1:3306 only
 pnpm install
 pnpm seed                # fills site-settings and home from ../src/content/home.ts, then publishes. Safe to repeat.
 pnpm dev                 # http://localhost:1337/admin (first run asks for the first admin)
 ```
+
+`DATABASE_HOST` in `.env` is `127.0.0.1`, where compose publishes MySQL. The `strapi` container ignores it and uses `db`, the compose service name. To run Strapi against a MySQL outside compose, point `DATABASE_HOST`/`DATABASE_PORT` at it and leave the `docker compose up -d db` step out. `DATABASE_CLIENT=sqlite` with `DATABASE_FILENAME` still works for a throwaway local database, but MySQL is what production runs on.
 
 `pnpm build` compiles the TypeScript and the admin panel. `pnpm start` runs the build. `pnpm seed --force` overwrites the draft with the copy files and publishes again.
 
