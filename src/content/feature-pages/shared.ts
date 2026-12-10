@@ -1,6 +1,6 @@
 import type { Cta, Shot } from './types';
 
-export const DEMO_HREF = '/contact';
+export const DEMO_HREF = '/contact/';
 
 export const featureCopy = {
   step: 'Step',

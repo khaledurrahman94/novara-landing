@@ -20,7 +20,7 @@ export const blog = {
       fallback: 'Subscriptions open soon. Please check back.',
     },
     note: 'We care about your data. Read our',
-    privacy: { label: 'privacy policy', href: '/terms-policies' },
+    privacy: { label: 'privacy policy', href: '/terms-policies/' },
   },
   index: {
     title: 'Resources and Insights',
@@ -59,7 +59,7 @@ export const blog = {
     badge: 'Hire with evidence, not guesswork',
     title: 'Ready to Make Hiring Smarter?',
     line: 'See how Novara screens, interviews and ranks candidates for your next open role.',
-    cta: { label: 'Hire the best team', href: '/contact' },
+    cta: { label: 'Hire the best team', href: '/contact/' },
     /** Decorative product chips around the heading (hidden on phones). */
     chips: [
       { text: 'Interview scheduled · Tue 10:30', tone: 'warning' },

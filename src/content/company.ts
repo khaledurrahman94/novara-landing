@@ -64,7 +64,7 @@ export const company = {
       title: 'Get Started with Novara',
       line: 'Discover a more structured way to manage recruitment and evaluate candidates.',
       primary: { label: 'Get Started', href: ONBOARDING_HREF },
-      secondary: { label: 'Contact Us', href: '/contact' },
+      secondary: { label: 'Contact Us', href: '/contact/' },
     },
   },
   contact: {
@@ -103,6 +103,6 @@ export const company = {
     title: 'Pricing',
     heading: 'Talk to us about pricing',
     line: 'Please contact us and we will be happy to share pricing details for your team.',
-    secondary: { label: 'Contact us', href: '/contact' },
+    secondary: { label: 'Contact us', href: '/contact/' },
   },
 } as const;
