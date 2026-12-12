@@ -11,6 +11,7 @@ import CareerSetup from '../shared/ui/CareerSetup.astro';
 import AnalyticsView from '../shared/ui/AnalyticsView.astro';
 import Chip from '../shared/ui/Chip.astro';
 import Icon from '../shared/ui/Icon.astro';
+import Inline from '../blog/post/Inline.astro';
 const { platform } = home;
 const t = platform.tiles;
 const tile = 'group relative flex min-w-0 flex-col bg-white p-6 sm:p-8';
@@ -29,7 +30,7 @@ const trendJson = JSON.stringify({ tabs: trendTabs, data: platform.trend, weeks:
   <div data-platform class="home-platform">
     <div class="grid items-start gap-8 px-5 sm:px-8 md:px-12 lg:grid-cols-12 lg:gap-12" data-reveal>
       <div class="rounded-lg border border-border-secondary bg-bg p-5 lg:col-span-4 lg:mt-3">
-        <p class="m-0 text-[0.9375rem] leading-relaxed text-text-secondary">{platform.intro}</p>
+        <p class="m-0 text-[0.9375rem] leading-relaxed text-text-secondary"><Inline text={platform.intro} /></p>
       </div>
       <h2 data-speed="0.1" id="platform-title" class="m-0 max-w-[36rem] text-[clamp(2rem,1.2rem+2.8vw,3.5rem)] font-semibold leading-[1.05] tracking-[-0.03em] lg:col-span-8">{platform.title}</h2>
     </div>
@@ -106,7 +107,7 @@ const trendJson = JSON.stringify({ tabs: trendTabs, data: platform.trend, weeks:
 
       <article data-tile="interviews" aria-labelledby="t-interviews" class:list={[tile, 'xl:col-span-3']}>
         <h3 id="t-interviews" class={tileTitle}>{t.interviews.title}</h3>
-        <p class={tileLine}>{t.interviews.line}</p>
+        <p class={tileLine}><Inline text={t.interviews.line} /></p>
         <figure class={plate}>
           <InterviewSchedule />
           <figcaption class="sr-only">Interview dashboard with completed, rescheduled, booked and expired counts and the scheduled interviews table.</figcaption>
@@ -115,7 +116,7 @@ const trendJson = JSON.stringify({ tabs: trendTabs, data: platform.trend, weeks:
 
       <article data-tile="career" aria-labelledby="t-career" class:list={[tile, 'xl:col-span-3']}>
         <h3 id="t-career" class={tileTitle}>{t.career.title}</h3>
-        <p class={tileLine}>{t.career.line}</p>
+        <p class={tileLine}><Inline text={t.career.line} /></p>
         <figure class:list={[plate, 'flex-col gap-3!']}>
           <div class="w-full"><CareerSetup /></div>
           <div class="self-start">

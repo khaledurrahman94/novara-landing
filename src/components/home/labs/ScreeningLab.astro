@@ -6,6 +6,7 @@ import { role } from '../../../data/demo';
 import Row from './screening/Row.astro';
 import ResumeCard from './screening/ResumeCard.astro';
 import { copy } from './screening/copy';
+import Inline from '../../blog/post/Inline.astro';
 import { APPLICANTS, REQS, defaultActive, rank, score } from './screening/model';
 import './screening/screening.css';
 /** Screen: every resume read against the job. Self-contained, boots itself, cleans up. */
@@ -21,7 +22,7 @@ const panel = 'rounded-lg border border-border-secondary bg-white shadow-md';
 <Section id={id} tone={tone} labelledby={`${id}-title`} class={cls}>
   <div class="grid items-end gap-6 lg:grid-cols-12 lg:gap-16">
     <h2 id={`${id}-title`} class:list={[h2, 'lg:col-span-7']}>{copy.title}</h2>
-    <p class="m-0 max-w-[30rem] text-lg leading-relaxed text-text-secondary lg:col-span-5">{copy.sub}</p>
+    <p class="m-0 max-w-[30rem] text-lg leading-relaxed text-text-secondary lg:col-span-5"><Inline text={copy.sub} /></p>
   </div>
 
   <Figure caption={copy.caption} tone={tone === 'plate' ? 'white' : 'plate'} class="mt-12">

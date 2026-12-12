@@ -14,7 +14,7 @@ export const candidateExperience: FeaturePageContent = {
   hero: {
     title: 'Candidate Experience Software for a Smoother Hiring Journey',
     text: 'Give candidates a dedicated portal to register, find jobs and submit applications. Novara offers a candidate portal that allows candidates to view recommended jobs, track application status and receive interview invitations. This reduces follow-up questions for recruiters and improves the candidate experience.',
-    ctas: demoAndExplore('#registration'),
+    ctas: demoAndExplore(),
     visual: img('candidate-overview', 'Candidate portal showing application progress, an interview reminder, and a cover letter upload', 767, 634, 'png'),
   },
   groups: [

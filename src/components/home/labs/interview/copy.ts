@@ -26,7 +26,7 @@ export const kinds: readonly KindMeta[] = [
 export const lab = {
   id: 'interview-lab',
   title: 'Anti-Cheat Monitoring for AI Interviews',
-  sub: "The strong AI interview monitoring system of Novara flags activities like candidates switch tabs, exit full-screen mode, or paste text for review. Recruiters can investigate potential interview fraud, verify candidate authenticity, and protect interview integrity before shortlisting.",
+  sub: "The strong [AI interview monitoring system](/features/ai-interview-platform/) of Novara flags activities like candidates switch tabs, exit full-screen mode, or paste text for review. Recruiters can investigate potential interview fraud, verify candidate authenticity, and protect interview integrity before shortlisting.",
   frameLabel: 'Interactive AI interview demo',
   intro: "Hi, I'm Novara's AI interviewer. Let's begin.",
   cue: 'Scroll to start the interview',

@@ -4,6 +4,7 @@ import CtaGroup from '../ui/CtaGroup.astro';
 import PointList from '../ui/PointList.astro';
 import ShotPlate from '../ui/ShotPlate.astro';
 import { type } from '../ui/typography';
+import Inline from '../../blog/post/Inline.astro';
 
 interface Props {
   row: FeatureRowContent;
@@ -20,7 +21,7 @@ const visualFirst = row.side !== 'right';
     )}
     {row.eyebrow && <p class={type.eyebrow}>{row.eyebrow}</p>}
     <Heading class={level === 3 ? type.h3 : type.h2}>{row.title}</Heading>
-    <p class:list={[level === 3 ? type.body : type.lead, 'max-w-[32rem]']}>{row.text}</p>
+    <p class:list={[level === 3 ? type.body : type.lead, 'max-w-[32rem]']}><Inline text={row.text} /></p>
     {row.pointsTitle && row.points && <p class:list={['m-0 mt-1 font-semibold text-text-primary', type.bodySize]}>{row.pointsTitle}</p>}
     {row.points && <PointList points={row.points} class="mt-1" />}
     {row.ctas && <CtaGroup ctas={row.ctas} stackOnPhone class="pt-3" />}

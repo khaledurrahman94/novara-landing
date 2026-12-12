@@ -9,5 +9,5 @@ const { text } = Astro.props;
 ---
 {inlineParts(text).map((p) =>
   p.kind === 'bold' ? <strong>{p.text}</strong>
-  : p.kind === 'link' ? <a href={p.href} {...linkAttrs(p.href, p.flags)}>{p.text}</a>
+  : p.kind === 'link' ? <a href={p.href} {...linkAttrs(p.href, p.flags)} class="text-primary-700 underline underline-offset-[3px]">{p.text}</a>
   : p.text)}

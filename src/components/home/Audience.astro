@@ -3,6 +3,7 @@ import { home } from '../../content/home';
 import Section from './Section.astro';
 import Button from './Button.astro';
 import Icon from '../shared/ui/Icon.astro';
+import Inline from '../blog/post/Inline.astro';
 const { audience } = home;
 const icons: Record<string, string> = { company: 'briefcase', role: 'user', industry: 'globe', agency: 'users' };
 ---
@@ -53,7 +54,7 @@ const icons: Record<string, string> = { company: 'briefcase', role: 'user', indu
               {g.points.map((pt) => (
                 <li class="flex items-start gap-3 text-[0.9375rem] leading-snug text-text-primary lg:text-sm lg:leading-tight">
                   <span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-primary-50 text-primary-700"><Icon name="check" size={12} /></span>
-                  <span>{pt}</span>
+                  <span><Inline text={pt} /></span>
                 </li>
               ))}
             </ul>

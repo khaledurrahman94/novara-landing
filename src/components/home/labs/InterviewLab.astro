@@ -4,6 +4,7 @@ import CandidateStage from './interview/CandidateStage.astro';
 import Ico from './interview/Ico.astro';
 import Report from './interview/Report.astro';
 import { lab, kinds } from './interview/copy';
+import Inline from '../../blog/post/Inline.astro';
 /**
  * InterviewLab: two surfaces. Left, what the candidate sees (a spoken, transcribed AI interview, no integrity UI).
  * Right, what only the hiring team sees (the integrity monitor). Real detections: tab, focus, copy / paste and
@@ -20,7 +21,7 @@ const h2 = 'm-0 text-[clamp(1.875rem,1.3rem+1.8vw,2.75rem)] font-semibold leadin
 
     <header class="max-w-[46rem]">
       <h2 id="il-title" class={h2}>{lab.title}</h2>
-      <p class="m-0 mt-5 max-w-[40rem] text-lg leading-relaxed text-text-secondary">{lab.sub}</p>
+      <p class="m-0 mt-5 max-w-[40rem] text-lg leading-relaxed text-text-secondary"><Inline text={lab.sub} /></p>
     </header>
 
     <figure class="m-0 mt-8 md:mt-10">
