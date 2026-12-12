@@ -183,15 +183,15 @@ export const home = {
   platform: {
     title: 'Manage Your Entire Recruitment Workflow into One Place',
     intro:
-      'Novara manages the entire recruitment process through automation and applicant tracking system that keeps candidate management, interview scheduling, and hiring analytics together, ensuring a smooth hiring pipeline for recruiters.',
+      'Novara manages the entire recruitment process through automation and [applicant tracking system](/features/recruitment-pipeline-management-software/) that keeps candidate management, interview scheduling, and hiring analytics together, ensuring a smooth hiring pipeline for recruiters.',
     tiles: {
       dashboard: { title: 'Dashboard', line: 'Active jobs, your to-dos, a jobs overview and recent activity in one view.' },
       jobs: { title: 'Jobs', line: 'Create AI-assisted job postings from descriptions, share across job boards, and track vacancy status.' },
       candidate: { title: 'Candidates Profile', line: 'Turn parsed resumes into organized candidate profiles with Job Fit Scores and interview history.' },
       pipeline: { title: 'Pipeline Board', line: 'See candidate stages and Job Fit Scores together, without opening every profile.' },
       scheduling: { title: 'Interview Scheduling', line: 'Set available interview slots and manage rescheduling while keeping a record of previous bookings.' },
-      interviews: { title: 'Interviews', line: 'Manage interview scheduling and stages, then review AI evaluations with your hiring team.' },
-      career: { title: 'Career Page', line: 'Publish a branded career page, then share job links or embed vacancies on your website.' },
+      interviews: { title: 'Interviews', line: '[Manage interview scheduling](/features/interview-scheduling-software/) and stages, then review AI evaluations with your hiring team.' },
+      career: { title: 'Career Page', line: 'Publish a [branded career page](/features/career-page-builder/), then share job links or embed vacancies on your website.' },
       analytics: { title: 'Analytics', line: 'Track application volumes, qualified candidates, and hiring trends over time with recruitment analytics.' },
     },
     copyEmbed: 'Copy embed code',
@@ -223,7 +223,7 @@ export const home = {
           'Create job postings with AI assistance.',
           'Rank applicants using AI Job Fit Scores.',
           'Automate initial screening with AI interviews.',
-          'Track candidates through your ATS hiring pipeline.',
+          'Track candidates through your [ATS hiring pipeline](/features/recruitment-pipeline-management-software/).',
         ],
       },
       {

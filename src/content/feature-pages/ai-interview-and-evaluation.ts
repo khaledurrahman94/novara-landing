@@ -43,7 +43,7 @@ export const aiInterviewAndEvaluation: FeaturePageContent = {
       rows: [
         {
           title: "Create Job-Specific AI Interviews in One Platform",
-          text: "Create structured interviews by defining job requirements, skills, interview format and duration. Every candidate for the same role answers the same questions and is assessed against the same criteria. Save interview templates for recurring or high-volume hiring. Manage jobs, resume screening, interviews and candidate evaluations within one AI interview platform.",
+          text: "Create structured interviews by defining job requirements, skills, interview format and duration. Every candidate for the same role answers the same questions and is assessed against the same criteria. Save interview templates for recurring or high-volume hiring. Manage jobs, [resume screening](/features/ai-resume-screening-software/), interviews and candidate evaluations within one AI interview platform.",
           points: ["Role-specific interview", "Consistent interview structure", "All in one for AI interviews"],
           ctas: rowCtas,
           side: 'left',
@@ -159,7 +159,7 @@ export const aiInterviewAndEvaluation: FeaturePageContent = {
     title: 'Frequently Asked Questions About Novara Interview Platform',
     items: [
       { q: "What is an AI interview platform?", a: "An AI interview platform conducts structured interviews and evaluates candidate responses against predefined criteria. It provides scores and evaluation reports to help recruiters assess and shortlist candidates." },
-      { q: "How can AI automate the interview process?", a: "AI can generate job-specific interview questions, conduct interviews, evaluate candidate responses and produce evaluation reports. This reduces manual screening and interview scheduling." },
+      { q: "How can AI automate the interview process?", a: "AI can generate job-specific interview questions, conduct interviews, evaluate candidate responses and produce evaluation reports. This reduces manual screening and [interview scheduling](/features/interview-scheduling-software/)." },
       { q: "Can AI interview multiple candidates simultaneously?", a: "Yes, AI interview software can perform multiple interviews without requiring a recruiter to attend each session. This is particularly useful for high-volume hiring." },
       { q: "Can AI interviews integrate with existing ATS software?", a: "Yes, AI interview software can integrate with existing ATS software depending on the integration capabilities of the software. Novara has a built-in applicant tracking system (ATS) and supports importing candidate and job data from existing ATS platforms." },
       { q: "Does Novara help with AI hiring regulations?", a: "Novara supports responsible AI hiring through consistent evaluation criteria, explainable scoring and human oversight. However, employers remain responsible for meeting applicable AI hiring regulations." },

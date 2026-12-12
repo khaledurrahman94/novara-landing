@@ -5,6 +5,7 @@ import Icon from '../../shared/ui/Icon.astro';
 import FeatureBand from '../ui/FeatureBand.astro';
 import FeatureButton from '../ui/FeatureButton.astro';
 import { type } from '../ui/typography';
+import Inline from '../../blog/post/Inline.astro';
 
 interface Props {
   why: FeaturePageContent['why'];
@@ -16,7 +17,7 @@ const id = featureCopy.sectionIds.why;
 <FeatureBand {id} {tone} labelledby={`${id}-title`} class="grid items-start gap-12 lg:grid-cols-12 lg:gap-20">
   <div class="flex flex-col gap-5 lg:sticky lg:top-24 lg:col-span-5">
     <h2 id={`${id}-title`} class={type.h2}>{why.title}</h2>
-    <p class:list={[type.lead, 'max-w-[30rem]']}>{why.text}</p>
+    <p class:list={[type.lead, 'max-w-[30rem]']}><Inline text={why.text} /></p>
     <div class="pt-2"><FeatureButton href={why.cta.href}>{why.cta.label}</FeatureButton></div>
   </div>
   <ul class="m-0 grid list-none gap-x-10 gap-y-9 p-0 sm:grid-cols-2 lg:col-span-7">

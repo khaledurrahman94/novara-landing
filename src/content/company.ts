@@ -27,7 +27,7 @@ export const company = {
     title: 'AI-Powered Recruitment. Built for Better Hiring Decisions.',
     intro: [
       'Novara is an AI-powered Applicant Tracking System (ATS) that helps organizations manage recruitment, evaluate candidates, and streamline hiring workflows through a single platform.',
-      'We combine applicant tracking with AI-powered resume analysis, job-fit scoring, and interview evaluation to help recruiters move beyond manual screening and fragmented recruitment processes.',
+      'We combine applicant tracking with [AI-powered resume analysis](/features/ai-resume-screening-software/), job-fit scoring, and interview evaluation to help recruiters move beyond manual screening and fragmented recruitment processes.',
     ],
     whatWeDo: {
       title: 'What We Do',
@@ -35,7 +35,7 @@ export const company = {
       items: [
         { title: 'AI Resume Analysis', text: 'Analyze candidate resumes to identify relevant skills, qualifications, and experience.' },
         { title: 'Job-Fit Scoring', text: 'Compare candidate profiles against job requirements and provide supporting explanations to help recruiters understand candidate-job alignment.' },
-        { title: 'AI Interview Evaluation', text: 'Conduct AI-powered interviews and generate structured evaluations to support candidate assessment.' },
+        { title: 'AI Interview Evaluation', text: 'Conduct [AI-powered interviews](/features/ai-interview-platform/) and generate structured evaluations to support candidate assessment.' },
         { title: 'Applicant Tracking', text: 'Manage job postings, applications, candidate progress, and recruitment stages in one place.' },
         { title: 'Recruitment Insights', text: 'Bring candidate information and AI-generated evaluations together to support more structured, informed recruitment workflows.' },
       ],

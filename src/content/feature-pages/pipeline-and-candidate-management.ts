@@ -103,7 +103,7 @@ export const pipelineAndCandidateManagement: FeaturePageContent = {
   },
   why: {
     title: 'Why Choose Novara for Candidate Pipeline Management?',
-    text: 'Novara recruitment pipeline management software is designed for recruiters, HR teams and hiring managers. It replaces scattered spreadsheets and manual tracking with a centralized candidate management system.',
+    text: 'Novara recruitment pipeline management software is designed for recruiters, HR teams and hiring managers. It replaces scattered spreadsheets and manual tracking with a [centralized candidate management system](/features/candidate-experience-software/).',
     cta: { label: 'Book Now', href: DEMO_HREF },
     reasons: [
       { icon: 'kanban', title: 'Visual Hiring Pipeline', text: "Identify candidates' status and track their progress on an interactive Kanban board." },

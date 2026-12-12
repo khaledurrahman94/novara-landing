@@ -2,7 +2,7 @@
 export const copy = {
   id: 'screen',
   title: 'Automate Resume Screening with AI',
-  sub: 'Novara combines AI resume screening and candidate ranking within its applicant tracking system and automatically matches CVs to job requirements.',
+  sub: 'Novara combines [AI resume screening](/features/ai-resume-screening-software/) and candidate ranking within its applicant tracking system and automatically matches CVs to job requirements.',
   caption:
     'An interactive Job Fit Score demo. Toggle requirements to re-rank six applicants, open a row for its matched and missing criteria, and screen two new resumes.',
   jobMeta: 'Remote · Senior · Full time',
