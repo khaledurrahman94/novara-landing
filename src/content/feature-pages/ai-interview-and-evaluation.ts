@@ -3,8 +3,7 @@ import { DEMO_HREF, demoAndExplore, featureShot } from './shared';
 
 const img = (name: string, alt: string, width: number, height: number, ext: 'webp' | 'png' = 'webp') =>
   featureShot('ai-interview-platform', name, alt, width, height, ext);
-const explore = '#why-novara';
-const rowCtas: Cta[] = demoAndExplore(explore);
+const rowCtas: Cta[] = demoAndExplore();
 
 export const aiInterviewAndEvaluation: FeaturePageContent = {
   seo: {

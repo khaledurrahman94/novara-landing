@@ -15,7 +15,7 @@ export const antiCheatMonitoring: FeaturePageContent = {
     // The doc has no hero heading for this page, so the existing one stays until the DM team supplies it.
     title: 'AI Interview Proctoring Software for Interview Integrity',
     text: "Anti-cheat monitoring tracks the candidate's activity while interacting with an AI interviewer during the interview. Novara's AI interview cheating detection flags activity which can suggest that someone is using an unauthorized AI tool, a second device or a proxy candidate. Each flag provides evidence for recruiter review, not automatic rejection.",
-    ctas: demoAndExplore('#tab-switching'),
+    ctas: demoAndExplore(),
     visual: img('interview-monitoring', 'Live AI interview with face detection, an integrity monitor, and a tab-switch alert', 767, 634, 'png'),
   },
   groups: [

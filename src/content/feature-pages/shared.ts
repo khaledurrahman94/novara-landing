@@ -1,4 +1,5 @@
 import type { Cta, Shot } from './types';
+import { ONBOARDING_HREF } from '../home';
 
 export const DEMO_HREF = '/contact/';
 
@@ -19,7 +20,7 @@ export const featureShot = (slug: string, name: string, alt: string, width: numb
   height,
 });
 
-export const demoAndExplore = (exploreHref: string): Cta[] => [
+export const demoAndExplore = (): Cta[] => [
   { label: 'Book a Demo', href: DEMO_HREF },
-  { label: 'Explore Features', href: exploreHref, variant: 'secondary' },
+  { label: 'Explore Features', href: ONBOARDING_HREF, variant: 'secondary' },
 ];
