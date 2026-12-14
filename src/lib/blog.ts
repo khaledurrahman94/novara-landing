@@ -53,6 +53,20 @@ export function altFromFile(src: string): string {
     .join(' ');
 }
 
+/** Widths of the resized copies scripts/blog-image-variants.mjs writes next to each /blog image. Keep in step. */
+const VARIANT_WIDTHS = [480, 768, 1200];
+
+/**
+ * `srcset` for a /blog image: its resized copies plus the original, so a card gets a file near its own size instead
+ * of a 1920 px original the browser shrinks badly. Undefined for any other image (no copies exist for it).
+ */
+export function imageSrcset(img: BlogImage): string | undefined {
+  const width = img.width ?? STANDARD.width;
+  if (!img.src.startsWith('/blog/')) return undefined;
+  const copies = VARIANT_WIDTHS.filter((w) => w < width).map((w) => `${img.src.replace(/\.[a-z]+$/i, `-${w}w.webp`)} ${w}w`);
+  return copies.length ? [...copies, `${img.src} ${width}w`].join(', ') : undefined;
+}
+
 /** Alt text for an image: the written `alt`, otherwise the file name (marketing names files after their content). */
 export const imageAlt = (img: { src?: string | undefined; alt?: string | undefined }): string =>
   img.alt?.trim() || (img.src ? altFromFile(img.src) : '');
