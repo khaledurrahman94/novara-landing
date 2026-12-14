@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_legal_paragraph",
+  "info": {
+    "displayName": "Paragraph",
+    "description": "A legal paragraph. requires hides it until jurisdiction is set."
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 350
+    },
+    "requires": {
+      "type": "enumeration",
+      "enum": [
+        "jurisdiction"
+      ]
+    }
+  }
+}

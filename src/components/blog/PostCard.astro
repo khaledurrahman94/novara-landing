@@ -2,7 +2,7 @@
 import Avatar from '../shared/ui/Avatar.astro';
 import Icon from '../shared/ui/Icon.astro';
 import PostCover from './PostCover.astro';
-import { blog } from '../../content/blog';
+import { loadBlog } from '../../lib/cms-load';
 import { formatDate, postHref, searchText, type BlogPost } from '../../lib/blog';
 import { postDisplayTitle } from '../../lib/blog-seo';
 /**
@@ -11,6 +11,7 @@ import { postDisplayTitle } from '../../lib/blog-seo';
  */
 interface Props { post: BlogPost; featured?: boolean; hidden?: boolean; class?: string }
 const { post, featured = false, hidden = false, class: cls = '' } = Astro.props;
+const blog = await loadBlog();
 const title = postDisplayTitle(post);
 ---
 <li

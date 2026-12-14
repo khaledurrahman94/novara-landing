@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_feature_reason",
+  "info": {
+    "displayName": "Reason",
+    "description": "One reason card. icon is an Icon.astro name."
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 32
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "text": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 400
+    }
+  }
+}

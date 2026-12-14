@@ -1,0 +1,66 @@
+{
+  "collectionName": "components_blog_close",
+  "info": {
+    "displayName": "Blog close",
+    "description": "The closing band on the blog hub."
+  },
+  "options": {},
+  "attributes": {
+    "badge": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 50
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 50
+    },
+    "line": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 110
+    },
+    "ctaLabel": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 30
+    },
+    "ctaHref": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "scoreValue": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 8
+    },
+    "scoreLabel": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 24
+    },
+    "scoreName": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "chips": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blog.chip",
+      "min": 3,
+      "max": 3,
+      "required": true
+    }
+  }
+}

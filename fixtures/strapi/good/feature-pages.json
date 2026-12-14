@@ -1,0 +1,2901 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "documentId": "fxfeat000100000000000000",
+      "slug": "job-management-software",
+      "name": "Job Creation and Management",
+      "summary": "Create, publish and manage job openings in one place.",
+      "icon": "briefcase",
+      "live": true,
+      "order": 0,
+      "seo": {
+        "metaTitle": "Job Management Software for Recruitment | Novara",
+        "metaDescription": "Create and publish job posts, build a hiring funnel for every role and manage your whole hiring pipeline in one place with Novara job management software.",
+        "focusKeyword": "Job Management Software",
+        "index": true,
+        "follow": true
+      },
+      "hero": {
+        "title": "Job Management Software for Recruitment",
+        "text": "Create and publish job posts with the built-in job management software in Novara. Novara AI recruitment platform gives your hiring team a clear view of open positions and candidate progress. Manage the entire hiring pipeline without switching between tools.",
+        "ctas": [
+          {
+            "label": "Explore Features",
+            "href": "https://app.novara.com.my/onboarding"
+          }
+        ],
+        "visual": {
+          "src": "/features/job-management-software/job-management-dashboard.png",
+          "alt": "Job Management Dashboard",
+          "width": 1359,
+          "height": 940
+        }
+      },
+      "groups": [
+        {
+          "anchor": "create-job-post",
+          "title": "Structured Job Creation for Faster Hiring",
+          "intro": "There are three steps involved with creating jobs on the Novara job posting software. Fill in your job information, configure your hiring funnel, review and publish your job post. With consistent structured job data from the beginning, your hiring team can engage an interview schedule and screening process.",
+          "rows": [
+            {
+              "eyebrow": "Step 01",
+              "title": "Add Job Details and Requirements for AI Resume Screening",
+              "text": "Enter the job title and job description along with the location and employment type. Job posting software allows you to define the key competencies, and include screening questions in the application form. These requirements are used to match up AI resume screening and the relevance of each candidate's resume to the job.",
+              "side": "left",
+              "visual": {
+                "src": "/features/job-management-software/create-job-post.png",
+                "alt": "Create Job Post",
+                "width": 2248,
+                "height": 1146
+              }
+            },
+            {
+              "eyebrow": "Step 02",
+              "title": "Build a Custom Hiring Funnel and Pipeline for Every Job",
+              "text": "Create a hiring funnel for every specific job requirement or choose from a hiring funnel template. The hiring workflow software allows you to specify hiring stages and configure recruiting automation within the workflow. This simplifies hiring pipeline management and helps recruiters and hiring managers follow the same evaluation process.",
+              "side": "right",
+              "visual": {
+                "src": "/features/job-management-software/hiring-funnel.png",
+                "alt": "Hiring Funnel",
+                "width": 2174,
+                "height": 1574
+              }
+            },
+            {
+              "eyebrow": "Step 03",
+              "title": "Review, Publish and Manage Job Posts in One Place",
+              "text": "Review all the details of the job and hiring process in the job posting software before the position goes live. Draft or post job openings to your career page to share on job boards. Monitor the job status of each live job directly from the job management dashboard.",
+              "ctas": [
+                {
+                  "label": "Explore Features",
+                  "href": "https://app.novara.com.my/onboarding"
+                },
+                {
+                  "label": "Book Demo",
+                  "href": "/contact/",
+                  "variant": "secondary"
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/job-management-software/review-and-publish-job.png",
+                "alt": "Review and Publish Job",
+                "width": 1613,
+                "height": 914
+              }
+            }
+          ]
+        }
+      ],
+      "how": {
+        "title": "How Does Job Management Software Make Your Work Easier?",
+        "intro": "Novara connects every stage of the hiring workflow, from application to confirmed interview. AI scoring aids in prioritizing candidates in the review queue for recruiters. Automated interview invitations and scheduling reduce the need for back-and-forth emails.",
+        "steps": [
+          {
+            "title": "Candidate Applies",
+            "text": "The applicant tracking system records each candidate application and resume submitted through a job post."
+          },
+          {
+            "title": "AI Scores Resume",
+            "text": "AI resume screening compares each resume to the requirements of the job and assigns a match score."
+          },
+          {
+            "title": "Candidate Joins Review Queue",
+            "text": "The candidate screening software ranks applicants by score in the review queue, helping recruiters prioritize suitable candidates."
+          },
+          {
+            "title": "Auto Invitation Sent",
+            "text": "Selected candidates automatically receive an interview invitation via email; no manual follow-up from the recruiter."
+          },
+          {
+            "title": "Slot Auto Assigned",
+            "text": "The system allocates an interview time slot depending on availability in the calendar. The candidate confirms or reschedules it."
+          }
+        ]
+      },
+      "why": {
+        "title": "Why Choose Novara for AI Job Creation and Management?",
+        "text": "Manage open job roles, candidate progress - all in one place with Novara! Its AI-powered recruitment tools help hiring teams reduce manual work and maintain a consistent hiring process.",
+        "cta": {
+          "label": "Book Now",
+          "href": "/contact/"
+        },
+        "reasons": [
+          {
+            "icon": "sparkles",
+            "title": "AI-Powered Screening",
+            "text": "Review and assess resumes to specific job requirements. Instead of reviewing all the resumes manually, recruiters can prioritize candidates based on AI match scores."
+          },
+          {
+            "icon": "layers",
+            "title": "Structured Job Creation",
+            "text": "Outline job requirements and hiring stages before posting a job. Ensure screening processes are uniform, from the job posting to final selection."
+          },
+          {
+            "icon": "zap",
+            "title": "Faster Time to Hire",
+            "text": "Avoid delays between candidate screening and interviews through recruitment automation. This helps improve both time to hire and time to fill."
+          },
+          {
+            "icon": "clock",
+            "title": "Automated Interview Scheduling",
+            "text": "Send out interview invitations and schedule interviews automatically based on calendar availability. Candidates will confirm or reschedule without extensive email communication."
+          },
+          {
+            "icon": "grid",
+            "title": "One Centralized Workflow",
+            "text": "Manage job postings and candidate status in a single job management platform. Keep track of multiple open positions as your recruitment needs grow."
+          },
+          {
+            "icon": "smile",
+            "title": "Easy to Get Started",
+            "text": "Utilize a pre-made hiring funnel template, customize the stages according to your recruitment needs. Establish new jobs without having to create a workflow."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Frequently Asked Questions About Novara Job Management Software",
+        "items": [
+          {
+            "question": "What is job management software in recruitment?",
+            "answer": "Job management software helps recruiters create job posts and manage the recruitment process for each open position. It allows hiring teams to track applications, manage hiring stages and monitor candidate screening progress from application to interview."
+          },
+          {
+            "question": "How do I create a job post in Novara?",
+            "answer": "Enter the job details and requirements, then set up your hiring funnel. Review the information and publish the job post. You can also save a job post as a draft and publish it later."
+          },
+          {
+            "question": "Can I customize the hiring funnel for each job?",
+            "answer": "Yes. You can customize hiring stages and automation settings based on the requirements of each position. You can also use existing hiring funnel templates to avoid repeated workflow setup."
+          },
+          {
+            "question": "Can candidates schedule their own interviews?",
+            "answer": "Yes, candidates can schedule their own interviews. The built-in interview scheduling system of Novara automatically assigns interview slots based on calendar availability. Candidates receive an interview invitation via email and can confirm or reschedule their assigned slot."
+          },
+          {
+            "question": "How is Novara different from a traditional applicant tracking system?",
+            "answer": "A traditional applicant tracking system (ATS) primarily manages job applications and tracks candidate progress. Novara uses AI resume screening to evaluate applicants against job requirements and automatically rank them with job match scores in the review queue. After candidate shortlisting, Novara sends interview invitations and assigns interview slots automatically based on calendar availability. This allows recruiters to focus on evaluating only qualified candidates."
+          }
+        ]
+      },
+      "close": {
+        "title": "Simplify Hiring with Novara Job Management Software",
+        "text": "Manage your open job positions with built-in AI screening and recruitment automation in Novara. Identify candidates who match your job requirements and make faster shortlisting decisions.",
+        "cta": {
+          "label": "Book Demo",
+          "href": "/contact/"
+        }
+      },
+      "createdAt": "2026-10-01T09:00:00.000Z",
+      "updatedAt": "2026-10-01T09:00:00.000Z",
+      "publishedAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "documentId": "fxfeat000200000000000000",
+      "slug": "ai-resume-screening-software",
+      "name": "AI Resume Screening",
+      "summary": "Score and shortlist every applicant against the role.",
+      "icon": "file",
+      "live": true,
+      "order": 1,
+      "seo": {
+        "metaTitle": "AI Resume Screening Software for Recruiters | Novara",
+        "metaDescription": "Simplify candidate shortlisting with AI resume screening software. Automate CV reviews, match skills to job requirements and identify top candidates faster.",
+        "focusKeyword": "AI Resume Screening Software",
+        "index": true,
+        "follow": true
+      },
+      "hero": {
+        "title": "AI Resume Screening Software to Identify Best-Fit Candidates",
+        "text": "Novara is an AI resume screening software that reads resumes and portfolios and uses AI resume matching to match candidates with job requirements. Its automated resume screening produces match and fit scores, so recruiters review a ranked shortlist instead of every application and make final decisions.",
+        "ctas": [
+          {
+            "label": "Book Demo",
+            "href": "/contact/"
+          },
+          {
+            "label": "Explore Features",
+            "href": "https://app.novara.com.my/onboarding",
+            "variant": "secondary"
+          }
+        ],
+        "visual": {
+          "src": "/features/ai-resume-screening-software/talent-management.png",
+          "alt": "Talent Management",
+          "width": 769,
+          "height": 636
+        }
+      },
+      "groups": [
+        {
+          "anchor": "resume-parsing",
+          "rows": [
+            {
+              "title": "Extract Candidate Information with AI Resume Parsing",
+              "text": "AI resume parsing in Novara helps you extract candidate details such as skills, experience, education, and more from resumes and organizes them into structured data for every candidate profile. The resume parser helps recruiters extract candidate information from supported file formats without manually entering every detail. So, the hiring team can easily see applications and compare them in the resume screening software.",
+              "ctas": [
+                {
+                  "label": "Book a Demo",
+                  "href": "/contact/"
+                },
+                {
+                  "label": "Explore Features",
+                  "href": "https://app.novara.com.my/onboarding",
+                  "variant": "secondary"
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/ai-resume-screening-software/resume-parsing.png",
+                "alt": "Extract Candidate Information with AI Resume Parsing",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "job-matching",
+          "rows": [
+            {
+              "title": "Match Candidate Resumes with Job Requirements Using AI",
+              "text": "AI resume matching involves matching a candidate's resume to the job requirements in the job description. Novara uses semantic matching instead of basic keyword matching to identify related skills and experience, even when candidates use different terms. The final job match score helps recruiters identify relevant applicants while keeping shortlisting decisions in recruiters hands.",
+              "pointsTitle": "The Key Elements Novara Highlights:",
+              "points": [
+                {
+                  "text": "Requirement-based matching"
+                },
+                {
+                  "text": "Resume and portfolio analysis"
+                },
+                {
+                  "text": "Job Match Score"
+                },
+                {
+                  "text": "Required vs preferred qualifications"
+                }
+              ],
+              "ctas": [
+                {
+                  "label": "Book a Demo",
+                  "href": "/contact/"
+                },
+                {
+                  "label": "Explore Features",
+                  "href": "https://app.novara.com.my/onboarding",
+                  "variant": "secondary"
+                }
+              ],
+              "side": "right",
+              "visual": {
+                "src": "/features/ai-resume-screening-software/job-match.png",
+                "alt": "Match Candidate Resumes with Job Requirements Using AI",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "job-fit-scores",
+          "rows": [
+            {
+              "title": "Evaluate Candidate Suitability with AI Job Fit Scores",
+              "text": "The AI job fit score uses skills, experience, qualifications and portfolio evidence to assess the suitability of candidates to jobs. Its score breakdown highlights which criteria a candidate meets and where gaps remain. Recruiters use these insights for resume ranking and shortlisting during AI candidate screening.",
+              "pointsTitle": "The Key Elements Novara Highlights:",
+              "points": [
+                {
+                  "text": "Overall Job Fit Score"
+                },
+                {
+                  "text": "Matching criteria"
+                },
+                {
+                  "text": "Missing criteria"
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/ai-resume-screening-software/job-fit-score.png",
+                "alt": "Job Fit Score",
+                "width": 579,
+                "height": 435
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "candidate-review",
+          "rows": [
+            {
+              "title": "Review Candidate Resumes, Scores, and Applications in One Place",
+              "text": "Access candidate resumes, portfolios, screening scores, and applications from one dashboard. Novara's Applicant Tracking System integrates AI candidate screening insights into a single view for convenient candidate review. The hiring funnel feature created during job creation and management can be used to monitor applicants across the hiring process.",
+              "pointsTitle": "The Key Elements Novara Highlights:",
+              "points": [
+                {
+                  "text": "Ranked candidate list"
+                },
+                {
+                  "text": "Resume and portfolio view"
+                },
+                {
+                  "text": "Application status"
+                },
+                {
+                  "text": "Shortlist and decide"
+                }
+              ],
+              "ctas": [
+                {
+                  "label": "Book a Demo",
+                  "href": "/contact/"
+                },
+                {
+                  "label": "Explore Features",
+                  "href": "https://app.novara.com.my/onboarding",
+                  "variant": "secondary"
+                }
+              ],
+              "side": "right",
+              "visual": {
+                "src": "/features/ai-resume-screening-software/candidate-review.png",
+                "alt": "Review Candidate Resumes Scores and Applications in One Place",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        }
+      ],
+      "how": {
+        "title": "How Novara AI Resume Screening Works?",
+        "intro": "From application submission to candidate evaluation, Novara connects resume parsing, job matching, and AI scoring in one resume screening process. Every step aids recruiters to evaluate candidates faster. Final review, short listing and hiring is done by the hiring team.",
+        "steps": [
+          {
+            "title": "Candidate Upload Resume",
+            "text": "Candidates submit their resumes with job applications. They can also include portfolios to showcase relevant work."
+          },
+          {
+            "title": "AI Parses the Resume",
+            "text": "AI resume parsing will identify skills, experience, and education, and provide it in a structured candidate profile."
+          },
+          {
+            "title": "AI Matches Job Requirements",
+            "text": "AI matches each applicant's skills with the job specifications and creates a Job Match Score."
+          },
+          {
+            "title": "AI Generates a Job Fit Score",
+            "text": "The Job Fit Score shows the matching and mis-matching criteria that allows recruiters to rank candidates for further evaluation."
+          },
+          {
+            "title": "Recruiter Reviews and Decides",
+            "text": "Finally, recruiter review determines who moves forward. They evaluate candidate profiles, scores, and supporting evidence to shortlist suitable candidates for the next hiring stage."
+          }
+        ]
+      },
+      "why": {
+        "title": "Why Should You Use Novara for AI Resume Screening?",
+        "text": "Large applicant pools make manual screening difficult. Novara's AI resume screening helps recruiters to compare candidates against job requirements and focus their attention on the most relevant applications.",
+        "cta": {
+          "label": "Book Now",
+          "href": "/contact/"
+        },
+        "reasons": [
+          {
+            "icon": "scale",
+            "title": "Consistent Evaluation",
+            "text": "Apply the same job-related criteria to every applicant for consistent screening, even during high-volume hiring."
+          },
+          {
+            "icon": "zap",
+            "title": "Faster Shortlisting",
+            "text": "AI automated resume screening reduces manual review and helps recruiters identify suitable candidates."
+          },
+          {
+            "icon": "target",
+            "title": "Resume and Portfolio Matching",
+            "text": "Compare and contrast relevant skills, experience, qualifications and portfolio evidence to get a complete picture of each candidate."
+          },
+          {
+            "icon": "eye",
+            "title": "Transparent Scores",
+            "text": "See matching and missing criteria in the Job Fit Score breakdown to understand what influenced each evaluation."
+          },
+          {
+            "icon": "users",
+            "title": "Recruiter Stays in Control",
+            "text": "AI-powered candidate scoring supports human oversight. Recruiters review the results and make the final shortlisting decisions."
+          },
+          {
+            "icon": "layers",
+            "title": "Works with Your Hiring Flow",
+            "text": "Connect screening results to the hiring funnel created in Novara's application tracking system. Keep candidate evaluations and recruitment stages together."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Frequently Asked Questions About AI Resume Screening Software",
+        "items": [
+          {
+            "question": "What is AI resume screening software?",
+            "answer": "AI resume screening software analyzes resumes and portfolios, comparing candidates' skills and experience with job requirements. It generates job match and job fit scores to help recruiters prioritize applications instead of manually screening every resume."
+          },
+          {
+            "question": "Can AI resume screening replace recruiters?",
+            "answer": "No, automated resume screening can analyze qualifications, rank applicants, and support shortlisting. Recruiters still review the results, verify candidate information, and make the final hiring decisions."
+          },
+          {
+            "question": "Is AI resume screening biased?",
+            "answer": "AI resume screening can produce biased results if the data or evaluation criteria contain bias. Using job-related evaluation criteria and maintaining human oversight can reduce the risk of biased decisions."
+          },
+          {
+            "question": "What is a red flag on a resume?",
+            "answer": "A resume red flag is the information that needs verification, such as inconsistent employment dates, unsupported qualifications, or conflicting work experience. Employment gaps and career changes are not necessarily red flags. Recruiters should verify concerns before rejecting an applicant."
+          }
+        ]
+      },
+      "close": {
+        "title": "Find Best-Fit Candidates with Novara AI Resume Screening",
+        "text": "Spend less time reviewing every application. See how Novara uses AI resume matching and Job Fit Scores to help your hiring team identify qualified candidates for shortlisting.",
+        "cta": {
+          "label": "Book Demo",
+          "href": "/contact/"
+        }
+      },
+      "createdAt": "2026-10-01T09:00:00.000Z",
+      "updatedAt": "2026-10-01T09:00:00.000Z",
+      "publishedAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "documentId": "fxfeat000300000000000000",
+      "slug": "ai-interview-platform",
+      "name": "AI Interview and Evaluation",
+      "summary": "Run AI interviews and get structured, rubric-based scores.",
+      "icon": "mic",
+      "live": true,
+      "order": 2,
+      "seo": {
+        "metaTitle": "AI Interview Platform for Candidate Assessment | Novara",
+        "metaDescription": "Streamline your hiring process with an AI interview platform. Automate candidate interviews, evaluate responses and make faster, data-driven hiring decisions.",
+        "focusKeyword": "AI Interview Platform",
+        "index": true,
+        "follow": true
+      },
+      "hero": {
+        "title": "AI Interview Platform for Automated Candidate Evaluation and Scoring",
+        "text": "Novara is an AI interview platform specifically designed for recruiters and hiring teams. It performs structured interviews and provides uniform assessment of candidates. Novara's AI interview scoring offers evidence for each score, ensuring recruiters are in control of the hiring process.",
+        "points": [
+          {
+            "text": "Job-specific candidate interviews"
+          },
+          {
+            "text": "Rubric-based AI interview scoring"
+          },
+          {
+            "text": "Evaluation reports with interview recordings"
+          }
+        ],
+        "ctas": [
+          {
+            "label": "Book a Demo",
+            "href": "/contact/"
+          },
+          {
+            "label": "Explore Platform Features",
+            "href": "#interview-workflow",
+            "variant": "secondary"
+          }
+        ],
+        "visual": {
+          "src": "/features/ai-interview-platform/ai-interview-software.png",
+          "alt": "AI Interview Software with Automated Evaluation and Scoring",
+          "width": 767,
+          "height": 634
+        }
+      },
+      "groups": [
+        {
+          "anchor": "create-interviews",
+          "rows": [
+            {
+              "title": "Create Job-Specific AI Interviews in One Platform",
+              "text": "Create structured interviews by defining job requirements, skills, interview format and duration. Every candidate for the same role answers the same questions and is assessed against the same criteria. Save interview templates for recurring or high-volume hiring. Manage jobs, [resume screening](/features/ai-resume-screening-software/), interviews and candidate evaluations within one AI interview platform.",
+              "points": [
+                {
+                  "text": "Role-specific interview"
+                },
+                {
+                  "text": "Consistent interview structure"
+                },
+                {
+                  "text": "All in one for AI interviews"
+                }
+              ],
+              "ctas": [
+                {
+                  "label": "Book a Demo",
+                  "href": "/contact/"
+                },
+                {
+                  "label": "Explore Features",
+                  "href": "https://app.novara.com.my/onboarding",
+                  "variant": "secondary"
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/ai-interview-platform/create-job-specific-ai-interviews.png",
+                "alt": "Create Job-Specific AI Interviews in One Platform",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "interview-questions",
+          "rows": [
+            {
+              "title": "Generate Interview Questions with AI or Add Your Own",
+              "text": "Generate role-based AI interview questions including behavioural and skills-based questions based on the job description, required skills and seniority level. Recruiters can view, edit, rearrange or delete questions and add their own.",
+              "points": [
+                {
+                  "text": "Generate interview questions directly from the job description"
+                },
+                {
+                  "text": "Edit AI-generated questions or write your own"
+                },
+                {
+                  "text": "Align interview questions with evaluation criteria"
+                }
+              ],
+              "ctas": [
+                {
+                  "label": "Book a Demo",
+                  "href": "/contact/"
+                },
+                {
+                  "label": "Explore Features",
+                  "href": "https://app.novara.com.my/onboarding",
+                  "variant": "secondary"
+                }
+              ],
+              "side": "right",
+              "visual": {
+                "src": "/features/ai-interview-platform/interview-questions.png",
+                "alt": "AI question builder generating role-specific interview questions from the job description, with question categories and settings",
+                "width": 575,
+                "height": 431
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "invite-candidates",
+          "rows": [
+            {
+              "title": "Invite Candidates to Complete AI-Powered Interviews",
+              "text": "Send out interview links to selected candidates in the hiring pipeline. They can take the asynchronous video interview, anytime they are convenient, regardless of their time zone.",
+              "points": [
+                {
+                  "text": "Send interview invitations in a few clicks"
+                },
+                {
+                  "text": "Let candidates complete interviews on their own time"
+                },
+                {
+                  "text": "Track invitation status and interview completion"
+                }
+              ],
+              "ctas": [
+                {
+                  "label": "Book a Demo",
+                  "href": "/contact/"
+                },
+                {
+                  "label": "Explore Features",
+                  "href": "https://app.novara.com.my/onboarding",
+                  "variant": "secondary"
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/ai-interview-platform/interview-schedule.png",
+                "alt": "Invite candidates to complete an AI-powered interview",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "evaluation-rubrics",
+          "rows": [
+            {
+              "title": "Evaluate Candidate Interview Responses with AI-Powered Rubrics",
+              "text": "Novara evaluates candidate interview responses against scoring criteria tied to job-specific skills and competencies. Recruiters can define their own rubrics or edit AI-suggested criteria. Each AI interview score comes with supporting evidence.",
+              "points": [
+                {
+                  "text": "Evaluation rubrics tied to job-specific skills"
+                },
+                {
+                  "text": "Consistent scoring criteria for every candidate"
+                },
+                {
+                  "text": "Supporting evidence behind each interview score"
+                }
+              ],
+              "ctas": [
+                {
+                  "label": "Book a Demo",
+                  "href": "/contact/"
+                },
+                {
+                  "label": "Explore Features",
+                  "href": "https://app.novara.com.my/onboarding",
+                  "variant": "secondary"
+                }
+              ],
+              "side": "right",
+              "visual": {
+                "src": "/features/ai-interview-platform/evaluation-rubrics.png",
+                "alt": "Evaluate Candidate Interview Responses with AI-Powered Rubrics",
+                "width": 579,
+                "height": 435
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "interview-scores",
+          "rows": [
+            {
+              "title": "Understand Candidate Performance with AI Interview Scores",
+              "text": "Check out overall AI interview scores and criterion scores to get an understanding of candidate performance. Evaluate each candidate according to a common set of criteria and determine their strengths and skill gaps.",
+              "points": [
+                {
+                  "text": "Overall and criterion-level AI interview scores"
+                },
+                {
+                  "text": "Consistent candidate comparison for the same role"
+                },
+                {
+                  "text": "Evidence-based scores to support human review"
+                }
+              ],
+              "ctas": [
+                {
+                  "label": "Book a Demo",
+                  "href": "/contact/"
+                },
+                {
+                  "label": "Explore Features",
+                  "href": "https://app.novara.com.my/onboarding",
+                  "variant": "secondary"
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/ai-interview-platform/candidate-performance-scores.png",
+                "alt": "Understand Candidate Performance with AI Interview Scores",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "interview-recordings",
+          "rows": [
+            {
+              "title": "Review Interview Recordings and Candidate Responses Together",
+              "text": "Review AI interview scores alongside the original candidate responses. Recruiters can validate the proof of each score, add comments and provide feedback to the hiring manager or interview panel.",
+              "points": [
+                {
+                  "text": "Watch interview recordings or read response transcripts"
+                },
+                {
+                  "text": "Review the evidence behind each interview score"
+                },
+                {
+                  "text": "Share assessments and collaborate with the hiring team"
+                }
+              ],
+              "ctas": [
+                {
+                  "label": "Book a Demo",
+                  "href": "/contact/"
+                },
+                {
+                  "label": "Explore Features",
+                  "href": "https://app.novara.com.my/onboarding",
+                  "variant": "secondary"
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/ai-interview-platform/interview-recordings-responses.png",
+                "alt": "Review Interview Recordings and Candidate Responses Together",
+                "width": 579,
+                "height": 435
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "evaluation-reports",
+          "rows": [
+            {
+              "title": "Access AI Interview Evaluation Reports for Recruiter Review",
+              "text": "Novara generates an AI interview evaluation report for every completed interview. Each report includes a candidate summary, overall score, criterion-level scores, strengths, skill gaps and supporting evidence.",
+              "points": [
+                {
+                  "text": "Individual evaluation report for every candidate"
+                },
+                {
+                  "text": "Consistent reporting format across interviews"
+                },
+                {
+                  "text": "Ready for recruiter and hiring manager review"
+                }
+              ],
+              "ctas": [
+                {
+                  "label": "Book a Demo",
+                  "href": "/contact/"
+                },
+                {
+                  "label": "Explore Features",
+                  "href": "https://app.novara.com.my/onboarding",
+                  "variant": "secondary"
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/ai-interview-platform/evaluation-reports.png",
+                "alt": "Access AI Interview Evaluation Reports for Recruiter Review",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "hiring-decisions",
+          "rows": [
+            {
+              "title": "Make More Informed Hiring Decisions with Interview Evidence",
+              "text": "Base hiring decisions on structured interview evidence rather than memory or personal impressions. Recruiters and hiring managers can review candidate evaluations before moving applicants to the next stage of the hiring pipeline.",
+              "points": [
+                {
+                  "text": "Hiring decisions backed by interview evidence"
+                },
+                {
+                  "text": "Consistent evaluation process across candidates"
+                },
+                {
+                  "text": "Final hiring decisions remain with recruiters"
+                }
+              ],
+              "side": "right",
+              "visual": {
+                "src": "/features/ai-interview-platform/hiring-decisions.png",
+                "alt": "Make More Informed Hiring Decisions with Interview Evidence",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        }
+      ],
+      "flow": {
+        "anchor": "interview-workflow",
+        "title": "From AI Interview Questions to Candidate Evaluation Reports",
+        "intro": "Novara schedules structured candidate interviews, assesses responses to a rubric, and provides scores and evaluation reports. Hiring teams can create interviews, generate job-specific questions, invite candidates, evaluate responses, review scores and recordings, and access evaluation reports in one central platform.",
+        "items": [
+          {
+            "icon": "file-plus",
+            "title": "Create Interviews",
+            "text": "Set up formal interviews based on the job requirements and evaluation criteria."
+          },
+          {
+            "icon": "sparkles",
+            "title": "Generate Questions",
+            "text": "Generate AI interview questions that align with the skill set and experience for the position."
+          },
+          {
+            "icon": "send",
+            "title": "Invite Candidates",
+            "text": "Send out invitations to candidates so they can take the interview online."
+          },
+          {
+            "icon": "chart",
+            "title": "Evaluate Responses",
+            "text": "The AI interviewer evaluates candidate responses against a defined scoring rubric."
+          },
+          {
+            "icon": "video",
+            "title": "Review Scores and Recordings",
+            "text": "Check AI interview scores and recordings to gain insight into how candidates performed."
+          },
+          {
+            "icon": "file-chart",
+            "title": "Get Evaluation Reports",
+            "text": "Access an AI interview evaluation report to compare candidates and make informed shortlisting decisions."
+          }
+        ]
+      },
+      "why": {
+        "title": "Why Choose Novara for AI Interviews and Candidate Evaluation?",
+        "text": "Manage first-round interviews and candidate evaluations with less manual effort. Novara brings AI interviews into your existing hiring workflow while giving recruiters control over the evaluation process.",
+        "cta": {
+          "label": "Book Now",
+          "href": "/contact/"
+        },
+        "reasons": [
+          {
+            "icon": "layers",
+            "title": "One Integrated Hiring Platform",
+            "text": "Manage job creation, resume screening, AI interviews and candidate evaluations without switching between recruitment tools."
+          },
+          {
+            "icon": "scale",
+            "title": "Rubric-Based Evaluation",
+            "text": "Compare all candidates against clearly defined scale scores for the job. Customize evaluation rubrics based on the skills and competencies your hiring team needs."
+          },
+          {
+            "icon": "eye",
+            "title": "Evidence Behind Every Score",
+            "text": "Gain insight into the components of each AI interview score. Make shortlisting decisions based on supporting evidence in candidate responses."
+          },
+          {
+            "icon": "users",
+            "title": "Recruiters Stay in Control",
+            "text": "Check AI-generated evaluations and edit scores as needed. Your hiring team decides which candidates move forward."
+          },
+          {
+            "icon": "file-chart",
+            "title": "Reports Your Hiring Team Can Use",
+            "text": "Access structured evaluation reports with candidate scores, strengths and skill gaps. Share reports with hiring managers to simplify candidate handover."
+          },
+          {
+            "icon": "clock",
+            "title": "Built for High-Volume Hiring",
+            "text": "Conduct multiple AI interviews without scheduling individual screening calls. Candidates can complete interviews at their convenience across different time zones."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Frequently Asked Questions About Novara Interview Platform",
+        "items": [
+          {
+            "question": "What is an AI interview platform?",
+            "answer": "An AI interview platform conducts structured interviews and evaluates candidate responses against predefined criteria. It provides scores and evaluation reports to help recruiters assess and shortlist candidates."
+          },
+          {
+            "question": "How can AI automate the interview process?",
+            "answer": "AI can generate job-specific interview questions, conduct interviews, evaluate candidate responses and produce evaluation reports. This reduces manual screening and [interview scheduling](/features/interview-scheduling-software/)."
+          },
+          {
+            "question": "Can AI interview multiple candidates simultaneously?",
+            "answer": "Yes, AI interview software can perform multiple interviews without requiring a recruiter to attend each session. This is particularly useful for high-volume hiring."
+          },
+          {
+            "question": "Can AI interviews integrate with existing ATS software?",
+            "answer": "Yes, AI interview software can integrate with existing ATS software depending on the integration capabilities of the software. Novara has a built-in applicant tracking system (ATS) and supports importing candidate and job data from existing ATS platforms."
+          },
+          {
+            "question": "Does Novara help with AI hiring regulations?",
+            "answer": "Novara supports responsible AI hiring through consistent evaluation criteria, explainable scoring and human oversight. However, employers remain responsible for meeting applicable AI hiring regulations."
+          },
+          {
+            "question": "Can candidates cheat with AI during interviews?",
+            "answer": "Yes, candidates may use external AI tools to generate answers during interviews. Recruiters can review interview recordings and candidate responses to identify suspicious activity and conduct further assessments when necessary."
+          }
+        ]
+      },
+      "close": {
+        "title": "Conduct AI Interviews and Evaluate Candidates",
+        "text": "Save time on screening calls, and improve selection by picking the right candidates. Let Novara manage interview questions, candidate invitations, AI interviews, rubric-based scoring and evaluation reports.",
+        "cta": {
+          "label": "Book Now",
+          "href": "/contact/"
+        }
+      },
+      "createdAt": "2026-10-01T09:00:00.000Z",
+      "updatedAt": "2026-10-01T09:00:00.000Z",
+      "publishedAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "documentId": "fxfeat000400000000000000",
+      "slug": "anti-cheat-monitoring",
+      "name": "Anti-Cheat Monitoring",
+      "summary": "Flag tab switches, focus loss and other integrity events.",
+      "icon": "shield",
+      "live": true,
+      "order": 3,
+      "seo": {
+        "metaTitle": "AI Interview Anti-Cheat Monitoring for Recruitment | Novara",
+        "metaDescription": "Prevent cheating in AI interviews with real-time anti-cheat monitoring. Detects tab switching, multiple faces, and suspicious activity to ensure fair hiring.",
+        "focusKeyword": "Anti-Cheat Monitoring",
+        "index": true,
+        "follow": true
+      },
+      "hero": {
+        "title": "AI Interview Proctoring Software for Interview Integrity",
+        "text": "Anti-cheat monitoring tracks the candidate's activity while interacting with an AI interviewer during the interview. Novara's AI interview cheating detection flags activity which can suggest that someone is using an unauthorized AI tool, a second device or a proxy candidate. Each flag provides evidence for recruiter review, not automatic rejection.",
+        "ctas": [
+          {
+            "label": "Book a Demo",
+            "href": "/contact/"
+          },
+          {
+            "label": "Explore Features",
+            "href": "https://app.novara.com.my/onboarding",
+            "variant": "secondary"
+          }
+        ],
+        "visual": {
+          "src": "/features/anti-cheat-monitoring/interview-monitoring.png",
+          "alt": "Live AI interview with face detection, an integrity monitor, and a tab-switch alert",
+          "width": 767,
+          "height": 634
+        }
+      },
+      "groups": [
+        {
+          "anchor": "tab-switching",
+          "rows": [
+            {
+              "title": "Detect Tab Switching During AI Interviews",
+              "text": "Novara employs Browser tab monitoring to identify when a candidate has exited the interview and is likely to be using AI tools or searching the web. Recruiters can review the frequency and duration of tab switches to distinguish accidental clicks from potentially suspicious activity.",
+              "points": [
+                {
+                  "text": "Timestamped tab switching detection"
+                },
+                {
+                  "text": "Total tab switch count"
+                },
+                {
+                  "text": "Targeted review of flagged activity"
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/anti-cheat-monitoring/tab-switching.png",
+                "alt": "Assessment integrity summary with tab switches, full-screen exits, focus loss and other flagged activity",
+                "width": 575,
+                "height": 431
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "full-screen-exits",
+          "rows": [
+            {
+              "title": "Monitor Full-Screen Exits During Online Interviews",
+              "text": "Full-screen mode keeps the interview in focus. Novara records exits that may indicate access to other applications or windows. Recruiters can review these exits alongside other signs of suspicious activity to assess potential unauthorized assistance.",
+              "points": [
+                {
+                  "text": "Timestamped full-screen exit detection"
+                },
+                {
+                  "text": "Window focus review"
+                },
+                {
+                  "text": "Combined review with other online interview monitoring signals"
+                }
+              ],
+              "side": "right",
+              "visual": {
+                "src": "/features/anti-cheat-monitoring/fullscreen-exits.png",
+                "alt": "Full-screen exit detected during a live interview, with exit attempts and an interview timeline",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "copy-paste",
+          "rows": [
+            {
+              "title": "Track Copy-and-Paste Activity During AI Interviews",
+              "text": "Candidates may use ChatGPT or other generative AI tools to generate answers. Novara records when text is pasted into an answer field rather than typed.",
+              "points": [
+                {
+                  "text": "Clipboard copy activity monitoring"
+                },
+                {
+                  "text": "Paste tracking for recruiter review"
+                },
+                {
+                  "text": "Compare flags with answer content"
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/anti-cheat-monitoring/copy-paste.png",
+                "alt": "Copy-paste activity detected in an AI interview answer, with an activity log of pasted text",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "camera-status",
+          "rows": [
+            {
+              "title": "Detect Camera Off or Blocked During Interviews",
+              "text": "Novara monitors the candidate's camera status to identify missing or obstructed video feeds. Technical problems may stop the webcam from working so recruiters can check flags on the camera before making a judgement.",
+              "points": [
+                {
+                  "text": "Camera off detection"
+                },
+                {
+                  "text": "Device permission interruption alerts"
+                },
+                {
+                  "text": "Video evidence continuity monitoring"
+                }
+              ],
+              "side": "right",
+              "visual": {
+                "src": "/features/anti-cheat-monitoring/camera-status.png",
+                "alt": "Camera status during an interview: camera off, camera active, and a disconnected camera",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "multiple-faces",
+          "rows": [
+            {
+              "title": "Detect Multiple Faces and Extra People in the Interview",
+              "text": "Novara employs several face detection methods to mark frames captured by the webcam that contain more than one face. This helps recruiters identify potential cases of in-room coaching or impersonation during online interviews.",
+              "points": [
+                {
+                  "text": "Extra person detection"
+                },
+                {
+                  "text": "Proxy candidate risk identification"
+                },
+                {
+                  "text": "Visual evidence of potential external assistance"
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/anti-cheat-monitoring/multiple-faces.png",
+                "alt": "Multiple faces detected in an interview frame, with a recruiter alert that two faces were found",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "focus-activity",
+          "rows": [
+            {
+              "title": "Track Eye Gaze and Looking-Away Behavior",
+              "text": "Novara detects gaze shifts and highlights repeated gaze shifts on a candidate. Recruiters can review these patterns to distinguish natural eye movements from potential use of a second screen or external notes.",
+              "points": [
+                {
+                  "text": "Gaze direction and head position monitoring"
+                },
+                {
+                  "text": "Possible second-screen usage"
+                },
+                {
+                  "text": "Potential reliance on notes or scripts"
+                }
+              ],
+              "ctas": [
+                {
+                  "label": "Book a Demo",
+                  "href": "/contact/"
+                },
+                {
+                  "label": "Explore Anti-Cheat Monitoring",
+                  "href": "#how-it-works",
+                  "variant": "secondary"
+                }
+              ],
+              "side": "right",
+              "visual": {
+                "src": "/features/anti-cheat-monitoring/focus-looking-away.png",
+                "alt": "Eye gaze and head direction during an interview, with looking-away detection and focus history",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        }
+      ],
+      "how": {
+        "title": "How Novara Anti-Cheat Monitoring Works?",
+        "intro": "The interview monitoring process runs alongside the AI interview without requiring constant supervision from the recruiter. Novara helps recruiters evaluate the integrity of the interview as well as candidate performance before shortlisting them.",
+        "steps": [
+          {
+            "title": "Start the AI Interview",
+            "text": "Candidates join the interview after being informed about monitoring activities and providing consent."
+          },
+          {
+            "title": "Monitor Candidate Activity",
+            "text": "Novara monitors browser tabs, full-screen exits, clipboard activity, camera status, visible faces and gaze direction."
+          },
+          {
+            "title": "Flag Suspicious Events",
+            "text": "Detected events are flagged and logged with timestamps."
+          },
+          {
+            "title": "Review Interview Evidence",
+            "text": "Recruiters access the interview report to examine flagged events in context."
+          },
+          {
+            "title": "Make a Hiring Decision",
+            "text": "Recruiters decide whether to proceed, conduct another interview or follow up without automatic rejection."
+          }
+        ]
+      },
+      "why": {
+        "title": "Why Hiring Teams Choose Novara for Interview Integrity?",
+        "text": "Novara is an AI recruitment software integrated with interview integrity monitoring for secure AI interviewing. Hiring teams can maintain consistent evaluation standards with less manual supervision.",
+        "cta": {
+          "label": "Book Now",
+          "href": "/contact/"
+        },
+        "reasons": [
+          {
+            "icon": "shield",
+            "title": "Built for AI Interviews",
+            "text": "Built-in interview integrity software monitors candidate activity without requiring a human interviewer."
+          },
+          {
+            "icon": "eye",
+            "title": "Evidence, Not Assumptions",
+            "text": "Review flagged content and interview footage for evidence of misconduct and investigate flags and evidence."
+          },
+          {
+            "icon": "users",
+            "title": "Recruiters Stay in Control",
+            "text": "Monitoring flags do not exclude candidates, they are used to aid the recruiter's decision making."
+          },
+          {
+            "icon": "smile",
+            "title": "Candidate-Friendly Monitoring",
+            "text": "Keep candidates informed about monitoring activities before the interview begins."
+          },
+          {
+            "icon": "scale",
+            "title": "Consistent Monitoring at Scale",
+            "text": "Apply uniform anti-cheat checks across all candidates during high-volume hiring."
+          },
+          {
+            "icon": "lock",
+            "title": "Candidate Data Privacy",
+            "text": "Restrict access to sensitive interview records through role-based permissions."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Frequently Asked Questions About Novara AI Anti Cheat Monitoring",
+        "items": [
+          {
+            "question": "Does Novara automatically reject flagged candidates?",
+            "answer": "No. Novara flags suspicious activity for recruiter review. Recruiters examine the evidence and decide whether to proceed with the candidate, request another interview or investigate further."
+          },
+          {
+            "question": "Can Novara detect someone else helping off-camera or a second device?",
+            "answer": "Yes, Novara flags repeated gaze shifts, unusual head movements and multiple visible faces that may indicate external assistance. Recruiters can review these signals to investigate potential off-camera coaching or second-device usage, even when the source is not directly visible."
+          },
+          {
+            "question": "What evidence does a recruiter see for each flag?",
+            "answer": "Recruiters will be able to see what activity was flagged, the flagged time and the related interview recording. This helps them understand the context in which the event occurred."
+          },
+          {
+            "question": "Is Novara's monitoring compliant with privacy laws like GDPR?",
+            "answer": "Yes. Novara is GDPR compliant and follows data privacy requirements when processing candidate interview data. Role-based access control allows access of interview records and monitoring evidence to only authorized users."
+          },
+          {
+            "question": "What is an AI proctored interview?",
+            "answer": "An AI proctored interview is an online interview session that uses software to track candidates' activity to detect signs of cheating. Suspicious events are recorded for recruiters to review."
+          },
+          {
+            "question": "How does AI identify suspicious candidate behaviour?",
+            "answer": "AI interview monitoring detects browser tab switches, full-screen exits, copy-and-paste activity, camera interruptions, multiple faces and repeated gaze changes. These activities are identified as areas for concern but not evidence of cheating."
+          }
+        ]
+      },
+      "close": {
+        "title": "Bring Greater Visibility to Every AI Interview",
+        "text": "Assess candidates without manually monitoring every interview. Let Novara flag suspicious activity and provide the evidence your hiring team needs to make fair and informed hiring decisions.",
+        "cta": {
+          "label": "Book a Demo",
+          "href": "/contact/"
+        }
+      },
+      "createdAt": "2026-10-01T09:00:00.000Z",
+      "updatedAt": "2026-10-01T09:00:00.000Z",
+      "publishedAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "documentId": "fxfeat000500000000000000",
+      "slug": "interview-scheduling-software",
+      "name": "Interview Scheduling",
+      "summary": "Set time slots, let candidates book and track every interview.",
+      "icon": "grid",
+      "live": true,
+      "order": 4,
+      "seo": {
+        "metaTitle": "Interview Scheduling Software to Automate Hiring | Novara",
+        "metaDescription": "Manage interview bookings, recruiter availability and candidate schedules with interview scheduling software designed to simplify coordination and streamline hiring.",
+        "focusKeyword": "Interview Scheduling Software",
+        "index": true,
+        "follow": true
+      },
+      "hero": {
+        "title": "Automated Interview Scheduling Software with a Centralized Dashboard",
+        "text": "Novara helps in automated interview scheduling to schedule candidate interviews and bring them into one interview dashboard. Recruiters retain control over interview time slots and track interview status. They access interview history without the hassle of multiple emails.",
+        "ctas": [
+          {
+            "label": "Book a Demo",
+            "href": "/contact/"
+          },
+          {
+            "label": "Explore Features",
+            "href": "https://app.novara.com.my/onboarding",
+            "variant": "secondary"
+          }
+        ],
+        "visual": {
+          "src": "/features/interview-scheduling-software/interview-calendar.png",
+          "alt": "Interview dashboard listing scheduled interviews with job, date and status filters",
+          "width": 769,
+          "height": 636
+        }
+      },
+      "groups": [
+        {
+          "anchor": "interview-requests",
+          "rows": [
+            {
+              "title": "Manage Candidate Interview Scheduling Requests in One Place",
+              "text": "Send interview scheduling requests directly to candidates. Recruiters can track every request from a centralized interview dashboard. Recruiters can also manage candidate responses and monitor pending or confirmed interview requests, eliminating email threads.",
+              "points": [
+                {
+                  "text": "Create & preschedule candidate interviews."
+                },
+                {
+                  "text": "Track interview requests & confirmation status."
+                },
+                {
+                  "text": "Edit, reschedule interviews from the dashboard."
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/interview-scheduling-software/interview-requests.png",
+                "alt": "Scheduling requests with pending, confirmed and rescheduled candidates, and actions to approve, reschedule or cancel",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "time-slots",
+          "rows": [
+            {
+              "title": "Configure Interview Time Slots for Candidate Scheduling",
+              "text": "Recruiters can set interview time slots based on their team's availability. Candidates can only select from the available time slots shared with them. Novara makes scheduling interviews easy and eliminates the need to call each candidate to confirm a time for an interview.",
+              "points": [
+                {
+                  "text": "Configure interview dates & time slots."
+                },
+                {
+                  "text": "Manage time slot availability."
+                },
+                {
+                  "text": "Align schedules with team availability."
+                }
+              ],
+              "side": "right",
+              "visual": {
+                "src": "/features/interview-scheduling-software/time-slots.png",
+                "alt": "Weekly interview availability with open time slots and the times a candidate can choose",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "candidate-slots",
+          "rows": [
+            {
+              "title": "Let Candidates Choose Their Preferred Interview Time Slots",
+              "text": "Novara makes appointment scheduling for interviews easy through the candidate portal where candidates can select their preferred interview time. Once a candidate chooses a slot the interview is automatically confirmed. Recruiters don't need to make individual appointments with candidates for confirmed interviews.",
+              "points": [
+                {
+                  "text": "Schedule interviews based on candidate availability."
+                },
+                {
+                  "text": "Receive automatic interview confirmation."
+                },
+                {
+                  "text": "View confirmed interview appointments from the dashboard."
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/interview-scheduling-software/choose-slot.png",
+                "alt": "Date range picker for selecting interview dates",
+                "width": 502,
+                "height": 406
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "rescheduling",
+          "rows": [
+            {
+              "title": "Reschedule Candidate Interviews Without Losing Previous Records",
+              "text": "Reschedule interviews or change interview time if there are scheduling discrepancies. Novara updates the current appointment while preserving earlier time slots in the interview history. Recruiters can access previous interview records and check the latest interview status without maintaining separate records manually.",
+              "points": [
+                {
+                  "text": "Update interview dates & time slots."
+                },
+                {
+                  "text": "Retain previous interview scheduling records."
+                },
+                {
+                  "text": "Review rescheduling history."
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/interview-scheduling-software/reschedule.png",
+                "alt": "Rescheduling an interview to a new time while keeping the earlier appointment in the activity history",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "all-jobs",
+          "rows": [
+            {
+              "title": "Track Scheduled Interviews Across All Jobs from One Dashboard",
+              "text": "From a single dashboard, recruiters and hiring managers can view all their scheduled interviews. This eliminates the need to review each job's individual candidate pipeline for scheduling changes.",
+              "points": [
+                {
+                  "text": "View scheduled interviews"
+                },
+                {
+                  "text": "Filter interviews by date & status."
+                },
+                {
+                  "text": "Monitor interview appointments and time slots."
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/interview-scheduling-software/all-jobs-calendar.png",
+                "alt": "Scheduled interviews across jobs, filtered by job, week and status",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "schedule-filters",
+          "rows": [
+            {
+              "title": "Organize Interview Schedules with Date and Status Filters",
+              "text": "Locate specific interview dates without scrolling the entire interview calendar. Recruiters can use interview date filters to review schedules for a particular period. This interview status filters separate upcoming, completed or rescheduled interviews.",
+              "points": [
+                {
+                  "text": "Filter interviews by date range."
+                },
+                {
+                  "text": "Find interviews based on their current status."
+                },
+                {
+                  "text": "Review filtered interview schedules."
+                }
+              ],
+              "ctas": [
+                {
+                  "label": "Book a Demo",
+                  "href": "/contact/"
+                },
+                {
+                  "label": "Explore Features",
+                  "href": "https://app.novara.com.my/onboarding",
+                  "variant": "secondary"
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/interview-scheduling-software/interview-list.png",
+                "alt": "Interview list with job, date and status filters",
+                "width": 579,
+                "height": 435
+              }
+            }
+          ]
+        }
+      ],
+      "how": {
+        "title": "How Novara Interview Scheduling Software Works?",
+        "intro": "Novara connects automated interview scheduling with your existing recruitment workflow. Recruiters can manage the entire process from the interview dashboard. All the steps from setting up the time slots to tracking appointments are visible.",
+        "steps": [
+          {
+            "title": "Recruiter Configures Time Slots",
+            "text": "Recruiters set interview time slots based on the hiring team's availability."
+          },
+          {
+            "title": "Candidate Receives the Scheduling Request",
+            "text": "Send interview invitations with available dates and time slots to candidates from the top-ranked shortlist."
+          },
+          {
+            "title": "Candidate Chooses a Time Slot",
+            "text": "Candidates choose their preferred interview time from available slots without manual coordination from recruiters."
+          },
+          {
+            "title": "Interview Appears on the Dashboard",
+            "text": "Interviews are automatically confirmed upon time slot selection and displayed on the interview dashboard."
+          },
+          {
+            "title": "Reschedule if Needed",
+            "text": "Reschedule interviews if there is a conflict while preserving the previous scheduling history."
+          },
+          {
+            "title": "Track and Filter Interviews",
+            "text": "Filter interview records by date and status to find upcoming, completed or rescheduled interviews."
+          }
+        ]
+      },
+      "why": {
+        "title": "Why Choose Novara for Interview Scheduling and Management?",
+        "text": "Novara introduces the centralized Interview management to your recruitment pipeline. It minimizes manual coordination and keeps the recruiters and hiring managers up to date throughout the hiring process.",
+        "cta": {
+          "label": "Book Now",
+          "href": "/contact/"
+        },
+        "reasons": [
+          {
+            "icon": "mail",
+            "title": "Less Scheduling Back-and-Forth",
+            "text": "Send scheduling requests without exchanging multiple emails to set a time for an interview."
+          },
+          {
+            "icon": "calendar",
+            "title": "Flexible Time Slot Selection",
+            "text": "Candidates can choose a convenient interview time from the options set by recruiters."
+          },
+          {
+            "icon": "history",
+            "title": "Rescheduling with Complete History",
+            "text": "Reschedule interviews as needed while keeping previous scheduling records accessible."
+          },
+          {
+            "icon": "layers",
+            "title": "One Dashboard Across All Jobs",
+            "text": "Manage and review scheduled interviews across all job listings from a single dashboard."
+          },
+          {
+            "icon": "filter",
+            "title": "Easy Filtering by Date and Status",
+            "text": "Use date and status filters to quickly find upcoming, completed or rescheduled interviews."
+          },
+          {
+            "icon": "users",
+            "title": "Full Recruiter Control",
+            "text": "Automate interview scheduling while giving recruiters full control over time slots and scheduling changes."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What is interview scheduling software?",
+            "answer": "Interview scheduling software automates the process of arranging candidate interviews. Recruiters can send scheduling requests, configure available time slots, manage interview appointments and track interview status from a centralized dashboard."
+          },
+          {
+            "question": "Are previous interview records retained after rescheduling?",
+            "answer": "Yes. Novara updates the interview date and time without removing previous scheduling records. Recruiters can access earlier appointments and review changes in the interview history."
+          },
+          {
+            "question": "Can recruiters view scheduled interviews across multiple job listings?",
+            "answer": "Yes. Recruiters and hiring managers can view all scheduled interviews from a single interview dashboard. They do not need to open individual job listings to check interview schedules."
+          },
+          {
+            "question": "Can recruiters filter interviews by date and status?",
+            "answer": "Yes. Recruiters can filter interviews by specific dates or date ranges. Interview status filters help them find upcoming, completed or rescheduled interviews."
+          },
+          {
+            "question": "How can interview scheduling software reduce recruitment workload?",
+            "answer": "An interview scheduling software automates scheduling requests and interview confirmations. Candidates select from available time slots, reducing the need for manual calls, repeated emails and individual scheduling arrangements."
+          },
+          {
+            "question": "Can I track interview status across multiple job openings?",
+            "answer": "Yes. Novara allows recruiters to monitor interview status across multiple job openings. This helps them identify pending scheduling requests and confirmed interviews that require further action."
+          },
+          {
+            "question": "Can interview scheduling software integrate with an applicant tracking system (ATS)?",
+            "answer": "Yes. Interview scheduling software can integrate with an ATS to connect candidate applications with interview schedules. Integration depends on the software and the ATS it supports. With Novara, recruiters can manage both processes within a single recruitment platform."
+          },
+          {
+            "question": "Why do companies need interview scheduling software?",
+            "answer": "Manual interview scheduling becomes difficult when companies recruit for multiple positions simultaneously. Interview scheduling software reduces coordination delays, simplifies calendar management and helps hiring teams maintain accurate interview records."
+          }
+        ]
+      },
+      "close": {
+        "title": "Simplify Interview Scheduling with Novara",
+        "text": "Let Novara automate interview scheduling while you focus on evaluating candidates. Manage interview appointments across all job openings without repeated calls or emails.",
+        "cta": {
+          "label": "Book Demo",
+          "href": "/contact/"
+        }
+      },
+      "createdAt": "2026-10-01T09:00:00.000Z",
+      "updatedAt": "2026-10-01T09:00:00.000Z",
+      "publishedAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "documentId": "fxfeat000600000000000000",
+      "slug": "recruitment-pipeline-management-software",
+      "name": "Pipeline and Candidate Management",
+      "summary": "Move candidates through every stage of hiring.",
+      "icon": "kanban",
+      "live": true,
+      "order": 5,
+      "seo": {
+        "metaTitle": "Recruitment Pipeline Management Software | Novara",
+        "metaDescription": "Candidate pipeline management software helps recruiters organize and track candidates across every hiring stage and prevent missed follow-ups.",
+        "index": true,
+        "follow": true
+      },
+      "hero": {
+        "title": "Recruitment Pipeline Management Software",
+        "text": "Candidate pipeline management software helps recruiters organize and track candidates across every hiring stage. Hiring teams can view the candidate's position in the recruitment pipeline, identify pending actions and prevent missed follow-ups.",
+        "ctas": [
+          {
+            "label": "Book a Demo",
+            "href": "/contact/"
+          },
+          {
+            "label": "Explore Features",
+            "href": "https://app.novara.com.my/onboarding",
+            "variant": "secondary"
+          }
+        ],
+        "visual": {
+          "src": "/features/pipeline-and-candidate-management/pipeline-board.png",
+          "alt": "Candidate pipeline for a QA Engineer role, with shortlisted, interview and offered columns, a hiring-stages summary and an 18-day average time to hire",
+          "width": 767,
+          "height": 634
+        }
+      },
+      "groups": [
+        {
+          "anchor": "kanban-pipeline",
+          "rows": [
+            {
+              "title": "Visualize Your Entire Recruitment Pipeline with Kanban Boards",
+              "text": "When candidate lists are spread out, it can be difficult to identify stalled applications. The Kanban board shows the candidate pipeline with each column signifying a stage in the hiring process and each card a candidate.",
+              "points": [
+                {
+                  "text": "Drag and drop cards between stages."
+                },
+                {
+                  "text": "Spot bottlenecks at a glance."
+                },
+                {
+                  "text": "Keep recruiters and hiring managers aligned."
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/pipeline-and-candidate-management/kanban-board.png",
+                "alt": "Kanban cards for screening and interview stages, with a candidate being dropped into the interview column and a hiring-stages count",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "candidate-profiles",
+          "rows": [
+            {
+              "title": "Manage Candidate Profiles, Resumes, and Applications in One Place",
+              "text": "Scattered emails, spreadsheets and chats complicate candidate management. Candidate pipeline management puts information into individual candidate profiles. Recruiters can view profiles directly from the candidate pipeline which saves recruiters time in searching for candidates and supports faster decisions.",
+              "points": [
+                {
+                  "text": "Access uploaded resumes."
+                },
+                {
+                  "text": "Review job application details."
+                },
+                {
+                  "text": "Check candidate evaluation scores."
+                }
+              ],
+              "side": "right",
+              "visual": {
+                "src": "/features/pipeline-and-candidate-management/candidate-profile.png",
+                "alt": "Candidate list with profile, experience, extracted skills and source for 173 candidates",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "candidate-progress",
+          "rows": [
+            {
+              "title": "Track Candidate Progress Across Every Hiring Stage",
+              "text": "How many candidates are in each stage, and where are they getting stuck? Candidate pipeline management shows numbers of stages on the hiring pipeline dashboard. Utilize candidate pipeline information for sourcing and follow-ups.",
+              "points": [
+                {
+                  "text": "Track AI interview requests."
+                },
+                {
+                  "text": "Review prescheduled interviews."
+                },
+                {
+                  "text": "Monitor completed interviews."
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/pipeline-and-candidate-management/candidate-progress.png",
+                "alt": "Candidate stage timeline from applied to hired, with interview in progress, 57 percent stage progress and the next assessment",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "job-filters",
+          "rows": [
+            {
+              "title": "Organize and Filter Candidates by Job Opening",
+              "text": "Resumes and applications can get mixed up across multiple roles. With Novara, recruiters can narrow down the candidate pipeline based on job opening and view the relevant resumes. This simplifies shortlisting and handovers to hiring managers.",
+              "points": [
+                {
+                  "text": "Switch between job openings."
+                },
+                {
+                  "text": "Compare applicants against role requirements."
+                },
+                {
+                  "text": "Reduce unnecessary scrolling."
+                }
+              ],
+              "side": "right",
+              "visual": {
+                "src": "/features/pipeline-and-candidate-management/job-filter.png",
+                "alt": "Job opening filter set to QA Engineer, with the matching candidates and their AI scores",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "evaluation-scores",
+          "rows": [
+            {
+              "title": "Review Candidate Evaluation Scores Alongside Hiring Status",
+              "text": "Using separate tools for scores, applications and hiring status makes decisions more complex. A candidate pipeline management solution displays all three on one candidate pipeline page, allowing consistent comparisons without switching screens.",
+              "points": [
+                {
+                  "text": "Review assessment evidence before advancing candidates."
+                },
+                {
+                  "text": "Identify candidates needing further assessment."
+                },
+                {
+                  "text": "Discuss borderline scores with hiring managers."
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/pipeline-and-candidate-management/evaluation-scores.png",
+                "alt": "Score comparison of AI score and interview score, with a candidate marked as a strong fit and offered",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "application-status",
+          "rows": [
+            {
+              "title": "Keep Candidate Application Status Organized Throughout Recruitment",
+              "text": "The recruitment pipeline management software keeps application statuses such as Applied and Scheduled up to date as candidates move through the recruitment pipeline. With centralized candidate pipeline management, recruiters can easily identify pending actions and avoid missed follow-ups.",
+              "points": [
+                {
+                  "text": "Prioritize pending application reviews."
+                },
+                {
+                  "text": "Avoid duplicate follow-ups."
+                },
+                {
+                  "text": "Keep candidates informed."
+                }
+              ],
+              "ctas": [
+                {
+                  "label": "Book a Demo",
+                  "href": "/contact/"
+                },
+                {
+                  "label": "Explore Features",
+                  "href": "https://app.novara.com.my/onboarding",
+                  "variant": "secondary"
+                }
+              ],
+              "side": "right",
+              "visual": {
+                "src": "/features/pipeline-and-candidate-management/application-status.png",
+                "alt": "Applications list with status filters, a status menu, and confirmation that a candidate moved to interview",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        }
+      ],
+      "how": {
+        "title": "How Novara Candidate Pipeline Management Software Works?",
+        "intro": "Novara breaks down the recruitment process into five easy-to-follow steps, from job openings to hiring decisions. Recruiters can manage applications, evaluate candidates and control their movement through the hiring pipeline.",
+        "steps": [
+          {
+            "title": "Set Up a Job Opening and Hiring Stages",
+            "text": "Create a job opening and define hiring stages based on your recruitment process."
+          },
+          {
+            "title": "Bring Candidates and Applications into the Pipeline",
+            "text": "Gather applications and group candidates by their job postings."
+          },
+          {
+            "title": "Review Resumes and Evaluate Candidates",
+            "text": "Review resumes, application details and evaluation scores to identify suitable candidates."
+          },
+          {
+            "title": "Move Candidates Through Each Stage",
+            "text": "Drag and drop candidate cards across hiring stages on the Kanban board."
+          },
+          {
+            "title": "Track Progress and Make Hiring Decisions",
+            "text": "Monitor candidate performance through the dashboard and make informed hiring decisions."
+          }
+        ]
+      },
+      "why": {
+        "title": "Why Choose Novara for Candidate Pipeline Management?",
+        "text": "Novara recruitment pipeline management software is designed for recruiters, HR teams and hiring managers. It replaces scattered spreadsheets and manual tracking with a [centralized candidate management system](/features/candidate-experience-software/).",
+        "cta": {
+          "label": "Book Now",
+          "href": "/contact/"
+        },
+        "reasons": [
+          {
+            "icon": "kanban",
+            "title": "Visual Hiring Pipeline",
+            "text": "Identify candidates' status and track their progress on an interactive Kanban board."
+          },
+          {
+            "icon": "user",
+            "title": "Complete Candidate Profiles",
+            "text": "Access relevant candidate information without searching through multiple files and email conversations."
+          },
+          {
+            "icon": "eye",
+            "title": "Clear Progress Tracking",
+            "text": "Recognize any delays in hiring and decide on the areas to focus on."
+          },
+          {
+            "icon": "filter",
+            "title": "Job-Based Organization",
+            "text": "Organize applicants by job opening to simplify dealing with multiple job openings."
+          },
+          {
+            "icon": "gauge",
+            "title": "Scores and Status Together",
+            "text": "Make more informed shortlisting decisions by comparing candidate performance to hiring status."
+          },
+          {
+            "icon": "users",
+            "title": "Organized Application Status",
+            "text": "Keep a record of applications to ensure that candidates are not missed in recruitment."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What is candidate pipeline management?",
+            "answer": "Candidate pipeline management is the process of organizing, tracking and managing candidates throughout recruitment. It helps recruiters to keep track of applications, track the applicant's progression and ensure applicants are not overlooked during the hiring process."
+          },
+          {
+            "question": "What are the stages of a candidate pipeline?",
+            "answer": "A typical candidate pipeline includes application, resume screening, shortlisting, interviews, candidate evaluation, job offer and hiring. Recruiters can set the stages of hiring to suit the needs of the job and the recruitment process."
+          },
+          {
+            "question": "How can recruiters track candidates at each hiring stage?",
+            "answer": "Recruiters can use a visual Kanban board and recruitment dashboard to track candidate progress. Novara displays candidate profiles, application status, evaluation scores and current hiring stages within a centralized platform."
+          },
+          {
+            "question": "How can recruiters automate candidate pipeline management?",
+            "answer": "Recruiters can automate resume screening, interview scheduling and candidate evaluation using recruitment pipeline management software like Novara. This reduces manual work while keeping recruiters in control of candidate progression and hiring decisions."
+          },
+          {
+            "question": "How can you identify and fix recruitment pipeline bottlenecks?",
+            "answer": "Track the number of candidates on each stage of the hiring process to find out where the applications are slowing down. Review the causes of delays, such as pending resume reviews or unscheduled interviews. Prioritize those tasks to keep candidates moving through the recruitment pipeline."
+          },
+          {
+            "question": "How can AI improve candidate pipeline visibility and efficiency?",
+            "answer": "AI-powered recruitment software helps recruiters evaluate resumes, conduct interviews and generate candidate evaluation scores. Novara brings these results into the candidate pipeline, helping hiring teams identify suitable applicants and make hiring decisions without reviewing every application manually."
+          }
+        ]
+      },
+      "close": {
+        "title": "Manage Your Entire Candidate Pipeline with Novara",
+        "text": "Simplify candidate pipeline management by keeping every candidate and hiring stage organized in one place. Request a demo and experience Novara in your team's recruitment workflow.",
+        "cta": {
+          "label": "Book Demo",
+          "href": "/contact/"
+        }
+      },
+      "createdAt": "2026-10-01T09:00:00.000Z",
+      "updatedAt": "2026-10-01T09:00:00.000Z",
+      "publishedAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "documentId": "fxfeat000700000000000000",
+      "slug": "candidate-experience-software",
+      "name": "Candidate Experience",
+      "summary": "One portal for candidates to apply and track status.",
+      "icon": "smile",
+      "live": true,
+      "order": 6,
+      "seo": {
+        "metaTitle": "Candidate Experience Software to Engage Top Talent | Novara",
+        "metaDescription": "Improve every stage of hiring with candidate experience software. Simplify applications, keep candidates informed and create a smoother recruitment journey.",
+        "focusKeyword": "Candidate Experience Software",
+        "index": true,
+        "follow": true
+      },
+      "hero": {
+        "title": "Candidate Experience Software for a Smoother Hiring Journey",
+        "text": "Give candidates a dedicated portal to register, find jobs and submit applications. Novara offers a candidate portal that allows candidates to view recommended jobs, track application status and receive interview invitations. This reduces follow-up questions for recruiters and improves the candidate experience.",
+        "ctas": [
+          {
+            "label": "Book a Demo",
+            "href": "/contact/"
+          },
+          {
+            "label": "Explore Features",
+            "href": "https://app.novara.com.my/onboarding",
+            "variant": "secondary"
+          }
+        ],
+        "visual": {
+          "src": "/features/candidate-experience-software/candidate-overview.png",
+          "alt": "Candidate portal showing application progress, an interview reminder, and a cover letter upload",
+          "width": 767,
+          "height": 634
+        }
+      },
+      "groups": [
+        {
+          "anchor": "registration",
+          "rows": [
+            {
+              "title": "Simplify Candidate Registration and Account Onboarding",
+              "text": "A candidate self-service portal allows to simplify the registration process and account onboarding for its candidates. Candidates can register their accounts and use the job application and interview facilities without the help of the recruiters.",
+              "points": [
+                {
+                  "text": "Register with basic personal information."
+                },
+                {
+                  "text": "Log in to the candidate account."
+                },
+                {
+                  "text": "Complete onboarding to start applying for jobs."
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/candidate-experience-software/registration.png",
+                "alt": "Candidate sign-in with email, Google, and LinkedIn, plus a link to create an account",
+                "width": 579,
+                "height": 435
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "job-discovery",
+          "rows": [
+            {
+              "title": "Help Candidates to Find Relevant Job Opportunities",
+              "text": "Simplify the process of finding jobs for candidates by having access to multiple job openings in one place. The candidate portal allows candidates to explore job listings and find suitable positions directly from their candidate accounts.",
+              "points": [
+                {
+                  "text": "Browse available job openings."
+                },
+                {
+                  "text": "Search for relevant job opportunities."
+                },
+                {
+                  "text": "View job details and requirements before applying."
+                }
+              ],
+              "side": "right",
+              "visual": {
+                "src": "/features/candidate-experience-software/job-search.png",
+                "alt": "Candidate skills matched to relevant open roles, with a match score for each job",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "job-applications",
+          "rows": [
+            {
+              "title": "Make Job Applications Easier with an Online Candidate Portal",
+              "text": "Designed as enterprise candidate experience software, Novara provides a single job application portal across multiple open roles and recruiting teams. Candidates may apply for jobs with their existing profile and CV without re-entering the same data again.",
+              "points": [
+                {
+                  "text": "Apply using the existing candidate profile."
+                },
+                {
+                  "text": "Reuse uploaded resumes."
+                },
+                {
+                  "text": "Access submitted job applications."
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/candidate-experience-software/job-application.png",
+                "alt": "Candidate home with recent applications, recommended jobs, and a resume score",
+                "width": 579,
+                "height": 435
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "recommended-jobs",
+          "rows": [
+            {
+              "title": "Show Candidates Recommended Job Opportunities",
+              "text": "Guide candidates to find the most suitable positions that match their candidate profiles. Personalized job recommendations for candidates push them to consider other positions where they might fit without having to search through every job listing.",
+              "points": [
+                {
+                  "text": "View recommended jobs."
+                },
+                {
+                  "text": "Discover relevant open positions."
+                },
+                {
+                  "text": "Explore additional job opportunities."
+                }
+              ],
+              "side": "right",
+              "visual": {
+                "src": "/features/candidate-experience-software/recommended-jobs.png",
+                "alt": "Recommended job with a skill match score and a prompt to view or apply",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "application-status",
+          "rows": [
+            {
+              "title": "Candidates Track Their Job Application Status",
+              "text": "Provide candidates with visibility of the status of each job application without contacting recruiters. Novara's built-in job application status tracking keeps candidates informed about their application progress and reduces repetitive status enquiries to recruiters.",
+              "points": [
+                {
+                  "text": "View all submitted job applications."
+                },
+                {
+                  "text": "Check the current application status."
+                },
+                {
+                  "text": "Follow hiring progress through ATS."
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/candidate-experience-software/application-status.png",
+                "alt": "Application status for a role, including job fit score and current interview stage",
+                "width": 579,
+                "height": 435
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "interview-invitations",
+          "rows": [
+            {
+              "title": "Keep Candidates Informed with Interview Invitations",
+              "text": "Maintain clear communication with candidates during the process. Invitations sent through the interview scheduling software appear in the candidate portal, reducing the need for individual follow-ups from recruiters.",
+              "points": [
+                {
+                  "text": "Receive candidate notifications for interview invitations."
+                },
+                {
+                  "text": "View interview details directly from the account."
+                },
+                {
+                  "text": "Access interview invitations in one place."
+                }
+              ],
+              "side": "right",
+              "visual": {
+                "src": "/features/candidate-experience-software/interview-invitation.png",
+                "alt": "Interview invitation with the time, meeting link, and options to accept or reschedule",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "candidate-dashboard",
+          "rows": [
+            {
+              "title": "Manage Job Applications and Interviews from One Candidate Dashboard",
+              "text": "Novara brings recommended jobs, job applications and interview invitations all in a single dashboard. By tracking the rate of application status inquiries, candidate feedback, and survey scores, recruiters can measure candidate experience.",
+              "points": [
+                {
+                  "text": "Discover recommended jobs."
+                },
+                {
+                  "text": "Track submitted applications."
+                },
+                {
+                  "text": "View interview invitations and details."
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/candidate-experience-software/candidate-dashboard.png",
+                "alt": "Candidate dashboard with applications, the next interview, and a new offer",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        }
+      ],
+      "how": {
+        "title": "How Novara Candidate Experience Platform Works?",
+        "intro": "Novara provides candidates with a personalized account for job hunting, applying, and tracking their recruitment status. Recruiters can access the same applications on their side, keeping both parties informed throughout the hiring journey.",
+        "steps": [
+          {
+            "title": "Candidate Registers an Account",
+            "text": "Complete candidate registration and set up a candidate account."
+          },
+          {
+            "title": "Candidate Finds a Job",
+            "text": "Browse recommended jobs or use the job search to find suitable positions."
+          },
+          {
+            "title": "Candidate Applies Through the Portal",
+            "text": "Submit job applications using the existing candidate profile and resume."
+          },
+          {
+            "title": "Candidate Tracks the Application",
+            "text": "Keep checking the status of your application from the candidate dashboard."
+          },
+          {
+            "title": "Candidate Receives an Interview Invitation",
+            "text": "Receive interview invitations and view the associated interview details."
+          },
+          {
+            "title": "Candidate Manages Everything in One Dashboard",
+            "text": "Access recommended jobs, submitted applications and interview invitations from the candidate dashboard."
+          }
+        ]
+      },
+      "why": {
+        "title": "Why Choose Novara for Candidate Experience Management?",
+        "text": "Novara combines a candidate experience platform with candidate engagement software to simplify the candidate journey. Recruiters can keep communication clear without processing each application enquiry manually.",
+        "cta": {
+          "label": "Book Now",
+          "href": "/contact/"
+        },
+        "reasons": [
+          {
+            "icon": "user",
+            "title": "Simple registration",
+            "text": "Candidates can create an account and complete onboarding independently."
+          },
+          {
+            "icon": "search",
+            "title": "One portal for jobs and applications",
+            "text": "Applicants can discover suitable roles and apply through their existing profiles."
+          },
+          {
+            "icon": "eye",
+            "title": "Application status visibility",
+            "text": "Candidates can check their hiring progress without contacting recruiters."
+          },
+          {
+            "icon": "mail",
+            "title": "Clear interview invitations",
+            "text": "Candidates receive and view interview information straight from their accounts."
+          },
+          {
+            "icon": "grid",
+            "title": "Centralized candidate dashboard",
+            "text": "Recommended jobs, applications and interview invitations remain accessible in one place."
+          },
+          {
+            "icon": "message",
+            "title": "Fewer status questions for recruiters",
+            "text": "Self-service application tracking reduces routine follow-up enquiries."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What is candidate experience software?",
+            "answer": "Candidate experience software helps businesses manage how candidates interact with their recruitment process. It provides a dedicated portal where candidates can find jobs, submit applications, track their application status and receive interview invitations."
+          },
+          {
+            "question": "Why is candidate experience important in recruitment?",
+            "answer": "A positive candidate experience helps businesses attract and retain qualified applicants throughout the hiring process. Clear communication and easier job applications can reduce candidate drop-offs and improve employer reputation."
+          },
+          {
+            "question": "What is a candidate portal?",
+            "answer": "A candidate portal is an online self-service platform where candidates can manage their profiles, browse job opportunities and submit applications. They can also access application updates and interview details through their accounts."
+          },
+          {
+            "question": "Can candidates track their application status?",
+            "answer": "Yes. Candidates can view the current status of each job application directly from their candidate dashboard. They do not need to contact recruiters for regular application updates."
+          },
+          {
+            "question": "How do candidates receive interview invitations?",
+            "answer": "When recruiters send an interview invitation, candidates receive a notification. Candidates will open their own dashboard to view the invitation and relevant interview details."
+          },
+          {
+            "question": "Is candidate experience software the same as an applicant tracking system?",
+            "answer": "No. An applicant tracking system (ATS) helps recruiters manage job applications and candidate progress. Candidate experience software is designed to optimize the user experience of the applicants. Novara connects both functions within a single recruitment platform."
+          }
+        ]
+      },
+      "close": {
+        "title": "Create a Smoother Candidate Journey with Novara",
+        "text": "Improve the hiring experience for candidates and eliminate unnecessary follow-up calls from recruiters. Book a demo to see how Novara simplifies the candidate experience.",
+        "cta": {
+          "label": "Book Now",
+          "href": "/contact/"
+        }
+      },
+      "createdAt": "2026-10-01T09:00:00.000Z",
+      "updatedAt": "2026-10-01T09:00:00.000Z",
+      "publishedAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "documentId": "fxfeat000800000000000000",
+      "slug": "career-page-builder",
+      "name": "Career Page and Branding",
+      "summary": "Branded career pages, job links and email templates.",
+      "icon": "globe",
+      "live": true,
+      "order": 7,
+      "seo": {
+        "metaTitle": "Career Page Builder for Engaging Candidate Experiences | Novara",
+        "metaDescription": "A career page builder helps recruiters and small hiring teams to create a branded career page and publish job listings without a developer.",
+        "index": true,
+        "follow": true
+      },
+      "hero": {
+        "title": "Career Page Builder for Engaging Candidate Experiences",
+        "text": "A career page builder helps recruiters and small hiring teams to create a branded career page and publish job listings without a developer. It ensures a consistent employer brand throughout your careers site, shared career links and recruitment emails.",
+        "ctas": [
+          {
+            "label": "Book a Demo",
+            "href": "/contact/"
+          },
+          {
+            "label": "Explore Features",
+            "href": "https://app.novara.com.my/onboarding",
+            "variant": "secondary"
+          }
+        ],
+        "visual": {
+          "src": "/features/career-page-and-branding/career-page.png",
+          "alt": "Career page setup with open roles for Automation QA Engineer and QA Engineer in Gaming, and options to add the page to a custom site, WordPress or Wix",
+          "width": 765,
+          "height": 632
+        }
+      },
+      "groups": [
+        {
+          "anchor": "branded-career-page",
+          "rows": [
+            {
+              "title": "Create a Branded Career Page With No Coding Required",
+              "text": "The career page builder allows you to present your company and open positions on a branded career page. It can be created and maintained by recruiters without any developer knowledge through the no-code career page builder.",
+              "points": [
+                {
+                  "text": "Customize your logo, brand colors and banner image."
+                },
+                {
+                  "text": "Add your company description and job listings."
+                },
+                {
+                  "text": "Keep the page mobile-friendly."
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/career-page-and-branding/branded-career-page.png",
+                "alt": "Branded career page for Company A with a brand style panel for colors and logo, and open roles for Senior QA Engineer and Automation Engineer",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "embed-career-page",
+          "rows": [
+            {
+              "title": "Embed Your Career Page on Your Website With a Simple Code Snippet",
+              "text": "Anyone with access to edit your company website can use the career site landing page builder. No website? Share your career page link instead.",
+              "points": [
+                {
+                  "text": "Copy the career page embed code."
+                },
+                {
+                  "text": "Paste the snippet to create a careers landing page."
+                },
+                {
+                  "text": "Keep job listings automatically updated."
+                }
+              ],
+              "side": "right",
+              "visual": {
+                "src": "/features/career-page-and-branding/embed-code.png",
+                "alt": "Embed code snippet pasted into a company website, showing open positions embedded by Novara",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "job-links",
+          "rows": [
+            {
+              "title": "Share Job Openings with Direct Application Links",
+              "text": "A direct job application link leads candidates directly to a job's application page. Post job openings on several platforms and assist applicants with job applications without searching through job listings.",
+              "points": [
+                {
+                  "text": "Open the job and copy its URL."
+                },
+                {
+                  "text": "Share via email, social media, messaging apps or employee referrals."
+                },
+                {
+                  "text": "Receive applications directly through Novara."
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/career-page-and-branding/share-job-link.png",
+                "alt": "Direct application link for a Senior QA Engineer role, with copy link, share options and link activity",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "email-templates",
+          "rows": [
+            {
+              "title": "Customize Recruitment Emails with Editable Templates",
+              "text": "Maintain a consistent employer brand across your career page and candidate communication. Editable email templates can help recruiters save time from writing the same emails for each candidate.",
+              "points": [
+                {
+                  "text": "Personalize recruitment email templates."
+                },
+                {
+                  "text": "Customize the wording to match your brand's tone of voice."
+                },
+                {
+                  "text": "Reuse templates for recurring candidate communications."
+                }
+              ],
+              "side": "right",
+              "visual": {
+                "src": "/features/career-page-and-branding/email-template.png",
+                "alt": "Editable interview invite email template with merge variables for candidate name, job title and interview date",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "email-invitations",
+          "rows": [
+            {
+              "title": "Manage Candidate and Team Invitations Through Email",
+              "text": "Send interview invitations to shortlisted candidates and invite team members to collaborate on hiring. Interview details are available on each candidate invitation email.",
+              "points": [
+                {
+                  "text": "Send interview invitations with relevant instructions."
+                },
+                {
+                  "text": "Let candidates access their interview details."
+                },
+                {
+                  "text": "Invite recruiters and hiring managers via email."
+                }
+              ],
+              "ctas": [
+                {
+                  "label": "Book a Demo",
+                  "href": "/contact/"
+                },
+                {
+                  "label": "Explore Features",
+                  "href": "https://app.novara.com.my/onboarding",
+                  "variant": "secondary"
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/career-page-and-branding/invitation-email.png",
+                "alt": "Invitation form to email a recruiter or candidate, with a list of accepted, pending and expired invitations",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        }
+      ],
+      "how": {
+        "title": "How Novara Career Page and Branding Features Work?",
+        "intro": "The career site landing page builder allows recruiters to create and manage their careers site without coding. Here's how to build a career page and manage your recruitment communications.",
+        "steps": [
+          {
+            "title": "Set Up Your Career Page Branding",
+            "text": "Set up your logo, company colours and company details in the career page settings to represent your employer brand."
+          },
+          {
+            "title": "Add and Publish Your Job Openings",
+            "text": "Create and publish job openings so that candidates can see available positions on your career page."
+          },
+          {
+            "title": "Embed the Page or Share Job Links",
+            "text": "Include the embed code on your company's website or share the direct application links to attract potential candidates."
+          },
+          {
+            "title": "Send Recruitment Emails and Invite Your Team",
+            "text": "Customize email templates and manage invitations to keep candidates and hiring team members connected."
+          }
+        ]
+      },
+      "why": {
+        "title": "Why Choose Novara for Career Page and Recruitment Branding?",
+        "text": "Novara offers a career page builder that gives recruiters and HR managers control over their career page and recruitment communications. Small hiring teams can maintain brand consistency without relying on a dedicated web team.",
+        "cta": {
+          "label": "Book Now",
+          "href": "/contact/"
+        },
+        "reasons": [
+          {
+            "icon": "code",
+            "title": "No Developer Needed",
+            "text": "Build and update your career page without coding or technical assistance."
+          },
+          {
+            "icon": "palette",
+            "title": "Consistent Employer Branding",
+            "text": "Maintain your brand identity across career pages and recruitment emails."
+          },
+          {
+            "icon": "link",
+            "title": "Flexible Job Sharing",
+            "text": "Embed your career page on your website or share direct application links."
+          },
+          {
+            "icon": "mail",
+            "title": "Editable Recruitment Email Templates",
+            "text": "Personalize reusable email templates to match your company's tone of voice."
+          },
+          {
+            "icon": "users",
+            "title": "Easy Team Invitations",
+            "text": "Invite hiring managers and team members to collaborate through email."
+          },
+          {
+            "icon": "layers",
+            "title": "Built for Small Hiring Teams",
+            "text": "Manage career pages and recruitment communications without jumping between multiple tools."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What is a career page builder, and how does it differ from a general website builder?",
+            "answer": "A career page builder is a solution for building a company career site, posting job opportunities and accepting candidate applications. Unlike a general website builder, it is specifically designed for candidate recruitment and employer branding."
+          },
+          {
+            "question": "How does a career page builder support employer branding?",
+            "answer": "A career page builder allows companies to customize their logo, brand colors, imagery and company description. It helps candidates understand the company's identity, culture and work environment before applying."
+          },
+          {
+            "question": "What is the difference between a career page builder, an ATS, and a job board?",
+            "answer": "A career page builder creates a dedicated recruitment page for your company. An applicant tracking system (ATS) manages applications and candidate progress throughout the hiring process. A job board helps to advertise job vacancies to a larger audience of individuals looking for employment."
+          },
+          {
+            "question": "How long does it take to launch a basic branded career page?",
+            "answer": "The setup time for a basic branded career page depends on your branding materials and job listings. With a no-code career page builder like Novara, recruiters can easily build and publish a career page without waiting for a developer."
+          },
+          {
+            "question": "What should a small business put on its career page?",
+            "answer": "A small business should include its company introduction, workplace culture, employee benefits, open positions and clear application instructions. The career page should also be mobile-friendly and easy to navigate."
+          },
+          {
+            "question": "Is the career page included in my Novara plan?",
+            "answer": "Check your Novara subscription details or contact the sales team to confirm career page builder availability under your plan."
+          }
+        ]
+      },
+      "close": {
+        "title": "Ready to Build Your Branded Career Page with Novara?",
+        "text": "Create a branded career page, share job application links and personalize recruitment emails from one platform. Schedule a demo to experience the career page builder in your recruitment workflow.",
+        "cta": {
+          "label": "Book Demo",
+          "href": "/contact/"
+        }
+      },
+      "createdAt": "2026-10-01T09:00:00.000Z",
+      "updatedAt": "2026-10-01T09:00:00.000Z",
+      "publishedAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "documentId": "fxfeat000900000000000000",
+      "slug": "secure-recruitment-platform",
+      "name": "Team, Security and Platform",
+      "summary": "Roles, permissions, data isolation and AI settings.",
+      "icon": "lock",
+      "live": true,
+      "order": 8,
+      "seo": {
+        "metaTitle": "Secure Recruitment Platform with Team and Access Controls | Novara",
+        "metaDescription": "Novara is a secure recruitment platform where you decide who joins your recruitment team and what each person sees.",
+        "index": true,
+        "follow": true
+      },
+      "hero": {
+        "title": "Secure Recruitment Platform with Team and Access Controls",
+        "text": "Novara is a secure recruitment platform where you decide who joins your recruitment team and what each person sees. Role-based permissions control is managed from a single admin dashboard. The candidate information for each company remains isolated from the other accounts.",
+        "ctas": [
+          {
+            "label": "Book a Demo",
+            "href": "/contact/"
+          },
+          {
+            "label": "Explore Platform Features",
+            "href": "#company-settings",
+            "variant": "secondary"
+          }
+        ],
+        "visual": {
+          "src": "/features/team-security-and-platform/hiring-team-roles.png",
+          "alt": "Roles and permissions for a CompanyAdmin role, with access across job, candidate, interview, and dashboard modules",
+          "width": 579,
+          "height": 435
+        }
+      },
+      "groups": [
+        {
+          "anchor": "company-settings",
+          "rows": [
+            {
+              "title": "Set Up Company Profiles and Recruitment Settings in One Place",
+              "text": "An admin sets up each agency or employer account as a company space, so each permission and candidate record is owned by a particular company. The admin then manages the company profile and recruitment settings.",
+              "points": [
+                {
+                  "text": "Keep company information up to date."
+                },
+                {
+                  "text": "Configure company-specific recruitment settings."
+                },
+                {
+                  "text": "Maintain separate company configurations."
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/team-security-and-platform/company-settings.png",
+                "alt": "Company A profile and recruitment preferences for interview duration, application review, AI resume screening, and auto-reply emails",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "team-management",
+          "rows": [
+            {
+              "title": "Invite and Manage Your Recruitment Team in One Place",
+              "text": "Admins invite recruiters and hiring managers through a team invitation link and assign roles before they join. If a person leaves, their account is disabled from user management and they will no longer have access to their candidate data.",
+              "points": [
+                {
+                  "text": "Send and manage team invitations."
+                },
+                {
+                  "text": "Track individual user status."
+                },
+                {
+                  "text": "Deactivate access when employees leave."
+                }
+              ],
+              "side": "right",
+              "visual": {
+                "src": "/features/team-security-and-platform/user-management.png",
+                "alt": "Recruitment team list with invite by email, accepted and pending members, and options to edit, resend, or remove an invitation",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "role-permissions",
+          "rows": [
+            {
+              "title": "Control Recruitment Platform Access with Role-Based Permissions",
+              "text": "Role-based access control (RBAC) assigns permissions by role, not by person. In the Permission matrix, admins determine what each role is able to view, create, edit or manage. Thus, recruiters only get the access according to their job needs.",
+              "points": [
+                {
+                  "text": "Assign permissions based on job responsibilities."
+                },
+                {
+                  "text": "Apply the principle of least privilege."
+                },
+                {
+                  "text": "Prevent unauthorized access to recruitment data."
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/team-security-and-platform/permission-matrix.png",
+                "alt": "Roles and permissions for a CompanyAdmin role, with access across job, candidate, interview, and dashboard modules",
+                "width": 579,
+                "height": 435
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "data-isolation",
+          "rows": [
+            {
+              "title": "Multi-Tenant Recruitment Platform: Keep Each Company's Data Isolated",
+              "text": "Multi-tenant recruitment platforms operate by each company being a different tenant within a single software. Each candidate record is associated with one company workspace and validated on each request.",
+              "points": [
+                {
+                  "text": "Separate candidate pools"
+                },
+                {
+                  "text": "Private hiring pipelines"
+                },
+                {
+                  "text": "Isolated resumes and files"
+                },
+                {
+                  "text": "No cross-company search"
+                }
+              ],
+              "side": "right",
+              "visual": {
+                "src": "/features/team-security-and-platform/data-isolation.png",
+                "alt": "Company A workspace with its own jobs, candidates, and interviews, while Company B and Company C stay locked",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "ai-configuration",
+          "rows": [
+            {
+              "title": "Configure Your Preferred AI Provider and Model",
+              "text": "Use the default AI configuration, or plug-in own AI provider (OpenAI, Anthropic etc.) by API key. You choose the AI model for recruitment tasks and the provider to handle the data of candidates.",
+              "points": [
+                {
+                  "text": "Avoid dependency on a single AI provider."
+                },
+                {
+                  "text": "Select AI models based on recruitment needs."
+                },
+                {
+                  "text": "Align AI configuration with security policies."
+                }
+              ],
+              "ctas": [
+                {
+                  "label": "Explore Platform Features",
+                  "href": "#how-it-works",
+                  "variant": "secondary"
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/team-security-and-platform/ai-providers.png",
+                "alt": "AI configuration with a chosen provider, model, and verified API key",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "platform-admin",
+          "rows": [
+            {
+              "title": "Oversee Companies, Users and Settings from a Central Admin Panel",
+              "text": "The central admin panel offers a super admin a single view of all companies for platform administration. With this recruitment admin dashboard, you can see pending invites, or even outdated settings without changing accounts.",
+              "points": [
+                {
+                  "text": "Oversee company configurations."
+                },
+                {
+                  "text": "Manage team access and role-based permissions."
+                },
+                {
+                  "text": "Review AI provider and model configurations."
+                }
+              ],
+              "side": "right",
+              "visual": {
+                "src": "/features/team-security-and-platform/admin-roles.png",
+                "alt": "Platform admin console with companies, users and roles, plans and billing, audit logs, and system status",
+                "width": 577,
+                "height": 433
+              }
+            }
+          ]
+        },
+        {
+          "anchor": "employer-accounts",
+          "rows": [
+            {
+              "title": "Secure Employer Registration and Account Login",
+              "text": "Employer registration takes an email and your company name, and creates a separate employer account. Returning users authenticate at each recruitment platform login and land in their own company's workspace.",
+              "points": [
+                {
+                  "text": "Verification at sign-up"
+                },
+                {
+                  "text": "Encrypted password storage"
+                },
+                {
+                  "text": "Self-service password reset"
+                },
+                {
+                  "text": "Automatic session timeout"
+                }
+              ],
+              "ctas": [
+                {
+                  "label": "Sign In",
+                  "href": "https://app.novara.com.my/sign-in"
+                },
+                {
+                  "label": "Sign up",
+                  "href": "https://app.novara.com.my/onboarding",
+                  "variant": "secondary"
+                }
+              ],
+              "side": "left",
+              "visual": {
+                "src": "/features/team-security-and-platform/employer-login.png",
+                "alt": "Novara sign-in with email and password, plus Google, LinkedIn, and a link to sign up",
+                "width": 579,
+                "height": 435
+              }
+            }
+          ]
+        }
+      ],
+      "how": {
+        "title": "How Novara's Team, Access and Data Controls Work",
+        "intro": "Here's how Novara recruitment platform access control works during onboarding, from registering your company to hiring in your own workspace.",
+        "steps": [
+          {
+            "title": "Register Your Company Account",
+            "text": "Create your employer account with an email and your company name."
+          },
+          {
+            "title": "Set Up Your Company Profile and Settings",
+            "text": "Add company information and the process your team will use for recruiting."
+          },
+          {
+            "title": "Invite Your Recruitment Team",
+            "text": "Send invitation links to recruiters and hiring managers you want on board."
+          },
+          {
+            "title": "Assign Roles and Permissions",
+            "text": "Set module-level permissions for each role, so access matches the job."
+          },
+          {
+            "title": "Configure Your AI Provider",
+            "text": "Keep the default AI setup or connect your preferred provider and model."
+          },
+          {
+            "title": "Work in an Isolated Company Workspace",
+            "text": "Your team hires inside a workspace other companies can't see or access."
+          }
+        ]
+      },
+      "why": {
+        "title": "Why Choose Novara as Your Secure Recruitment Platform?",
+        "text": "Novara is a secure recruitment software solution that gives admins control over who joins the platform and what each user can access. As a recruitment platform for agencies, it keeps clients recruitment data in a separate workspace to prevent unauthorized access across multiple company accounts.",
+        "cta": {
+          "label": "Book Now",
+          "href": "/contact/"
+        },
+        "reasons": [
+          {
+            "icon": "key",
+            "title": "Role-Based Permissions",
+            "text": "Every team member works with access set by their role."
+          },
+          {
+            "icon": "shield",
+            "title": "Separated Company Data",
+            "text": "Candidate records from one company never appear in another's workspace."
+          },
+          {
+            "icon": "grid",
+            "title": "One Dashboard for Teams and Settings",
+            "text": "Manage team invitations and company settings from the same admin panel."
+          },
+          {
+            "icon": "cpu",
+            "title": "Flexible AI Provider Choice",
+            "text": "Run recruitment AI on the provider and model your team prefers."
+          },
+          {
+            "icon": "users",
+            "title": "Faster Team Onboarding",
+            "text": "Invite new team members with their role already assigned."
+          },
+          {
+            "icon": "building",
+            "title": "Clear Admin Control",
+            "text": "Admins deactivate departing users, and monitor the status of all accounts."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What makes a recruitment platform secure?",
+            "answer": "A secure recruitment platform controls who gets in and what each user can see. It also separates each company's candidate data from the others, ensuring that no company can see another company's candidate records. Novara does this with authenticated login, team invitations, role-based permissions and data isolation."
+          },
+          {
+            "question": "What is role-based access control in recruitment software?",
+            "answer": "Role-based access control (RBAC) gives users permissions based on their role, not one by one. A recruiter and a hiring manager can each see different modules. When someone's job changes, their role is updated instead of editing every setting."
+          },
+          {
+            "question": "Can I control what each recruiter or hiring manager can see?",
+            "answer": "Yes. Admins use a permission matrix to decide what each role can view, create, edit or manage. After assigning a role, the assigned person will only see the different modules that are available in the role."
+          },
+          {
+            "question": "Can I choose which AI provider and model my team uses?",
+            "answer": "Yes. You can keep the default AI configuration or connect your own provider, such as OpenAI, Anthropic, Mistral or xAI, with your API key. Admins set the provider and model from AI Configuration Settings."
+          },
+          {
+            "question": "Does Novara offer company-specific file storage?",
+            "answer": "Yes. Resumes and other files uploaded by a company stay inside that company's workspace. They're not accessible to users from other companies."
+          },
+          {
+            "question": "How do I get started with Novara?",
+            "answer": "Register your employer account, then set up your company profile and recruitment settings. Next, invite your team and assign their roles. If you want to see the setup first, book a demo."
+          },
+          {
+            "question": "How does Novara keep each company's data separate?",
+            "answer": "Companies are all tenants of the platform. Each candidate record, job, and file is associated with one company workspace, and access to them is validated for every request. A user in one company cannot access the data of another company."
+          }
+        ]
+      },
+      "close": {
+        "title": "Manage Your Recruitment Team, Data and AI from One Platform",
+        "text": "Control who joins your recruitment team and what each person can access, while every company's data stays in its own workspace. Request a demo to see how the setup fits your hiring process.",
+        "cta": {
+          "label": "Book a Demo",
+          "href": "/contact/"
+        }
+      },
+      "createdAt": "2026-10-01T09:00:00.000Z",
+      "updatedAt": "2026-10-01T09:00:00.000Z",
+      "publishedAt": "2026-10-01T09:00:00.000Z"
+    }
+  ],
+  "meta": {
+    "pagination": {
+      "page": 1,
+      "pageSize": 9,
+      "pageCount": 1,
+      "total": 9
+    }
+  }
+}

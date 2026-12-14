@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_blog_chip",
+  "info": {
+    "displayName": "Chip",
+    "description": "A decorative product chip on the blog close. Tone names an existing colour."
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 50
+    },
+    "tone": {
+      "type": "enumeration",
+      "enum": [
+        "warning",
+        "success",
+        "blue"
+      ],
+      "required": true
+    }
+  }
+}

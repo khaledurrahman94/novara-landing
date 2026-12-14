@@ -1,9 +1,11 @@
 ---
 /** Renders legal text with its `{token}` placeholders resolved. `{email}` and `{website}` become links. */
-import { legalTokens } from '../../content/legal';
+import { legalTokensFor } from '../../lib/cms-map';
+import { loadContact, loadLegal } from '../../lib/cms-load';
 
 interface Props { text: string }
 const { text } = Astro.props;
+const legalTokens = legalTokensFor(await loadLegal(), (await loadContact()).details);
 const link = 'text-primary-700 underline underline-offset-2 hover:text-primary-800';
 const parts = text.split(/(\{[a-z]+\})/).filter(Boolean).map((part): { text: string; href?: string } => {
   const m = /^\{([a-z]+)\}$/.exec(part);

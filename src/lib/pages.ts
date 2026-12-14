@@ -4,15 +4,11 @@
  * pages are indexable. A new collection (blog, legal, ...) adds one provider to `pageProviders`.
  */
 import { z } from 'astro/zod';
-import { company } from '../content/company';
-import { blog } from '../content/blog';
-import { blogPosts } from '../data/blog-posts';
+import { featurePath } from '../content/features';
 import { bodyImages, bodyLinks, imageAlt, postHref } from './blog';
 import { postSeoMeta } from './blog-seo';
-import { home } from '../content/home';
-import { featurePath, features } from '../content/features';
-import { featurePages } from '../content/feature-pages';
-import { legal } from '../content/legal';
+import { mapFeature, mapPost, mergeHome } from './cms-map';
+import type { AboutEntry, BlogHubEntry, ContactPageEntry, FeaturePageEntry, HomeEntry, LegalEntry, PostEntry, PricingEntry } from './cms-schemas';
 import { HOME_PATH } from './home-path';
 import { error, fromZod, type Issue } from './issues';
 import { normalizePath } from './paths';
@@ -52,6 +48,14 @@ export interface SiteData {
   redirects: Redirect[];
   /** Fixtures only: stand-in pages so the checks can run before every content type exists. */
   fixturePages: PageRecord[];
+  home?: HomeEntry;
+  blog?: BlogHubEntry;
+  posts: PostEntry[];
+  features: FeaturePageEntry[];
+  about?: AboutEntry;
+  contact?: ContactPageEntry;
+  pricing?: PricingEntry;
+  legal?: LegalEntry;
 }
 
 export interface PageProvider {
@@ -61,70 +65,83 @@ export interface PageProvider {
 
 export const mediaToImage = (m: Media | undefined, field: string): ImageRef[] => (m ? [{ url: m.url, alt: m.alternativeText, field }] : []);
 
-/**
- * TODO(home wiring): the home page (HOME_PATH) still takes its SEO from code. Replace `home.seo` with the `home` entry's
- * `seo` (its `updatedAt` becomes the sitemap lastmod) once the home content type is read.
- */
-export function homeSeoMeta(): SeoMeta {
-  return seoMetaSchema.parse({ metaTitle: home.seo.title, metaDescription: home.seo.description, keywords: home.seo.keywords, breadcrumbLabel: 'Home' });
-}
-
-/** Every nav, hero and footer link marked `live` in home.ts. Listing them as page links makes the build check that each one resolves. */
-const homeLiveLinks = (): string[] => {
+/** Every nav, hero and footer link marked `live`. Listing them as page links makes the build check that each one resolves. */
+const homeLiveLinks = (copy: ReturnType<typeof mergeHome>): string[] => {
   const all: readonly { href: string; live: boolean }[] = [
-    ...home.nav.links,
-    home.hero.pricing,
-    ...home.footer.columns.flatMap((c): readonly { href: string; live: boolean }[] => c.links),
+    ...copy.nav.links,
+    copy.hero.pricing,
+    ...copy.footer.columns.flatMap((c): readonly { href: string; live: boolean }[] => [...c.links]),
   ];
-  return [...all.filter((l) => l.live).map((l) => l.href), ...features.filter((f) => f.live).map((f) => featurePath(f.slug))];
+  return all.filter((l) => l.live).map((l) => l.href);
 };
+
+const withCrumb = (seo: SeoMeta, label: string): SeoMeta => seoMetaSchema.parse({ ...seo, breadcrumbLabel: seo.breadcrumbLabel ?? label });
 
 const homeProvider: PageProvider = {
   type: 'home',
-  pages: () => [{ type: 'home', path: HOME_PATH, route: 'code', where: 'home', seo: homeSeoMeta(), images: [], links: homeLiveLinks() }],
+  pages: (data) => {
+    if (!data.home) return [];
+    const copy = mergeHome(data.home);
+    return [
+      {
+        type: 'home',
+        path: HOME_PATH,
+        route: 'code',
+        where: 'home',
+        seo: seoMetaSchema.parse({
+          metaTitle: copy.seo.title,
+          metaDescription: copy.seo.description,
+          keywords: copy.seo.keywords,
+          breadcrumbLabel: 'Home',
+        }),
+        ...(data.home.updatedAt ? { updatedAt: data.home.updatedAt } : {}),
+        images: [],
+        links: [...homeLiveLinks(copy), ...data.features.filter((f) => f.live).map((f) => featurePath(f.slug))],
+      },
+    ];
+  },
 };
 
-/** Code-owned content pages (About, Contact, Pricing, Terms and policies, Blog): copy in src/content/company.ts and legal.ts. */
+/** About, Contact, Pricing, Terms and policies, Blog. Skipped when that entry failed to parse. */
 const companyProvider: PageProvider = {
   type: 'company',
-  pages: () =>
-    [
-      { path: '/about', label: 'About', seo: company.about.seo },
-      { path: '/contact', label: 'Contact', seo: company.contact.seo },
-      { path: '/pricing', label: 'Pricing', seo: company.pricing.seo },
-      { path: '/terms-policies', label: 'Terms and policies', seo: legal.seo },
-      { path: '/blog', label: 'Blog', seo: blog.seo },
-    ].map((p) => ({
-      type: 'company',
-      path: p.path,
-      route: 'code' as const,
-      where: p.label,
-      seo: seoMetaSchema.parse({ metaTitle: p.seo.title, metaDescription: p.seo.description, breadcrumbLabel: p.label }),
-      images: [],
-      links: [],
-    })),
+  pages: (data) => {
+    const pages: PageRecord[] = [];
+    const add = (path: string, label: string, seo: SeoMeta | undefined) => {
+      if (!seo) return;
+      pages.push({ type: 'company', path, route: 'code', where: label, seo: withCrumb(seo, label), images: [], links: [] });
+    };
+    add('/about', 'About', data.about?.seo);
+    add('/contact', 'Contact', data.contact?.seo);
+    add('/pricing', 'Pricing', data.pricing?.seo);
+    add('/terms-policies', 'Terms and policies', data.legal?.seo);
+    add('/blog', 'Blog', data.blog?.seo);
+    return pages;
+  },
 };
 
 const featuresProvider: PageProvider = {
   type: 'feature',
-  pages: () =>
-    features.flatMap((f) => {
-      const page = featurePages[f.slug];
-      if (!f.live || !page) return [];
-      return [
-        {
-          type: 'feature',
-          path: normalizePath(featurePath(f.slug)),
-          slug: f.slug,
-          route: 'code' as const,
-          where: `feature "${f.slug}"`,
-          title: f.name,
-          seo: seoMetaSchema.parse({ metaTitle: page.seo.title, metaDescription: page.seo.description, breadcrumbLabel: f.name }),
-          images: [],
-          links: [],
-        },
-      ];
-    }),
+  pages: (data) =>
+    [...data.features]
+      .sort((a, b) => a.order - b.order)
+      .flatMap((entry) => {
+        if (!entry.live) return [];
+        const { feature } = mapFeature(entry);
+        return [
+          {
+            type: 'feature',
+            path: normalizePath(featurePath(feature.slug)),
+            slug: feature.slug,
+            route: 'code' as const,
+            where: `feature "${feature.slug}"`,
+            title: feature.name,
+            seo: withCrumb(entry.seo, feature.name),
+            images: [],
+            links: [],
+          },
+        ];
+      }),
 };
 
 /** Stand-in pages from `synthetic-pages.json` in a fixtures dir. Exercises the checks; never reaches the site. */
@@ -133,25 +150,33 @@ const fixturePagesProvider: PageProvider = {
   pages: (data) => data.fixturePages,
 };
 
-/** Blog posts (/blog/[slug]). PENDING CMS: placeholder posts in src/data/blog-posts.ts. */
+/** Blog posts (/blog/[slug]). `live: false` stays on the dev server and is omitted from a production build. */
 const blogProvider: PageProvider = {
   type: 'post',
-  pages: () =>
-    blogPosts.map((p) => ({
-      type: 'post',
-      path: normalizePath(postHref(p.slug)),
-      slug: p.slug,
-      route: 'code' as const,
-      where: `post "${p.slug}"`,
-      title: p.title,
-      seo: postSeoMeta(p),
-      updatedAt: p.updated ?? p.date,
-      images: [
-        ...(p.image ? [{ url: p.image.src, alt: imageAlt(p.image), field: 'image' }] : []),
-        ...bodyImages(p.body).map((i) => ({ url: i.src, alt: i.alt, field: 'body' })),
-      ],
-      links: bodyLinks(p.body),
-    })),
+  pages: (data) => {
+    const dev = import.meta.env.DEV;
+    return [...data.posts]
+      .sort((a, b) => a.order - b.order)
+      .filter((entry) => entry.live || dev)
+      .map((entry) => {
+        const p = mapPost(entry);
+        return {
+          type: 'post',
+          path: normalizePath(postHref(p.slug)),
+          slug: p.slug,
+          route: 'code' as const,
+          where: `post "${p.slug}"`,
+          title: p.title,
+          seo: postSeoMeta(p),
+          updatedAt: p.updated ?? p.date,
+          images: [
+            ...(p.image ? [{ url: p.image.src, alt: imageAlt(p.image), field: 'image' }] : []),
+            ...bodyImages(p.body).map((i) => ({ url: i.src, alt: i.alt, field: 'body' })),
+          ],
+          links: bodyLinks(p.body),
+        };
+      });
+  },
 };
 
 export const pageProviders: PageProvider[] = [homeProvider, companyProvider, featuresProvider, blogProvider, fixturePagesProvider];

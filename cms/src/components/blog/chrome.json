@@ -1,0 +1,190 @@
+{
+  "collectionName": "components_blog_chrome",
+  "info": {
+    "displayName": "Post chrome",
+    "description": "Labels around a single post. The article body is the post entry."
+  },
+  "options": {},
+  "attributes": {
+    "crumbHome": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 16
+    },
+    "crumbBlog": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 16
+    },
+    "writtenBy": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "published": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "updated": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "readTime": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "minutes": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 10
+    },
+    "shareLabel": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 16
+    },
+    "linkedin": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 30
+    },
+    "x": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "facebook": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 30
+    },
+    "copy": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "copied": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 16
+    },
+    "toc": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 30
+    },
+    "note": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 16
+    },
+    "faq": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "tableHint": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 50
+    },
+    "ctaTitle": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 50
+    },
+    "ctaLine": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 110
+    },
+    "ctaLabel": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "ctaPlaceholder": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 30
+    },
+    "ctaSubmit": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "ctaSuccess": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 50
+    },
+    "ctaFallback": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 60
+    },
+    "relatedTitle": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "relatedLine": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "relatedPrevious": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 24
+    },
+    "relatedNext": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "slide": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "pending": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 100
+    }
+  }
+}

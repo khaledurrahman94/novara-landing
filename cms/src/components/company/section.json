@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_company_section",
+  "info": {
+    "displayName": "Section",
+    "description": "A titled group of paragraphs."
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "paragraphs": {
+      "type": "component",
+      "repeatable": true,
+      "component": "company.text",
+      "min": 1,
+      "max": 4,
+      "required": true
+    }
+  }
+}

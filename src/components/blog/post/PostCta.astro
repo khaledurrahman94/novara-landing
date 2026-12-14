@@ -1,6 +1,6 @@
 ---
 import DemoForm from '../../shared/DemoForm.astro';
-import { blog } from '../../../content/blog';
+import { loadBlog } from '../../../lib/cms-load';
 /**
  * CTA after the table of contents (docx): heading, text, email + "Get started". Rendered twice on the post page
  * (sticky sidebar on desktop, end of the article on tablet/phone), so `id` and `class` are overridable to keep
@@ -8,7 +8,7 @@ import { blog } from '../../../content/blog';
  */
 interface Props { id?: string; class?: string }
 const { id = 'post-report', class: cls = '' } = Astro.props;
-const { cta } = blog.post;
+const { cta } = (await loadBlog()).post;
 ---
 <div class:list={['relative overflow-hidden rounded-lg bg-primary p-6 text-white', cls]}>
   <div class="pointer-events-none absolute -right-12 -top-12 size-36 rounded-full border border-white/20" aria-hidden="true"></div>

@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_blog_faq_item",
+  "info": {
+    "displayName": "FAQ item",
+    "description": "One question and answer. Also feeds FAQPage structured data."
+  },
+  "options": {},
+  "attributes": {
+    "question": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "answer": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 1000
+    }
+  }
+}

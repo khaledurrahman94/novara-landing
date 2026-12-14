@@ -5,19 +5,20 @@ import PostToc from '../../components/blog/post/PostToc.astro';
 import PostCta from '../../components/blog/post/PostCta.astro';
 import PostBody from '../../components/blog/post/PostBody.astro';
 import RelatedPosts from '../../components/blog/post/RelatedPosts.astro';
-import { blog } from '../../content/blog';
-import { blogPosts } from '../../data/blog-posts';
+import { loadBlog, loadPosts } from '../../lib/cms-load';
 import { postHref, relatedPosts, withHeadingIds, type BlogPost, type PostBlock } from '../../lib/blog';
 import { postSchemas, postSeoMeta } from '../../lib/blog-seo';
 import '../../components/blog/blog.css';
 import '../../components/blog/post/post.css';
 
-export function getStaticPaths() {
-  return blogPosts.map((post) => ({ params: { slug: post.slug }, props: { post } }));
+export async function getStaticPaths() {
+  return (await loadPosts()).map((post) => ({ params: { slug: post.slug }, props: { post } }));
 }
 
 interface Props { post: BlogPost }
 const { post } = Astro.props;
+const blog = await loadBlog();
+const posts = await loadPosts();
 /** PENDING CMS: posts without a body show their excerpt and a short note. */
 const source: PostBlock[] = post.body ?? [
   { type: 'paragraph', lead: true, text: post.excerpt },
@@ -25,7 +26,7 @@ const source: PostBlock[] = post.body ?? [
 ];
 const { blocks, toc } = withHeadingIds(source);
 const url = new URL(postHref(post.slug), Astro.site ?? Astro.url).href;
-const related = relatedPosts(post, blogPosts);
+const related = relatedPosts(post, posts);
 const seo = postSeoMeta(post);
 const jsonLd = { '@context': 'https://schema.org', '@graph': postSchemas(post, blocks, Astro.site ?? Astro.url) };
 ---

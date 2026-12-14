@@ -1,5 +1,5 @@
 ---
-import { home } from '../../content/home';
+import { loadHome } from '../../lib/cms-load';
 import { byId, role } from '../../data/demo';
 import { stageTone, toneDot } from '../shared/ui/tone';
 import Section from './Section.astro';
@@ -7,6 +7,7 @@ import Figure from './Figure.astro';
 import Avatar from '../shared/ui/Avatar.astro';
 import Icon from '../shared/ui/Icon.astro';
 import Evaluation from './Evaluation.astro';
+const home = await loadHome();
 const { decide } = home;
 const amara = byId('amara');
 const ines = byId('ines');

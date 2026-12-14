@@ -1,0 +1,118 @@
+{
+  "collectionName": "components_blog_index",
+  "info": {
+    "displayName": "Blog index",
+    "description": "Labels for the article list. Page size stays in code."
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "line": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "search": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 30
+    },
+    "categoriesLabel": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 30
+    },
+    "allLabel": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 30
+    },
+    "subscribeTitle": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 50
+    },
+    "subscribeLine": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 50
+    },
+    "subscribeCta": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "featured": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "readMore": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "latest": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 30
+    },
+    "emptyTitle": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 50
+    },
+    "emptyLine": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 70
+    },
+    "emptyReset": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "paginationLabel": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "previous": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "next": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 16
+    },
+    "pageWord": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 16
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_blog_author",
+  "info": {
+    "displayName": "Author",
+    "description": "The byline."
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "initials": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 4
+    },
+    "role": {
+      "type": "string",
+      "maxLength": 80
+    }
+  }
+}

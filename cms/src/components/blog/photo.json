@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_blog_photo",
+  "info": {
+    "displayName": "Feature image",
+    "description": "The post header, card and social image. 1920\u00d71080 WebP under /public."
+  },
+  "options": {},
+  "attributes": {
+    "src": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 180
+    },
+    "alt": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 350
+    },
+    "width": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "height": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "thumbs": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

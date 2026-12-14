@@ -1,0 +1,59 @@
+{
+  "collectionName": "components_feature_row",
+  "info": {
+    "displayName": "Feature row",
+    "description": "One text-and-screenshot row."
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string",
+      "maxLength": 40
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "text": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 560
+    },
+    "pointsTitle": {
+      "type": "string",
+      "maxLength": 60
+    },
+    "points": {
+      "type": "component",
+      "repeatable": true,
+      "component": "feature.point",
+      "max": 6
+    },
+    "ctas": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.cta",
+      "max": 3
+    },
+    "badge": {
+      "type": "string",
+      "maxLength": 40
+    },
+    "side": {
+      "type": "enumeration",
+      "enum": [
+        "left",
+        "right"
+      ]
+    },
+    "visual": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.shot",
+      "required": true
+    }
+  }
+}

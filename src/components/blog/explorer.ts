@@ -2,7 +2,6 @@
  * Blog explorer in the browser: category, search and numbered pagination over the cards the server rendered.
  * All rules come from src/lib/blog.ts; this file only reads and writes the DOM.
  */
-import { blog } from '../../content/blog';
 import { DEFAULT_QUERY, isFiltering, pageItems, paginate, showsFeatured, sortPosts, type BlogQuery } from '../../lib/blog';
 
 interface Card { el: HTMLElement; featured: boolean; category: string; date: string; search: string }
@@ -18,8 +17,9 @@ export function initBlogExplorer(root: HTMLElement): void {
   const next = root.querySelector<HTMLButtonElement>('[data-blog-next]');
   if (!list || !search || !status || !empty || !pager || !pagesEl || !prev || !next) return;
 
-  const size = Number(root.dataset.pageSize) || blog.index.pageSize;
-  const copy = blog.index;
+  const size = Number(root.dataset.pageSize) || 6;
+  const latest = root.dataset.latest ?? 'Latest articles';
+  const pageWord = root.dataset.pageWord ?? 'Page';
   const cards: Card[] = [...list.querySelectorAll<HTMLElement>('[data-post]')].map((el) => ({
     el,
     featured: el.dataset.featured !== undefined,
@@ -66,8 +66,8 @@ export function initBlogExplorer(root: HTMLElement): void {
     const n = matches.length;
     const what = isFiltering(query)
       ? `${n} article${n === 1 ? '' : 's'}${query.category ? ` in ${query.category}` : ''}${q ? ` for “${query.search.trim()}”` : ''}`
-      : copy.latest;
-    status!.textContent = paged.pages > 1 ? `${what} · ${copy.pagination.page} ${paged.page} of ${paged.pages}` : what;
+      : latest;
+    status!.textContent = paged.pages > 1 ? `${what} · ${pageWord} ${paged.page} of ${paged.pages}` : what;
     if (scroll) root.closest('section')?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
   }
 
@@ -88,7 +88,7 @@ export function initBlogExplorer(root: HTMLElement): void {
       b.className = 'blog-page';
       b.dataset.page = String(n);
       b.textContent = String(n);
-      b.setAttribute('aria-label', `${copy.pagination.page} ${n}`);
+      b.setAttribute('aria-label', `${pageWord} ${n}`);
       if (n === current) b.setAttribute('aria-current', 'page');
       li.appendChild(b);
       return li;

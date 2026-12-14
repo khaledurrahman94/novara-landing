@@ -1,5 +1,5 @@
 /**
- * Company page copy (About, Contact) and the shared contact details. Code-owned for now: no CMS wiring.
+ * Seed for the Strapi about, contact-page and pricing types. The site reads those entries.
  * See docs/implementation/07-company-pages.md for what is still unconfirmed.
  */
 import { HOME_DEMO_HREF } from '../lib/home-path';

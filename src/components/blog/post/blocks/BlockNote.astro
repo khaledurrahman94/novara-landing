@@ -1,11 +1,12 @@
 ---
 import Inline from '../Inline.astro';
 import BlockList from './BlockList.astro';
-import { blog } from '../../../../content/blog';
+import { loadBlog } from '../../../../lib/cms-load';
 import type { NoteChild } from '../../../../lib/blog';
 /** "Note:" call-out from the article: a violet-wash box holding paragraphs and lists. */
 interface Props { label?: string | undefined; content: NoteChild[] }
 const { label, content } = Astro.props;
+const blog = await loadBlog();
 ---
 <aside class="post-block post-note" aria-label={label ?? blog.post.note}>
   <p class="post-note-label">

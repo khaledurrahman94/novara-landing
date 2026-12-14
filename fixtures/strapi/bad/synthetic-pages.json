@@ -17,7 +17,10 @@
     "slug": "hello",
     "path": "/blog/hello-again",
     "title": "Hello again",
-    "seo": { "metaDescription": "A second post that reuses the slug of the first one, which a uid field never allows in Strapi." }
+    "seo": {
+      "metaTitle": "Novara: try AI resume screening and AI interviews",
+      "metaDescription": "Re-rank resumes, try to cheat an AI interview and make the shortlist call yourself. Novara shows your hiring team the evidence. Request a demo."
+    }
   },
   {
     "type": "legal-page",

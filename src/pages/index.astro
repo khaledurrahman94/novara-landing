@@ -1,7 +1,15 @@
 ---
 import HomePage from '../components/home/HomePage.astro';
-import { homeSeoMeta } from '../lib/pages';
+import { loadHome } from '../lib/cms-load';
+import { seoMetaSchema } from '../lib/schemas';
 
-// The home page lives at `/` (see src/lib/home-path.ts). SEO is mapped from code until the home content type is wired to Strapi.
+// The home page lives at `/` (see src/lib/home-path.ts). SEO comes from the home entry.
+const home = await loadHome();
+const seo = seoMetaSchema.parse({
+  metaTitle: home.seo.title,
+  metaDescription: home.seo.description,
+  keywords: home.seo.keywords,
+  breadcrumbLabel: 'Home',
+});
 ---
-<HomePage seo={homeSeoMeta()} />
+<HomePage {seo} />

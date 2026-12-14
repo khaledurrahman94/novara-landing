@@ -1,0 +1,94 @@
+{
+  "collectionName": "components_company_form",
+  "info": {
+    "displayName": "Contact form",
+    "description": "Labels and status lines for the contact form."
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "name": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "email": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "company": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 30
+    },
+    "requestDemo": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 30
+    },
+    "message": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "submit": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "sending": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "errorName": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "errorEmail": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "errorMessage": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "sendError": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "success": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "fallback": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 120
+    }
+  }
+}

@@ -1,6 +1,6 @@
 ---
-import { home } from '../../../content/home';
-import { featurePath, menuFeatures } from '../../../content/features';
+import { featurePath } from '../../../content/features';
+import { loadHome, loadMenuFeatures } from '../../../lib/cms-load';
 import { HOME_PATH } from '../../../lib/home-path';
 import Button from '../../home/Button.astro';
 import BurgerButton from './BurgerButton.astro';
@@ -15,11 +15,11 @@ interface Props {
   currentFeature?: string | undefined;
 }
 const { solid = false, currentFeature } = Astro.props;
-const { nav } = home;
+const { nav } = await loadHome();
 
 /** Only links whose page exists (`live` in home.ts). */
 const links: NavLink[] = nav.links.filter((l) => l.live);
-const items: MenuItem[] = menuFeatures().map((f) => ({ ...f, href: featurePath(f.slug), current: f.slug === currentFeature }));
+const items: MenuItem[] = (await loadMenuFeatures()).map((f) => ({ ...f, href: featurePath(f.slug), current: f.slug === currentFeature }));
 const hasMenu = items.length > 0;
 const split = links.findIndex((l) => l.href === HOME_PATH) + 1;
 const before = links.slice(0, split);

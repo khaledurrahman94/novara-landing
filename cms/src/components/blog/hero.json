@@ -1,0 +1,76 @@
+{
+  "collectionName": "components_blog_hero",
+  "info": {
+    "displayName": "Blog hero",
+    "description": "Blog hub hero copy."
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 60
+    },
+    "line": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 210
+    },
+    "formLabel": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "formPlaceholder": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "formSubmit": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "formSuccess": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "formFallback": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 60
+    },
+    "note": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 50
+    },
+    "privacyLabel": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 30
+    },
+    "privacyHref": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    }
+  }
+}

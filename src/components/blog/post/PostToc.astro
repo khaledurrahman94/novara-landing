@@ -1,5 +1,5 @@
 ---
-import { blog } from '../../../content/blog';
+import { loadBlog } from '../../../lib/cms-load';
 import type { TocEntry } from '../../../lib/blog';
 /**
  * Table of contents (Vivasoft card): a native <details> so it collapses without JS. Starts closed on phones;
@@ -7,6 +7,7 @@ import type { TocEntry } from '../../../lib/blog';
  */
 interface Props { entries: TocEntry[] }
 const { entries } = Astro.props;
+const blog = await loadBlog();
 ---
 <nav data-toc aria-labelledby="toc-title" class="rounded-lg border border-border-secondary bg-bg p-2">
   <details open class="post-toc">

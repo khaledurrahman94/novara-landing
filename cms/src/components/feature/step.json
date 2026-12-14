@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_feature_step",
+  "info": {
+    "displayName": "How step",
+    "description": "One how-it-works step."
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "text": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 400
+    }
+  }
+}

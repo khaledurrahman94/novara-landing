@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_legal_document",
+  "info": {
+    "displayName": "Document",
+    "description": "One policy. anchor is the in-page id."
+  },
+  "options": {},
+  "attributes": {
+    "anchor": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "effective": {
+      "type": "string",
+      "maxLength": 40
+    },
+    "updated": {
+      "type": "string",
+      "maxLength": 40
+    },
+    "sections": {
+      "type": "component",
+      "repeatable": true,
+      "component": "legal.section",
+      "min": 1,
+      "max": 21,
+      "required": true
+    }
+  }
+}

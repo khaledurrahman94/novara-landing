@@ -1,0 +1,105 @@
+{
+  "data": {
+    "id": 1,
+    "documentId": "fxblog000100000000000000",
+    "seo": {
+      "metaTitle": "Novara Blog: Recruitment Tips, Ideas and Insights",
+      "metaDescription": "Explore the Novara blog for AI hiring tips, ideas and insights. Learn how to screen faster, interview fairly and shortlist the right candidates with confidence.",
+      "index": true,
+      "follow": true
+    },
+    "hero": {
+      "eyebrow": "Novara blog",
+      "title": "Recruitment Resources to Improve Your Hiring",
+      "line": "Explore practical recruitment guides, expert insights, and proven strategies to streamline your hiring process and make better talent acquisition decisions.",
+      "formLabel": "Work email",
+      "formPlaceholder": "Enter your work email",
+      "formSubmit": "Subscribe",
+      "formSuccess": "Thanks. You are on the list.",
+      "formFallback": "Subscriptions open soon. Please check back.",
+      "note": "We care about your data. Read our",
+      "privacyLabel": "privacy policy",
+      "privacyHref": "/terms-policies/"
+    },
+    "index": {
+      "title": "Resources and Insights",
+      "line": "Tips, ideas and insights to help you hire smarter with AI.",
+      "search": "Search articles",
+      "categoriesLabel": "Blog categories",
+      "allLabel": "All categories",
+      "subscribeTitle": "One email, every new article",
+      "subscribeLine": "No spam. Unsubscribe anytime.",
+      "subscribeCta": "Subscribe",
+      "featured": "Featured",
+      "readMore": "Read article",
+      "latest": "Latest articles",
+      "emptyTitle": "No articles match that search",
+      "emptyLine": "Try another word or pick a different category.",
+      "emptyReset": "Clear filters",
+      "paginationLabel": "Pagination",
+      "previous": "Previous",
+      "next": "Next",
+      "pageWord": "Page"
+    },
+    "post": {
+      "crumbHome": "Home",
+      "crumbBlog": "Blog",
+      "writtenBy": "Written by",
+      "published": "Published on",
+      "updated": "Updated on",
+      "readTime": "Time to read",
+      "minutes": "min",
+      "shareLabel": "Share",
+      "linkedin": "Share on LinkedIn",
+      "x": "Share on X",
+      "facebook": "Share on Facebook",
+      "copy": "Copy link",
+      "copied": "Copied",
+      "toc": "Table of contents",
+      "note": "Note",
+      "faq": "Frequently asked questions",
+      "tableHint": "Swipe the table to see all columns →",
+      "ctaTitle": "Hiring Trends You Can Act On",
+      "ctaLine": "Explore key data and practical insights to improve your next hiring decision.",
+      "ctaLabel": "Work email",
+      "ctaPlaceholder": "Enter your email",
+      "ctaSubmit": "Get started",
+      "ctaSuccess": "Thanks. The report is on its way.",
+      "ctaFallback": "The report opens soon. Please check back.",
+      "relatedTitle": "Explore More Hiring Insights",
+      "relatedLine": "Smarter ways to screen, interview and shortlist talent.",
+      "relatedPrevious": "Previous posts",
+      "relatedNext": "Next posts",
+      "slide": "Go to slide",
+      "pending": "The full article is on its way. Subscribe to get it when it is published."
+    },
+    "close": {
+      "badge": "Hire with evidence, not guesswork",
+      "title": "Ready to Make Hiring Smarter?",
+      "line": "See how Novara screens, interviews and ranks candidates for your next open role.",
+      "ctaLabel": "Hire the best team",
+      "ctaHref": "/contact/",
+      "scoreValue": "92",
+      "scoreLabel": "Job Fit Score",
+      "scoreName": "Amara Okafor",
+      "chips": [
+        {
+          "text": "Interview scheduled · Tue 10:30",
+          "tone": "warning"
+        },
+        {
+          "text": "Offer accepted",
+          "tone": "success"
+        },
+        {
+          "text": "1,200 resumes screened",
+          "tone": "blue"
+        }
+      ]
+    },
+    "createdAt": "2026-10-01T09:00:00.000Z",
+    "updatedAt": "2026-10-01T09:00:00.000Z",
+    "publishedAt": "2026-10-01T09:00:00.000Z"
+  },
+  "meta": {}
+}

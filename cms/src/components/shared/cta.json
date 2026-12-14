@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_shared_cta",
+  "info": {
+    "displayName": "CTA",
+    "description": "A designed button: label, link and an optional style that already exists in code."
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "href": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "variant": {
+      "type": "enumeration",
+      "enum": [
+        "primary",
+        "secondary"
+      ]
+    }
+  }
+}

@@ -1,7 +1,7 @@
 ---
 import Icon from '../../shared/ui/Icon.astro';
 import PostCard from '../PostCard.astro';
-import { blog } from '../../../content/blog';
+import { loadBlog } from '../../../lib/cms-load';
 import type { BlogPost } from '../../../lib/blog';
 /**
  * "Blogs you may love": the hub's PostCard in a native scroll-snap track (swipe works without JS). Three per view on
@@ -9,11 +9,11 @@ import type { BlogPost } from '../../../lib/blog';
  */
 interface Props { posts: BlogPost[] }
 const { posts } = Astro.props;
-const { related } = blog.post;
+const { related } = (await loadBlog()).post;
 const arrow = 'post-rel-nav grid size-11 place-items-center rounded-full border border-border-primary bg-white text-text-secondary';
 ---
 {posts.length > 0 && (
-  <section data-related aria-labelledby="related-title" class="border-t border-border-secondary bg-bg">
+  <section data-related data-slide-label={related.slide} aria-labelledby="related-title" class="border-t border-border-secondary bg-bg">
     <div class="mx-auto w-full max-w-[75rem] overflow-hidden border-x border-border-secondary px-5 py-14 sm:px-8 md:px-12 md:py-20 lg:py-24">
       <div class="flex flex-wrap items-end justify-between gap-x-12 gap-y-4">
         <h2 id="related-title" class="m-0 text-[clamp(1.875rem,1.3rem+1.8vw,2.75rem)] font-semibold leading-[1.08] tracking-[-0.03em]">{related.title}</h2>
@@ -34,8 +34,8 @@ const arrow = 'post-rel-nav grid size-11 place-items-center rounded-full border 
 )}
 
 <script>
-  import { blog } from '../../../content/blog';
   document.querySelectorAll<HTMLElement>('[data-related]').forEach((root) => {
+    const slide = root.dataset.slideLabel ?? 'Go to slide';
     const track = root.querySelector<HTMLElement>('[data-rel-track]');
     const prev = root.querySelector<HTMLButtonElement>('[data-rel-prev]');
     const next = root.querySelector<HTMLButtonElement>('[data-rel-next]');
@@ -57,7 +57,7 @@ const arrow = 'post-rel-nav grid size-11 place-items-center rounded-full border 
           const b = document.createElement('button');
           b.type = 'button';
           b.className = 'post-rel-dot';
-          b.setAttribute('aria-label', `${blog.post.related.slide} ${i + 1}`);
+          b.setAttribute('aria-label', `${slide} ${i + 1}`);
           b.addEventListener('click', () => go(i));
           return b;
         }));

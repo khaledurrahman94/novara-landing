@@ -1,5 +1,5 @@
 ---
-import { home } from '../../content/home';
+import { loadHome } from '../../lib/cms-load';
 import { slots, hiringTrend, embed } from '../../data/demo';
 import Section from './Section.astro';
 import DashboardOverview from '../shared/ui/DashboardOverview.astro';
@@ -12,6 +12,7 @@ import AnalyticsView from '../shared/ui/AnalyticsView.astro';
 import Chip from '../shared/ui/Chip.astro';
 import Icon from '../shared/ui/Icon.astro';
 import Inline from '../blog/post/Inline.astro';
+const home = await loadHome();
 const { platform } = home;
 const t = platform.tiles;
 const tile = 'group relative flex min-w-0 flex-col bg-white p-6 sm:p-8';

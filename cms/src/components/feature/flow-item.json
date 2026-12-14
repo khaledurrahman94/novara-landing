@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_feature_flow_item",
+  "info": {
+    "displayName": "Flow item",
+    "description": "One item in a feature flow."
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 32
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "text": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 400
+    }
+  }
+}

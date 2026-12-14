@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_company_labels",
+  "info": {
+    "displayName": "Contact labels",
+    "description": "Field labels on the contact page."
+  },
+  "options": {},
+  "attributes": {
+    "email": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "phone": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "address": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "website": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    }
+  }
+}

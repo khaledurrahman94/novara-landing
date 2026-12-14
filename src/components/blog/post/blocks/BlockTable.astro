@@ -1,5 +1,5 @@
 ---
-import { blog } from '../../../../content/blog';
+import { loadBlog } from '../../../../lib/cms-load';
 import Inline from '../Inline.astro';
 /**
  * Comparison table: header row, zebra rows, hairline grid. Its minimum width follows the column count (about 10rem a
@@ -7,6 +7,7 @@ import Inline from '../Inline.astro';
  */
 interface Props { head: string[]; rows: string[][]; caption?: string }
 const { head, rows, caption } = Astro.props;
+const blog = await loadBlog();
 const scrolls = head.length > 2;
 ---
 <div class="post-block">

@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_blog_cell",
+  "info": {
+    "displayName": "Table cell",
+    "description": "One table cell."
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 340
+    }
+  }
+}

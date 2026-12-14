@@ -1,6 +1,7 @@
 ---
-import { home } from '../../content/home';
+import { loadHome } from '../../lib/cms-load';
 import Section from './Section.astro';
+const home = await loadHome();
 const { faq } = home;
 /** Two balanced columns on md+ (first half left, second half right), so reading order stays top to bottom per column. */
 const half = Math.ceil(faq.items.length / 2);

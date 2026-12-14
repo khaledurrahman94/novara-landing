@@ -1,0 +1,110 @@
+{
+  "kind": "collectionType",
+  "collectionName": "posts",
+  "info": {
+    "singularName": "post",
+    "pluralName": "posts",
+    "displayName": "Post",
+    "description": "A blog article. Read time is computed from the body in code."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "seoTitle": {
+      "type": "string",
+      "maxLength": 70
+    },
+    "excerpt": {
+      "type": "text",
+      "required": true,
+      "minLength": 50,
+      "maxLength": 170
+    },
+    "keywords": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": [
+        "Hiring strategy",
+        "AI in recruiting",
+        "Resume screening",
+        "Interviews",
+        "Candidate experience",
+        "HR operations"
+      ],
+      "required": true
+    },
+    "author": {
+      "type": "component",
+      "repeatable": false,
+      "component": "blog.author",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "required": true
+    },
+    "updated": {
+      "type": "date"
+    },
+    "cover": {
+      "type": "component",
+      "repeatable": false,
+      "component": "blog.cover",
+      "required": true
+    },
+    "image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "blog.photo"
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "live": {
+      "type": "boolean",
+      "default": true
+    },
+    "order": {
+      "type": "integer",
+      "required": true,
+      "min": 0
+    },
+    "tags": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blog.tag",
+      "max": 8
+    },
+    "body": {
+      "type": "dynamiczone",
+      "components": [
+        "blog.paragraph",
+        "blog.heading",
+        "blog.list",
+        "blog.note",
+        "blog.faq",
+        "blog.table",
+        "blog.image",
+        "blog.steps",
+        "blog.quote"
+      ]
+    }
+  }
+}

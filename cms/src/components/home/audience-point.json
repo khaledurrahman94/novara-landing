@@ -10,7 +10,7 @@
       "type": "string",
       "required": true,
       "minLength": 1,
-      "maxLength": 95
+      "maxLength": 137
     }
   }
 }

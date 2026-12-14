@@ -3,8 +3,8 @@
 import Page from '../layouts/Page.astro';
 import PageHead from '../components/company/PageHead.astro';
 import Button from '../components/home/Button.astro';
-import { company } from '../content/company';
-const p = company.pricing;
+import { loadPricing } from '../lib/cms-load';
+const p = await loadPricing();
 ---
 <Page title={p.seo.title} description={p.seo.description}>
   <PageHead eyebrow={p.title} title={p.heading} line={p.line} />

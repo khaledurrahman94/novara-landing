@@ -1,9 +1,9 @@
 ---
-import { blog } from '../../../content/blog';
+import { loadBlog } from '../../../lib/cms-load';
 /** Manatal pattern: brand-coloured LinkedIn, X and Facebook buttons plus copy link. Share URLs need no script. */
 interface Props { url: string; title: string }
 const { url, title } = Astro.props;
-const { share } = blog.post;
+const { share } = (await loadBlog()).post;
 const u = encodeURIComponent(url);
 const t = encodeURIComponent(title);
 const links = [

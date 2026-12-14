@@ -1,9 +1,13 @@
 ---
-import { legal, legalTokens, type LegalDocument } from '../../content/legal';
+import type { LegalDocument } from '../../content/legal';
+import { legalTokensFor } from '../../lib/cms-map';
+import { loadContact, loadLegal } from '../../lib/cms-load';
 import LegalText from './LegalText.astro';
 
 interface Props { doc: LegalDocument }
 const { doc } = Astro.props;
+const legal = await loadLegal();
+const legalTokens = legalTokensFor(legal, (await loadContact()).details);
 const hasJurisdiction = legalTokens.jurisdiction !== '';
 const shown = (req?: 'jurisdiction') => req === undefined || hasJurisdiction;
 // Parts that need data we don't have yet are left out, and numbering follows what is shown.

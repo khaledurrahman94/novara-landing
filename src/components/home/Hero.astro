@@ -1,5 +1,5 @@
 ---
-import { home } from '../../content/home';
+import { loadHome } from '../../lib/cms-load';
 import { candidates, fit, integrity, interview, lead, role } from '../../data/demo';
 import Avatar from '../shared/ui/Avatar.astro';
 import Chip from '../shared/ui/Chip.astro';
@@ -7,6 +7,7 @@ import Icon from '../shared/ui/Icon.astro';
 import ScoreRing from '../shared/ui/ScoreRing.astro';
 import Button from './Button.astro';
 import HeroChip from './HeroChip.astro';
+const home = await loadHome();
 const { hero } = home;
 const rail = ['window', 'users', 'briefcase', 'calendar', 'clipboard', 'globe'];
 const flagged = integrity.events.find((e) => e.flagged);

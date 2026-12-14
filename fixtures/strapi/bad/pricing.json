@@ -1,0 +1,23 @@
+{
+  "data": {
+    "id": 1,
+    "documentId": "fxprice00010000000000000",
+    "seo": {
+      "metaTitle": "Novara pricing | Request a demo",
+      "metaDescription": "Request a demo or contact the Novara team and we will share pricing details for your team.",
+      "index": true,
+      "follow": true
+    },
+    "title": "Pricing",
+    "heading": "Talk to us about pricing",
+    "line": "Please contact us and we will be happy to share pricing details for your team.",
+    "secondary": {
+      "label": "Contact us",
+      "href": "/contact/"
+    },
+    "createdAt": "2026-10-01T09:00:00.000Z",
+    "updatedAt": "2026-10-01T09:00:00.000Z",
+    "publishedAt": "2026-10-01T09:00:00.000Z"
+  },
+  "meta": {}
+}

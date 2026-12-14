@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_legal_section",
+  "info": {
+    "displayName": "Section",
+    "description": "One numbered legal section."
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "headingWithout": {
+      "type": "string",
+      "maxLength": 120
+    },
+    "requires": {
+      "type": "enumeration",
+      "enum": [
+        "jurisdiction"
+      ]
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "legal.paragraph",
+        "legal.list",
+        "legal.terms",
+        "legal.lines"
+      ],
+      "required": true,
+      "min": 1,
+      "max": 6
+    }
+  }
+}

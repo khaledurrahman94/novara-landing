@@ -2,9 +2,10 @@
 import Page from '../layouts/Page.astro';
 import PageHead from '../components/company/PageHead.astro';
 import Button from '../components/home/Button.astro';
-import { company, contact } from '../content/company';
+import { loadAbout, loadContact } from '../lib/cms-load';
 import Inline from '../components/blog/post/Inline.astro';
-const { about } = company;
+const about = await loadAbout();
+const contact = (await loadContact()).details;
 const h2 = 'm-0 text-[clamp(1.5rem,1.2rem+1.2vw,2.125rem)] font-semibold leading-tight tracking-[-0.02em]';
 const link = 'text-primary-700 underline underline-offset-2';
 ---

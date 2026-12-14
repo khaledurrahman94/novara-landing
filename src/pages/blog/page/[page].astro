@@ -1,14 +1,15 @@
 ---
 import BlogIndexPage from '../../../components/blog/BlogIndexPage.astro';
-import { blog } from '../../../content/blog';
-import { blogPosts } from '../../../data/blog-posts';
+import { loadBlog, loadPosts } from '../../../lib/cms-load';
 import { paginate, sortPosts } from '../../../lib/blog';
 
 /** Real routes for page 2 onward; page 1 lives at /blog itself so there is no duplicate-content pair. */
-export function getStaticPaths() {
+export async function getStaticPaths() {
+  const blog = await loadBlog();
+  const posts = await loadPosts();
   const size = blog.index.pageSize;
-  const featured = blogPosts.find((p) => p.featured);
-  const rest = sortPosts(blogPosts.filter((p) => p !== featured));
+  const featured = posts.find((p) => p.featured);
+  const rest = sortPosts(posts.filter((p) => p !== featured));
   const { pages } = paginate(rest, 1, size);
   return Array.from({ length: Math.max(0, pages - 1) }, (_, i) => ({ params: { page: String(i + 2) } }));
 }

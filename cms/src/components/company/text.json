@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_company_text",
+  "info": {
+    "displayName": "Paragraph",
+    "description": "One paragraph."
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 320
+    }
+  }
+}

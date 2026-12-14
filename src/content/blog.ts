@@ -1,6 +1,6 @@
 import { BLOG_CATEGORIES } from '../lib/blog';
 
-/** Blog hub copy. Layout per "Novara pages layout blog page reference" (docx) and the Claude Design canvas. */
+/** Blog hub copy, seeded into the Strapi blog-hub type. Layout per "Novara pages layout blog page reference" (docx). `pageSize` and `categories` stay in code. */
 
 export const blog = {
   seo: {

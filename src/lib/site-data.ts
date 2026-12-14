@@ -3,6 +3,7 @@
  * collecting all schema problems instead of stopping at the first. Node only (build time).
  */
 import { strapiCollections } from './collections';
+import type { AboutEntry, BlogHubEntry, ContactPageEntry, FeaturePageEntry, HomeEntry, LegalEntry, PostEntry, PricingEntry } from './cms-schemas';
 import { fromZod, type Issue } from './issues';
 import { parseFixturePages, type SiteData } from './pages';
 import type { Redirect, SiteSettings } from './schemas';
@@ -43,5 +44,28 @@ export async function loadSiteData(source: BuildSource): Promise<LoadedSiteData>
 
   const settings = parsed.get('site-settings')?.[0] as SiteSettings | undefined;
   if (!settings) return { data: undefined, issues };
-  return { data: { settings, redirects: (parsed.get('redirect') ?? []) as Redirect[], fixturePages }, issues };
+  const list = <T>(name: string): T[] => (parsed.get(name) ?? []) as T[];
+  const one = <T>(name: string): T | undefined => parsed.get(name)?.[0] as T | undefined;
+  const home = one<HomeEntry>('home');
+  const blog = one<BlogHubEntry>('blog-hub');
+  const about = one<AboutEntry>('about');
+  const contact = one<ContactPageEntry>('contact-page');
+  const pricing = one<PricingEntry>('pricing');
+  const legal = one<LegalEntry>('legal');
+  return {
+    data: {
+      settings,
+      redirects: list<Redirect>('redirect'),
+      fixturePages,
+      posts: list<PostEntry>('post'),
+      features: list<FeaturePageEntry>('feature-page'),
+      ...(home ? { home } : {}),
+      ...(blog ? { blog } : {}),
+      ...(about ? { about } : {}),
+      ...(contact ? { contact } : {}),
+      ...(pricing ? { pricing } : {}),
+      ...(legal ? { legal } : {}),
+    },
+    issues,
+  };
 }

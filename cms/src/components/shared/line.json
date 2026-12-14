@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_line",
+  "info": {
+    "displayName": "Line",
+    "description": "One short line of text."
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 120
+    }
+  }
+}

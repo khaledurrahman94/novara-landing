@@ -2,8 +2,9 @@
 import Page from '../layouts/Page.astro';
 import PageHead from '../components/company/PageHead.astro';
 import ContactForm from '../components/shared/ContactForm.astro';
-import { company, contact } from '../content/company';
-const c = company.contact;
+import { loadContact } from '../lib/cms-load';
+const c = await loadContact();
+const contact = c.details;
 // PENDING DM TEAM CONFIRMATION: these details come from novara.my (see src/content/company.ts).
 const rows: { label: string; text: string; href?: string }[] = [
   { label: c.labels.email, text: contact.email, href: `mailto:${contact.email}` },

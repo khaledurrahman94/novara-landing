@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_blog_note_paragraph",
+  "info": {
+    "displayName": "Note paragraph",
+    "description": "A paragraph inside a note box."
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 1000
+    }
+  }
+}

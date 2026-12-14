@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_blog_note",
+  "info": {
+    "displayName": "Note",
+    "description": "The article note box."
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "maxLength": 70
+    },
+    "children": {
+      "type": "dynamiczone",
+      "components": [
+        "blog.note-paragraph",
+        "blog.note-list"
+      ],
+      "required": true,
+      "min": 1,
+      "max": 8
+    }
+  }
+}

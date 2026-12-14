@@ -1,7 +1,8 @@
 ---
-import { home } from '../../content/home';
+import { loadHome } from '../../lib/cms-load';
 import Section from './Section.astro';
 import Button from './Button.astro';
+const home = await loadHome();
 const { close, form } = home;
 ---
 <Section id="demo-close" labelledby="close-title">

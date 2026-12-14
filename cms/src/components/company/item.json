@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_company_item",
+  "info": {
+    "displayName": "Item",
+    "description": "A titled point on the about page."
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "text": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 190
+    }
+  }
+}

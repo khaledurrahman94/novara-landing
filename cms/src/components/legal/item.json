@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_legal_item",
+  "info": {
+    "displayName": "List item",
+    "description": "One bullet in a legal list."
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 350
+    }
+  }
+}

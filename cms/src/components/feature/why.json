@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_feature_why",
+  "info": {
+    "displayName": "Why",
+    "description": "Why Novara."
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "text": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 400
+    },
+    "cta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.cta",
+      "required": true
+    },
+    "reasons": {
+      "type": "component",
+      "repeatable": true,
+      "component": "feature.reason",
+      "min": 1,
+      "max": 8,
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_feature_faq",
+  "info": {
+    "displayName": "FAQ",
+    "description": "Feature page FAQ."
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "intro": {
+      "type": "text",
+      "maxLength": 300
+    },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "feature.faq-item",
+      "min": 1,
+      "max": 11,
+      "required": true
+    }
+  }
+}

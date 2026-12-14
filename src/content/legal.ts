@@ -1,6 +1,6 @@
 /**
  * Legal copy for /terms-policies: Privacy Policy, Terms of Service, Terms and Conditions, Cookie Policy.
- * Code-owned for now (no CMS). The text is the DM team's draft, cleaned of drafting notes.
+ * Seed for the Strapi legal type. The site reads that entry. The text is the DM team's draft, cleaned of drafting notes.
  *
  * Text tokens, resolved at render time by LegalText.astro:
  *   {entity}       -> `legalEntity` below, or "Novara" while it is empty

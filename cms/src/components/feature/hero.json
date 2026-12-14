@@ -1,0 +1,42 @@
+{
+  "collectionName": "components_feature_hero",
+  "info": {
+    "displayName": "Feature hero",
+    "description": "Feature page hero."
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "text": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 560
+    },
+    "points": {
+      "type": "component",
+      "repeatable": true,
+      "component": "feature.point",
+      "max": 6
+    },
+    "ctas": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.cta",
+      "min": 1,
+      "max": 3,
+      "required": true
+    },
+    "visual": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.shot",
+      "required": true
+    }
+  }
+}

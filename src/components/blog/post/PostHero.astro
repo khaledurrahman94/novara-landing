@@ -2,7 +2,7 @@
 import PostCover from '../PostCover.astro';
 import PostMeta from './PostMeta.astro';
 import ShareLinks from './ShareLinks.astro';
-import { blog } from '../../../content/blog';
+import { loadBlog } from '../../../lib/cms-load';
 import { blogPageHref, type BlogPost } from '../../../lib/blog';
 import { postDisplayTitle } from '../../../lib/blog-seo';
 /**
@@ -11,7 +11,7 @@ import { postDisplayTitle } from '../../../lib/blog-seo';
  */
 interface Props { post: BlogPost; url: string }
 const { post, url } = Astro.props;
-const { crumbs } = blog.post;
+const { crumbs } = (await loadBlog()).post;
 const title = postDisplayTitle(post);
 const crumb = 'text-text-tertiary no-underline transition-colors duration-[var(--duration-fast)] hover:text-primary-700';
 ---

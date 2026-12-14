@@ -1,6 +1,6 @@
 ---
 import Icon from '../shared/ui/Icon.astro';
-import { blog } from '../../content/blog';
+import { loadBlog } from '../../lib/cms-load';
 import { blogPageHref, pageItems } from '../../lib/blog';
 /**
  * Real paginated navigation for the default, unfiltered view: plain <a> links to /blog and /blog/page/N, so
@@ -10,7 +10,7 @@ import { blogPageHref, pageItems } from '../../lib/blog';
  */
 interface Props { page: number; pages: number }
 const { page, pages } = Astro.props;
-const { pagination } = blog.index;
+const { pagination } = (await loadBlog()).index;
 const href = (n: number) => `${blogPageHref(n)}#articles`;
 const nav = 'blog-page-nav inline-flex h-11 items-center justify-center gap-2 rounded-md border border-border-primary bg-white px-3 text-[0.9375rem] font-medium text-text-secondary no-underline shadow-xs sm:px-4';
 ---

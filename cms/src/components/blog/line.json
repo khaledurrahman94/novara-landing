@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_blog_line",
+  "info": {
+    "displayName": "Rich line",
+    "description": "One list line. lead is the bold label before the colon."
+  },
+  "options": {},
+  "attributes": {
+    "lead": {
+      "type": "string",
+      "maxLength": 70
+    },
+    "text": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 1000
+    }
+  }
+}

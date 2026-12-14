@@ -1,0 +1,40 @@
+{
+  "collectionName": "components_company_details",
+  "info": {
+    "displayName": "Contact details",
+    "description": "The shared email, phone, address and website."
+  },
+  "options": {},
+  "attributes": {
+    "email": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "phone": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 30
+    },
+    "phoneHref": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 30
+    },
+    "address": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "website": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    }
+  }
+}

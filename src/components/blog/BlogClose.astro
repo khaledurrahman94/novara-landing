@@ -1,11 +1,12 @@
 ---
 import Icon from '../shared/ui/Icon.astro';
 import { toneDot, type Tone } from '../shared/ui/tone';
-import { blog } from '../../content/blog';
+import { loadBlog } from '../../lib/cms-load';
 /**
  * Closing section: big centred heading over the page's one brand-gradient horizon, with floating product chips
  * (hidden on phones, still under reduced motion) and a single "Hire the best team" action.
  */
+const blog = await loadBlog();
 const { close } = blog;
 const spots = ['left-[8%] bottom-[22%]', 'right-[6%] top-[22%]', 'right-[9%] bottom-[16%]'];
 const floats = ['blog-float-2', 'blog-float-3', 'blog-float-1'];

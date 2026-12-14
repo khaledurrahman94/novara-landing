@@ -19,6 +19,7 @@ export default withDefaultPopulate({
       'career',
       'analytics',
     ] },
+  audience: { populate: { groups: { populate: ['built', 'points'] } } },
   faq: { populate: ['items'] },
   close: true,
   footer: true,

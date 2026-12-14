@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_blog_list",
+  "info": {
+    "displayName": "List",
+    "description": "A bullet or numbered list."
+  },
+  "options": {},
+  "attributes": {
+    "ordered": {
+      "type": "boolean",
+      "default": false
+    },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blog.line",
+      "min": 1,
+      "max": 15,
+      "required": true
+    }
+  }
+}

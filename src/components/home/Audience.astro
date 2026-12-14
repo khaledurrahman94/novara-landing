@@ -1,9 +1,10 @@
 ---
-import { home } from '../../content/home';
+import { loadHome } from '../../lib/cms-load';
 import Section from './Section.astro';
 import Button from './Button.astro';
 import Icon from '../shared/ui/Icon.astro';
 import Inline from '../blog/post/Inline.astro';
+const home = await loadHome();
 const { audience } = home;
 const icons: Record<string, string> = { company: 'briefcase', role: 'user', industry: 'globe', agency: 'users' };
 ---

@@ -2,7 +2,8 @@
 import Page from '../layouts/Page.astro';
 import PageHead from '../components/company/PageHead.astro';
 import LegalDocument from '../components/company/LegalDocument.astro';
-import { legal } from '../content/legal';
+import { loadLegal } from '../lib/cms-load';
+const legal = await loadLegal();
 ---
 <Page title={legal.seo.title} description={legal.seo.description}>
   <PageHead eyebrow={legal.eyebrow} title={legal.title} />

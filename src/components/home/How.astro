@@ -1,5 +1,5 @@
 ---
-import { home } from '../../content/home';
+import { loadHome } from '../../lib/cms-load';
 import { byId, candidates, recruiter, role } from '../../data/demo';
 import Section from './Section.astro';
 import Avatar from '../shared/ui/Avatar.astro';
@@ -10,6 +10,7 @@ import InterviewScore from '../shared/ui/InterviewScore.astro';
 import JobDraft from '../shared/ui/JobDraft.astro';
 import JobFitCard from '../shared/ui/JobFitCard.astro';
 import SlotPicker from '../shared/ui/SlotPicker.astro';
+const home = await loadHome();
 const { how } = home;
 const amara = byId('amara');
 const ranked = [...candidates].sort((a, b) => b.fit - a.fit).filter((c) => ['amara', 'ines', 'leo', 'nadia'].includes(c.id));

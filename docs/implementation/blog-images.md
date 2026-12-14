@@ -14,4 +14,7 @@ For every image
 - Novara palette: violet #7237FB, light violet #F5F1FF, the gray scale and white. Product UI over stock photos.
 - File names in lowercase with hyphens, named after the post, e.g. `what-is-recruitment-software-hero.webp`.
 - Send a one-line description with each image; it becomes the alt text.
+- Feature images: after adding one, run `scripts/blog-thumbs.sh public/blog/<post>/<image>.webp` and set
+  `thumbs: true` on the post's `image`. Cards show the image at 300 to 600 px, and a 1920 px original shrunk that far by
+  the browser looks blurry; the script writes sharp 640/960/1280 px copies the page picks from.
 - Until a post has real images, the site shows a neutral placeholder; in `pnpm dev` the placeholder prints the size.

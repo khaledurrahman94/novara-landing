@@ -32,7 +32,20 @@ export interface BlogCover {
 }
 
 /** A real image file under /public (1920 x 1080, see IMAGE_SPECS). `alt` defaults to the file name (see `imageAlt`). */
-export interface BlogImage { src: string; alt?: string; width?: number; height?: number }
+export interface BlogImage {
+  src: string; alt?: string; width?: number; height?: number;
+  /** `src` has smaller copies beside it (name-640w.webp ...), made by scripts/blog-thumbs.sh. */
+  thumbs?: boolean;
+}
+
+/** Widths scripts/blog-thumbs.sh writes. Keep the two in step. */
+export const BLOG_THUMB_WIDTHS = [640, 960, 1280] as const;
+
+/** srcset for an image with `thumbs`, so cards get a copy near their size instead of a blurry shrunk 1920 px original. */
+export const imageSrcset = (img: BlogImage): string | undefined =>
+  img.thumbs && img.src.endsWith('.webp')
+    ? [...BLOG_THUMB_WIDTHS.map((w) => `${img.src.slice(0, -5)}-${w}w.webp ${w}w`), `${img.src} ${img.width ?? 1920}w`].join(', ')
+    : undefined;
 
 /** Words kept in capitals and small words kept lower case when a file name becomes alt text. */
 const ALT_ACRONYMS = new Set(['ai', 'ats', 'hr', 'hris', 'crm', 'faq', 'roi', 'kpi', 'api', 'ui', 'ux', 'seo']);

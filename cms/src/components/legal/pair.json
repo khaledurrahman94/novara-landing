@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_legal_pair",
+  "info": {
+    "displayName": "Labelled line",
+    "description": "A label and a value."
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "text": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 120
+    }
+  }
+}

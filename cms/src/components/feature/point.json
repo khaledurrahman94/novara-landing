@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_feature_point",
+  "info": {
+    "displayName": "Point",
+    "description": "One bullet on a feature row."
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 90
+    }
+  }
+}

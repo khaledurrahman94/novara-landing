@@ -1,0 +1,322 @@
+{
+  "data": {
+    "id": 1,
+    "documentId": "fxhome000100000000000000",
+    "seo": {
+      "metaTitle": "AI Recruiting Software to Automate Your Hiring",
+      "metaDescription": "AI recruiting software built for HR teams. Automate candidate sourcing, resume screening, and interview scheduling in one platform. Get started today.",
+      "index": true,
+      "follow": true
+    },
+    "nav": {
+      "cta": "Request a demo",
+      "resultsLabel": "Results",
+      "screeningLabel": "Screening",
+      "interviewLabel": "Interview",
+      "howLabel": "How it works",
+      "faqLabel": "FAQ"
+    },
+    "hero": {
+      "title": "Hire the person, not the pile.",
+      "sub": "Novara is an AI recruiting software that combines an applicant tracking system, resume screening, candidate matching, and AI interviews. Novara reduces manual resume screening work, automates candidate assessment, and helps talent acquisition teams shortlist qualified candidates faster."
+    },
+    "results": {
+      "title": "From 1,200+ Applicants to 4 Hires",
+      "caption": "Illustrative funnel for an engineering hire. Not a customer result."
+    },
+    "testimonials": {
+      "title": "What candidates say about the Novara interview.",
+      "readMore": "Read more",
+      "showLess": "Show less"
+    },
+    "decide": {
+      "title": "Simplify Candidate Shortlisting with AI Powered Insights",
+      "sub": "Novara places Job Fit Scores and AI interview evaluations to shortlist qualified candidates for the next stage."
+    },
+    "how": {
+      "title": "How Does Novara's AI Recruitment Platform Work?",
+      "intro": "Novara’s AI recruiting platform works in nine steps, connecting recruitment automation with your hiring workflow, from job creation to recruiter decision making.",
+      "steps": [
+        {
+          "title": "Create a Job",
+          "text": "Recruiters can create jobs with AI by entering job details or uploading a job description. Novara automatically fills in the relevant fields."
+        },
+        {
+          "title": "Publish the Job",
+          "text": "Recruiters publish vacancies on the career page or share job links to receive applications"
+        },
+        {
+          "title": "Receive Applications",
+          "text": "Organize candidate applications by vacancy with Novara’s applicant tracking system and hiring pipeline."
+        },
+        {
+          "title": "Analyze Resumes",
+          "text": "Novara’s AI resume parser extracts details and matches candidate CVs against job requirements"
+        },
+        {
+          "title": "Evaluate Job Fit Score",
+          "text": "Review AI-powered Job Fit Scores to rank applicants by relevant skills and experience."
+        },
+        {
+          "title": "Invite Candidates to AI Interviews",
+          "text": "Send AI interview invitations to selected applicants for structured, automated initial candidate assessments."
+        },
+        {
+          "title": "Generate Interview Evaluations",
+          "text": "Novara generates AI interview evaluations and scores against job-related criteria for recruiter review."
+        },
+        {
+          "title": "Shortlist and Manage Candidates",
+          "text": "Review Job Fit Scores and interview results, then move shortlisted candidates through your hiring pipeline."
+        },
+        {
+          "title": "Make the Final Hiring Decision",
+          "text": "Compare candidates, complete final checks, make AI-assisted human-led hiring decisions, and update candidate status."
+        }
+      ]
+    },
+    "platform": {
+      "title": "Manage Your Entire Recruitment Workflow into One Place",
+      "intro": "Novara manages the entire recruitment process through automation and [applicant tracking system](/features/recruitment-pipeline-management-software/) that keeps candidate management, interview scheduling, and hiring analytics together, ensuring a smooth hiring pipeline for recruiters.",
+      "dashboard": {
+        "title": "Dashboard",
+        "line": "Active jobs, your to-dos, a jobs overview and recent activity in one view."
+      },
+      "jobs": {
+        "title": "Jobs",
+        "line": "Create AI-assisted job postings from descriptions, share across job boards, and track vacancy status."
+      },
+      "candidate": {
+        "title": "Candidates Profile",
+        "line": "Turn parsed resumes into organized candidate profiles with Job Fit Scores and interview history."
+      },
+      "pipeline": {
+        "title": "Pipeline Board",
+        "line": "See candidate stages and Job Fit Scores together, without opening every profile."
+      },
+      "scheduling": {
+        "title": "Interview Scheduling",
+        "line": "Set available interview slots and manage rescheduling while keeping a record of previous bookings."
+      },
+      "interviews": {
+        "title": "Interviews",
+        "line": "[Manage interview scheduling](/features/interview-scheduling-software/) and stages, then review AI evaluations with your hiring team."
+      },
+      "career": {
+        "title": "Career Page",
+        "line": "Publish a [branded career page](/features/career-page-builder/), then share job links or embed vacancies on your website."
+      },
+      "analytics": {
+        "title": "Analytics",
+        "line": "Track application volumes, qualified candidates, and hiring trends over time with recruitment analytics."
+      }
+    },
+    "audience": {
+      "title": "Recruitment Platform for Every Team, Role and Industry",
+      "intro": "Novara’s AI recruitment platform helps companies, hiring teams, and staffing agencies with one workflow for tracking applications, candidate evaluations, and hiring decisions across different roles and industries.",
+      "cta": "Book a demo",
+      "groups": [
+        {
+          "label": "For Company",
+          "tagline": "Keep hiring organized as you grow.",
+          "description": "Novara’s AI based recruitment automation software helps startups, small businesses, BPOs and enterprises manage growing hiring volumes with automated applicant tracking.",
+          "built": [
+            {
+              "text": "Small and medium businesses"
+            },
+            {
+              "text": "Startups and growing companies"
+            },
+            {
+              "text": "Enterprise hiring"
+            },
+            {
+              "text": "BPO"
+            }
+          ],
+          "points": [
+            {
+              "text": "Create job postings with AI assistance."
+            },
+            {
+              "text": "Rank applicants using AI Job Fit Scores."
+            },
+            {
+              "text": "Automate initial screening with AI interviews."
+            },
+            {
+              "text": "Track candidates through your [ATS hiring pipeline](/features/recruitment-pipeline-management-software/)."
+            }
+          ]
+        },
+        {
+          "label": "By Role",
+          "tagline": "Give every hiring role clarity.",
+          "description": "Recruiters, HR managers and hiring managers review candidate scores, while role-based access keeps hiring information available to authorized users.",
+          "built": [
+            {
+              "text": "HR teams"
+            },
+            {
+              "text": "Hiring managers"
+            },
+            {
+              "text": "IT"
+            },
+            {
+              "text": "Finance"
+            }
+          ],
+          "points": [
+            {
+              "text": "Recruiters track applicants through the hiring pipeline."
+            },
+            {
+              "text": "HR managers compare AI Job Fit Scores."
+            },
+            {
+              "text": "Hiring managers review interview evaluation reports."
+            },
+            {
+              "text": "Admins control role-based access permissions."
+            }
+          ]
+        },
+        {
+          "label": "Industry",
+          "tagline": "Match talent to industry requirements.",
+          "description": "For healthcare, manufacturing, finance and technology roles, Novara matches candidate skills against job requirements and supports structured interviews.",
+          "built": [
+            {
+              "text": "Healthcare"
+            },
+            {
+              "text": "Manufacturing"
+            },
+            {
+              "text": "Insurance"
+            },
+            {
+              "text": "Transportation"
+            },
+            {
+              "text": "Accounting"
+            },
+            {
+              "text": "Information technology"
+            }
+          ],
+          "points": [
+            {
+              "text": "Set industry-specific skills and hiring criteria."
+            },
+            {
+              "text": "Match candidate resumes against job requirements."
+            },
+            {
+              "text": "Rank applicants using AI Job Fit Scores."
+            },
+            {
+              "text": "Assess candidates through structured AI interviews."
+            }
+          ]
+        },
+        {
+          "label": "Recruitment & Staffing Agencies",
+          "tagline": "Manage client hiring without screening backlogs.",
+          "description": "Recruitment and staffing agencies can track client vacancies, compare candidate assessments and shortlist applicants for direct hire or executive search.",
+          "built": [
+            {
+              "text": "In-house recruitment"
+            },
+            {
+              "text": "Corporate recruiting"
+            },
+            {
+              "text": "Executive search firms"
+            },
+            {
+              "text": "Direct hire agencies"
+            },
+            {
+              "text": "Consulting and staffing firms"
+            }
+          ],
+          "points": [
+            {
+              "text": "Track multiple client vacancies in one ATS."
+            },
+            {
+              "text": "Match candidate profiles to client requirements."
+            },
+            {
+              "text": "Prioritize shortlists using AI interviews and AI Job Fit Scores."
+            },
+            {
+              "text": "Monitor shortlisted candidates through each hiring pipeline."
+            }
+          ]
+        }
+      ]
+    },
+    "faq": {
+      "title": "Frequently Asked Questions About Novara",
+      "items": [
+        {
+          "question": "How is Novara different from other AI recruiting software?",
+          "answer": "Novara combines AI resume screening, Job Fit Scores, AI interviews, and anti-cheat monitoring in one platform. Instead of managing separate screening and assessment processes, recruiters can compare candidate suitability and interview performance in one place."
+        },
+        {
+          "question": "Does Novara decide who gets hired?",
+          "answer": "Novara does not decide who gets hired. Your hiring team always makes the final decision. Novara uses Job Fit Scores and AI interview evaluations to help recruiters assess candidates against job requirements. You review the results, conduct any additional interviews, and decide who gets hired."
+        },
+        {
+          "question": "How does Novara handle high-volume hiring?",
+          "answer": "Novara’s applicant tracking system keeps every application organized. AI resume screening matches CVs against job requirements, while Job Fit Scores help prioritize suitable applicants. Then recruiters use AI interviews to assess selected candidates and narrow the shortlist. This helps recruiters identify suitable candidates and manage large applicant pools efficiently."
+        },
+        {
+          "question": "How long does it take to set up?",
+          "answer": "Novara's initial setup takes approximately 5–10 minutes, depending on your hiring requirements and the number of hiring stages. Simply create a job or upload a job description, and Novara automatically fills in the relevant fields. Review the job requirements, configure your hiring stages, and you're ready to publish your vacancy."
+        },
+        {
+          "question": "Can I integrate with job boards, calendars or our existing ATS?",
+          "answer": "Yes. Novara integrates with job boards like LinkedIn and Indeed to publish vacancies and manage applications in one place. Connect Google Calendar or Microsoft 365 to sync interview schedules, and use Zapier to connect other recruitment tools. You can also import candidate and job data from your existing ATS to make switching easier."
+        },
+        {
+          "question": "Is Novara suitable for a small team with no dedicated recruiter?",
+          "answer": "Yes. With Novara, small businesses don't need a dedicated recruiter to manage hiring. Its applicant tracking system keeps applications organized. The AI resume screening and AI interviews reduce manual work. You can review candidate assessments and make hiring decisions without managing every step manually."
+        },
+        {
+          "question": "How much of my screening work will the AI take over?",
+          "answer": "Novara automates almost everything involved in initial candidate screening. AI resume screening matches CVs against job requirements and generates Job Fit Scores. AI interviews further reduce manual assessment to find qualified candidates. Thus, your recruiting team does the shortlisting and final hiring decisions."
+        },
+        {
+          "question": "Is our candidate data secure, private, and separate from other companies?",
+          "answer": "Yes. Novara protects candidate data through role-based access controls and security measures designed to prevent unauthorized access. The system allows you to control who can view applications and interview results. Our data security policies prohibit unauthorized access to another company's information. Our privacy policies also govern how candidate information is used, shared, and retained."
+        },
+        {
+          "question": "Can my whole hiring team use it?",
+          "answer": "Yes. HR managers and recruiters can use Novara’s applicant tracking system to review candidate assessments and track applicants in one hiring pipeline. Role-based access controls what each team member can view and collaborate on hiring decisions while protecting sensitive candidate information."
+        }
+      ]
+    },
+    "close": {
+      "title": "Meet Only the Right Candidates with AI Recruitment",
+      "line": "Spend less time screening and more time hiring the right candidates with Novara",
+      "cta": "Request a demo"
+    },
+    "footer": {
+      "line": "Resume screening, AI interviews and your hiring pipeline in one platform.",
+      "maker": "A product of Vivasoft",
+      "makerHref": "https://vivasoftltd.com/products/",
+      "copyright": "© 2026 Novara",
+      "email": "dinno@novara.my",
+      "phone": "+60 11 6267 7447",
+      "address": "A-26-30, Neu Suites, 3rd Avenue, Kuala Lumpur 55000, Malaysia."
+    },
+    "createdAt": "2026-10-01T09:00:00.000Z",
+    "updatedAt": "2026-10-01T09:00:00.000Z",
+    "publishedAt": "2026-10-01T09:00:00.000Z"
+  },
+  "meta": {}
+}

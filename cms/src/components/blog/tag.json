@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_blog_tag",
+  "info": {
+    "displayName": "Tag",
+    "description": "One tag."
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 40
+    }
+  }
+}

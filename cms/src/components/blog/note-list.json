@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_blog_note_list",
+  "info": {
+    "displayName": "Note list",
+    "description": "A list inside a note box."
+  },
+  "options": {},
+  "attributes": {
+    "ordered": {
+      "type": "boolean",
+      "default": false
+    },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blog.line",
+      "min": 1,
+      "max": 15,
+      "required": true
+    }
+  }
+}

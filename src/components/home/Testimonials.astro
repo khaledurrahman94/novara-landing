@@ -1,6 +1,7 @@
 ---
-import { home } from '../../content/home';
+import { loadHome } from '../../lib/cms-load';
 import Section from './Section.astro';
+const home = await loadHome();
 const { testimonials } = home;
 // The first four people are the Offered avatars in Results; on wide screens they fly into their cards (motion/testimonials.ts).
 const FLY = 4;

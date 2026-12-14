@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_blog_step",
+  "info": {
+    "displayName": "Step",
+    "description": "One step in an article step graphic."
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "text": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 400
+    },
+    "icon": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 32
+    }
+  }
+}

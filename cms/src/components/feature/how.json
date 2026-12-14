@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_feature_how",
+  "info": {
+    "displayName": "How",
+    "description": "Optional how-it-works section."
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "intro": {
+      "type": "text",
+      "maxLength": 300
+    },
+    "steps": {
+      "type": "component",
+      "repeatable": true,
+      "component": "feature.step",
+      "min": 1,
+      "max": 8,
+      "required": true
+    }
+  }
+}

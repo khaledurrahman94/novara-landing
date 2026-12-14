@@ -4,8 +4,8 @@
  * TODO: pass `action` (the contact endpoint) once it exists; it is not set yet. Without one, a valid
  * submit shows the success state in dev only; a production build logs a warning and shows a neutral fallback line.
  */
-import { company } from '../../content/company';
-const f = company.contact.form;
+import { loadContact } from '../../lib/cms-load';
+const f = (await loadContact()).form;
 interface Props {
   id: string;
   action?: string;

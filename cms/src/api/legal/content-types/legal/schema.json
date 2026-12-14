@@ -1,0 +1,68 @@
+{
+  "kind": "singleType",
+  "collectionName": "legals",
+  "info": {
+    "singularName": "legal",
+    "pluralName": "legals",
+    "displayName": "Terms and policies",
+    "description": "The four policies on /terms-policies. {entity}, {jurisdiction}, {email}, {address} and {website} are filled in at render."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "seo.meta",
+      "required": true
+    },
+    "eyebrow": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "tocLabel": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 30
+    },
+    "effectiveLabel": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 30
+    },
+    "updatedLabel": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 30
+    },
+    "legalEntity": {
+      "type": "string",
+      "maxLength": 120
+    },
+    "jurisdiction": {
+      "type": "string",
+      "maxLength": 120
+    },
+    "documents": {
+      "type": "component",
+      "repeatable": true,
+      "component": "legal.document",
+      "min": 1,
+      "max": 6,
+      "required": true
+    }
+  }
+}

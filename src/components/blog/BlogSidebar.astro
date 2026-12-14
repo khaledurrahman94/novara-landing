@@ -1,6 +1,6 @@
 ---
 import Icon from '../shared/ui/Icon.astro';
-import { blog } from '../../content/blog';
+import { loadBlog } from '../../lib/cms-load';
 import { countBy, type BlogPost } from '../../lib/blog';
 /**
  * Filters for the blog explorer. Desktop (lg+): a sticky white panel with search, categories and a subscribe card.
@@ -9,7 +9,7 @@ import { countBy, type BlogPost } from '../../lib/blog';
  */
 interface Props { posts: BlogPost[] }
 const { posts } = Astro.props;
-const { index, categories } = blog;
+const { index, categories } = await loadBlog();
 const cats = [{ key: '', label: index.all }, ...categories.map((c) => ({ key: c, label: c }))];
 ---
 <aside class="min-w-0 lg:sticky lg:top-[calc(var(--nav-h,4rem)+1.5rem)] lg:self-start">

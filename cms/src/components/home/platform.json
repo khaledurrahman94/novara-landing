@@ -16,7 +16,7 @@
       "type": "text",
       "required": true,
       "minLength": 1,
-      "maxLength": 230
+      "maxLength": 371
     },
     "dashboard": {
       "type": "component",

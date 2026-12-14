@@ -1,0 +1,44 @@
+{
+  "collectionName": "components_blog_image",
+  "info": {
+    "displayName": "Image",
+    "description": "A body photo or an infographic. Files stay in /public."
+  },
+  "options": {},
+  "attributes": {
+    "kind": {
+      "type": "enumeration",
+      "enum": [
+        "body",
+        "info"
+      ],
+      "required": true
+    },
+    "src": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 180
+    },
+    "alt": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 350
+    },
+    "caption": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "width": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "height": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    }
+  }
+}

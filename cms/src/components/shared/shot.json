@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_shared_shot",
+  "info": {
+    "displayName": "Screenshot",
+    "description": "An image that already lives under /public. Width and height are the file’s pixel size."
+  },
+  "options": {},
+  "attributes": {
+    "src": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 180
+    },
+    "alt": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "width": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "height": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    }
+  }
+}

@@ -1,6 +1,6 @@
 ---
 import Icon from '../shared/ui/Icon.astro';
-import { blog } from '../../content/blog';
+import { loadBlog } from '../../lib/cms-load';
 import { pageItems } from '../../lib/blog';
 /**
  * Numbered pagination for a filtered or searched result set, which has no page of its own to link to: entirely
@@ -10,7 +10,7 @@ import { pageItems } from '../../lib/blog';
  */
 interface Props { page?: number; pages?: number }
 const { page = 1, pages = 1 } = Astro.props;
-const { pagination } = blog.index;
+const { pagination } = (await loadBlog()).index;
 const nav = 'blog-page-nav inline-flex h-11 items-center justify-center gap-2 rounded-md border border-border-primary bg-white px-3 text-[0.9375rem] font-medium text-text-secondary shadow-xs sm:px-4';
 ---
 <nav data-blog-pager aria-label={pagination.label} hidden class="mt-10 border-t border-border-secondary pt-8">

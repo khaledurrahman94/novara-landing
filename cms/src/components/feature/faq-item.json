@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_feature_faq_item",
+  "info": {
+    "displayName": "FAQ item",
+    "description": "One feature-page question."
+  },
+  "options": {},
+  "attributes": {
+    "question": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 140
+    },
+    "answer": {
+      "type": "text",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 620
+    }
+  }
+}

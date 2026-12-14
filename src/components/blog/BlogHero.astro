@@ -1,7 +1,8 @@
 ---
 import DemoForm from '../shared/DemoForm.astro';
-import { blog } from '../../content/blog';
+import { loadBlog } from '../../lib/cms-load';
 import { imageAlt } from '../../lib/blog';
+const blog = await loadBlog();
 const { hero } = blog;
 /** Desktop: text left, hero graphic right. Tablet and phone: centred text over the graphic. */
 const heroImage = { src: '/blog/hiring-funnel-overview.webp', width: 477, height: 500 };

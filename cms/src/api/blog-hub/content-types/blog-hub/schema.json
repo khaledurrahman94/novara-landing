@@ -1,0 +1,46 @@
+{
+  "kind": "singleType",
+  "collectionName": "blog_hubs",
+  "info": {
+    "singularName": "blog-hub",
+    "pluralName": "blog-hubs",
+    "displayName": "Blog",
+    "description": "Blog hub and post-chrome copy. Article bodies are Posts. Page size stays in code."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "seo.meta",
+      "required": true
+    },
+    "hero": {
+      "type": "component",
+      "repeatable": false,
+      "component": "blog.hero",
+      "required": true
+    },
+    "index": {
+      "type": "component",
+      "repeatable": false,
+      "component": "blog.index",
+      "required": true
+    },
+    "post": {
+      "type": "component",
+      "repeatable": false,
+      "component": "blog.chrome",
+      "required": true
+    },
+    "close": {
+      "type": "component",
+      "repeatable": false,
+      "component": "blog.close",
+      "required": true
+    }
+  }
+}

@@ -4,7 +4,7 @@ import BlogSidebar from './BlogSidebar.astro';
 import BlogPagination from './BlogPagination.astro';
 import BlogPagerLinks from './BlogPagerLinks.astro';
 import PostCard from './PostCard.astro';
-import { blog } from '../../content/blog';
+import { loadBlog } from '../../lib/cms-load';
 import { paginate, sortPosts, type BlogPost } from '../../lib/blog';
 /**
  * "Resources and insights": filters + featured post + grid + pagination. `page` is this route's own real page
@@ -16,6 +16,7 @@ import { paginate, sortPosts, type BlogPost } from '../../lib/blog';
  */
 interface Props { posts: BlogPost[]; page?: number }
 const { posts, page = 1 } = Astro.props;
+const blog = await loadBlog();
 const { index } = blog;
 const size = index.pageSize;
 const featured = posts.find((p) => p.featured);
@@ -31,7 +32,7 @@ const offPage = rest.filter((p) => !onCurrentPage.has(p.slug));
       <p class="m-0 max-w-[30rem] text-base leading-relaxed text-text-secondary sm:text-lg">{index.line}</p>
     </div>
 
-    <div data-blog data-page-size={size} data-page={current.page} class="mt-8 grid grid-cols-1 gap-8 lg:mt-14 lg:grid-cols-[18rem_minmax(0,1fr)] lg:gap-10">
+    <div data-blog data-page-size={size} data-page={current.page} data-latest={index.latest} data-page-word={index.pagination.page} class="mt-8 grid grid-cols-1 gap-8 lg:mt-14 lg:grid-cols-[18rem_minmax(0,1fr)] lg:gap-10">
       <BlogSidebar posts={posts} />
 
       <div class="min-w-0">

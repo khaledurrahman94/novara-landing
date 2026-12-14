@@ -1,6 +1,7 @@
 ---
-import { home } from '../../content/home';
+import { loadHome } from '../../lib/cms-load';
 import BrandIcon from './BrandIcon.astro';
+const home = await loadHome();
 const { footer } = home;
 const contact = footer.contact;
 const social = footer.social.filter((s) => s.href);

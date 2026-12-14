@@ -1,6 +1,6 @@
 ---
 import Icon from '../shared/ui/Icon.astro';
-import { imageAlt, type BlogPost } from '../../lib/blog';
+import { imageAlt, imageSrcset, type BlogPost } from '../../lib/blog';
 /**
  * Post cover. A real `post.image` fills the frame; otherwise a Plate Gray panel on a faint hairline grid holds one
  * small product object (Inter, white, shadow-md): product UI as the imagery, per DESIGN.md.
@@ -19,11 +19,15 @@ interface Props {
 const { post, size = 'md', aspect, eager = false, described = false, class: cls = '' } = Astro.props;
 const lg = size === 'lg';
 const ratio = aspect ?? (lg ? 'aspect-video lg:aspect-[16/10]' : 'aspect-video');
+// Rendered width, for srcset: `lg` is the featured card or post header (about half the 75rem page from lg), `md` a grid card.
+const sizes = lg ? '(min-width: 64rem) 36rem, 100vw' : '(min-width: 64rem) 24rem, (min-width: 48rem) 50vw, 100vw';
 ---
 <div class:list={['blog-cover relative isolate overflow-hidden rounded-lg border border-border-secondary bg-bg', ratio, cls]} aria-hidden={described && post.image ? undefined : 'true'}>
   {post.image ? (
     <img
       src={post.image.src}
+      srcset={imageSrcset(post.image)}
+      sizes={imageSrcset(post.image) ? sizes : undefined}
       alt={described ? imageAlt(post.image) : ''}
       width={post.image.width}
       height={post.image.height}

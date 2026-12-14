@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_blog_cover",
+  "info": {
+    "displayName": "Cover",
+    "description": "The generated cover used when a post has no feature image."
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 32
+    },
+    "label": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "value": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 32
+    }
+  }
+}
