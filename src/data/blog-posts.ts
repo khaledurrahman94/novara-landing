@@ -14,6 +14,15 @@ type PostSeed = Omit<BlogPost, 'readMinutes' | 'body'> & { readMinutes?: number 
 
 const posts: PostSeed[] = [
   {
+    slug: 'recruitment-marketing',
+    title: 'Recruitment Marketing: Funnel, Strategy and ROI',
+    keywords: 'recruitment marketing',
+    excerpt: 'Learn how recruitment marketing attracts candidates before they apply, how the funnel works, and how to measure ROI.',
+    category: 'Hiring strategy', author: team.novara, date: '2026-12-14',
+    image: { src: '/blog/recruitment-marketing/recruitment-marketing-funnel-strategy-and-roi.webp', alt: 'Recruitment marketing funnel, strategy and ROI: a channel strategy card, a megaphone, 12.4k reach, 56 candidates, and a 3.4x recruitment ROI', width: 1920, height: 1080 },
+    cover: { icon: 'target', label: 'Funnel stages', value: '5' }, tags: ['recruitment marketing', 'employer brand'],
+  },
+  {
     slug: 'automated-resume-screening',
     title: 'Automated Resume Screening: A Complete Guide [2026]',
     keywords: 'automated resume screening',

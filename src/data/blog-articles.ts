@@ -1,4 +1,5 @@
 import type { PostBlock } from '../lib/blog';
+import { recruitmentMarketing } from './articles/recruitment-marketing';
 import { applicantTrackingSystem } from './articles/applicant-tracking-system';
 import { automatedResumeScreening } from './articles/automated-resume-screening';
 import { aiRecruitingTrends } from './articles/ai-recruiting-trends';
@@ -14,6 +15,7 @@ import { whatIsSourcingInRecruitment } from './articles/what-is-sourcing-in-recr
  * blog-posts.ts. See docs/implementation/blog-content.md.
  */
 export const blogArticles: Record<string, PostBlock[]> = {
+  'recruitment-marketing': recruitmentMarketing,
   'automated-resume-screening': automatedResumeScreening,
   'applicant-tracking-system': applicantTrackingSystem,
   'ai-recruiting-trends': aiRecruitingTrends,

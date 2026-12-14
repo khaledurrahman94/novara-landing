@@ -15,7 +15,7 @@ export const jobCreationAndManagement: FeaturePageContent = {
     title: 'Job Management Software for Recruitment',
     text: 'Create and publish job posts with the built-in job management software in Novara. Novara AI recruitment platform gives your hiring team a clear view of open positions and candidate progress. Manage the entire hiring pipeline without switching between tools.',
     ctas: [{ label: 'Explore Features', href: ONBOARDING_HREF }],
-    visual: img('job-management-dashboard', 'Job Management Dashboard', 1359, 940),
+    visual: img('job-management-dashboard', 'Job Management Dashboard', 1635, 1030),
   },
   groups: [
     {
