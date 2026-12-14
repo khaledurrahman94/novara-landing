@@ -54,7 +54,7 @@ export function altFromFile(src: string): string {
 }
 
 /** Widths of the resized copies scripts/blog-image-variants.mjs writes next to each /blog image. Keep in step. */
-const VARIANT_WIDTHS = [480, 768, 1200];
+const VARIANT_WIDTHS = [1200];
 
 /**
  * `srcset` for a /blog image: its resized copies plus the original, so a card gets a file near its own size instead
