@@ -1,6 +1,7 @@
-# Novara CMS: Strapi + MySQL 8. Run from cms/ after `cp .env.example .env` and filling it in.
+# Novara CMS: Strapi + MySQL 8 + phpMyAdmin. Run from cms/ after `cp .env.example .env` and filling it in.
 #   docker compose up -d --build
 #   docker compose exec strapi npm run seed     # once, on the first deploy
+# phpMyAdmin: http://127.0.0.1:8080 (sign in with MYSQL_USER or root)
 # Settings in `environment:` below beat the same names in .env.
 name: novara-cms
 
@@ -55,6 +56,19 @@ services:
     # database. The strapi service always uses db. Remove this when nothing on the host needs MySQL.
     ports:
       - "127.0.0.1:3306:3306"
+
+  phpmyadmin:
+    image: phpmyadmin:5
+    restart: unless-stopped
+    environment:
+      PMA_HOST: db
+      PMA_PORT: "3306"
+    depends_on:
+      db:
+        condition: service_healthy
+    # Localhost only, same as MySQL. Sign in with MYSQL_USER or root.
+    ports:
+      - "127.0.0.1:8080:80"
 
 volumes:
   mysqldata:
