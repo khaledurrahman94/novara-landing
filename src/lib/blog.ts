@@ -41,12 +41,6 @@ export interface BlogImage {
 /** Widths scripts/blog-thumbs.sh writes. Keep the two in step. */
 export const BLOG_THUMB_WIDTHS = [640, 960, 1280] as const;
 
-/** srcset for an image with `thumbs`, so cards get a copy near their size instead of a blurry shrunk 1920 px original. */
-export const imageSrcset = (img: BlogImage): string | undefined =>
-  img.thumbs && img.src.endsWith('.webp')
-    ? [...BLOG_THUMB_WIDTHS.map((w) => `${img.src.slice(0, -5)}-${w}w.webp ${w}w`), `${img.src} ${img.width ?? 1920}w`].join(', ')
-    : undefined;
-
 /** Words kept in capitals and small words kept lower case when a file name becomes alt text. */
 const ALT_ACRONYMS = new Set(['ai', 'ats', 'hr', 'hris', 'crm', 'faq', 'roi', 'kpi', 'api', 'ui', 'ux', 'seo']);
 const ALT_SMALL = new Set(['a', 'an', 'and', 'as', 'at', 'by', 'for', 'in', 'of', 'on', 'or', 'the', 'to', 'vs', 'with']);
@@ -64,6 +58,20 @@ export function altFromFile(src: string): string {
       return lower.charAt(0).toUpperCase() + lower.slice(1);
     })
     .join(' ');
+}
+
+/** Widths of the resized copies scripts/blog-image-variants.mjs writes next to each /blog image. Keep in step. */
+const VARIANT_WIDTHS = [1200];
+
+/**
+ * `srcset` for a /blog image: its resized copies plus the original, so a card gets a file near its own size instead
+ * of a 1920 px original the browser shrinks badly. Undefined for any other image (no copies exist for it).
+ */
+export function imageSrcset(img: BlogImage): string | undefined {
+  const width = img.width ?? STANDARD.width;
+  if (!img.src.startsWith('/blog/')) return undefined;
+  const copies = VARIANT_WIDTHS.filter((w) => w < width).map((w) => `${img.src.replace(/\.[a-z]+$/i, `-${w}w.webp`)} ${w}w`);
+  return copies.length ? [...copies, `${img.src} ${width}w`].join(', ') : undefined;
 }
 
 /** Alt text for an image: the written `alt`, otherwise the file name (marketing names files after their content). */
