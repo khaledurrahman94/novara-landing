@@ -14,6 +14,15 @@ type PostSeed = Omit<BlogPost, 'readMinutes' | 'body'> & { readMinutes?: number 
 
 const posts: PostSeed[] = [
   {
+    slug: 'automated-resume-screening',
+    title: 'Automated Resume Screening: A Complete Guide [2026]',
+    keywords: 'automated resume screening',
+    excerpt: 'Learn how automated resume screening parses and ranks applications, where keyword and AI matching differ, and what still needs a person.',
+    category: 'Resume screening', author: team.novara, date: '2026-12-12',
+    image: { src: '/blog/automated-resume-screening/understanding-automated-resume-screening.webp', alt: 'Understanding automated resume screening: a Senior QA Engineer resume parsed in 2 seconds, checked against job requirements, with a 92% AI match and marked auto-shortlisted', width: 1920, height: 1080 },
+    cover: { icon: 'filter', label: 'Match score', value: '0–100' }, tags: ['resume screening', 'ai screening'],
+  },
+  {
     slug: 'applicant-tracking-system',
     title: 'Applicant Tracking System: How It Works and Key Benefits',
     keywords: 'applicant tracking system',

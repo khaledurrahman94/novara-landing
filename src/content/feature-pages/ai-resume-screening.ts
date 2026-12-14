@@ -1,9 +1,9 @@
 import type { FeaturePageContent } from './types';
+import { ONBOARDING_HREF } from '../home';
 import { DEMO_HREF, demoAndExplore, featureShot } from './shared';
 
 const img = (name: string, alt: string, width: number, height: number, ext: 'webp' | 'png' = 'webp') =>
   featureShot('ai-resume-screening-software', name, alt, width, height, ext);
-const explore = '#how-it-works';
 const keyElements = 'The Key Elements Novara Highlights:';
 
 export const aiResumeScreening: FeaturePageContent = {
@@ -18,7 +18,7 @@ export const aiResumeScreening: FeaturePageContent = {
     text: 'Novara is an AI resume screening software that reads resumes and portfolios and uses AI resume matching to match candidates with job requirements. Its automated resume screening produces match and fit scores, so recruiters review a ranked shortlist instead of every application and make final decisions.',
     ctas: [
       { label: 'Book Demo', href: DEMO_HREF },
-      { label: 'Explore Features', href: '#resume-parsing', variant: 'secondary' },
+      { label: 'Explore Features', href: ONBOARDING_HREF, variant: 'secondary' },
     ],
     visual: img('talent-management', 'Talent Management', 769, 636, 'png'),
   },
@@ -29,7 +29,7 @@ export const aiResumeScreening: FeaturePageContent = {
         {
           title: 'Extract Candidate Information with AI Resume Parsing',
           text: 'AI resume parsing in Novara helps you extract candidate details such as skills, experience, education, and more from resumes and organizes them into structured data for every candidate profile. The resume parser helps recruiters extract candidate information from supported file formats without manually entering every detail. So, the hiring team can easily see applications and compare them in the resume screening software.',
-          ctas: demoAndExplore(explore),
+          ctas: demoAndExplore(),
           side: 'left',
           visual: img('resume-parsing', 'Extract Candidate Information with AI Resume Parsing', 577, 433, 'png'),
         },
@@ -43,7 +43,7 @@ export const aiResumeScreening: FeaturePageContent = {
           text: "AI resume matching involves matching a candidate's resume to the job requirements in the job description. Novara uses semantic matching instead of basic keyword matching to identify related skills and experience, even when candidates use different terms. The final job match score helps recruiters identify relevant applicants while keeping shortlisting decisions in recruiters hands.",
           pointsTitle: keyElements,
           points: ['Requirement-based matching', 'Resume and portfolio analysis', 'Job Match Score', 'Required vs preferred qualifications'],
-          ctas: demoAndExplore(explore),
+          ctas: demoAndExplore(),
           side: 'right',
           visual: img('job-match', 'Match Candidate Resumes with Job Requirements Using AI', 577, 433, 'png'),
         },
@@ -70,7 +70,7 @@ export const aiResumeScreening: FeaturePageContent = {
           text: "Access candidate resumes, portfolios, screening scores, and applications from one dashboard. Novara's Applicant Tracking System integrates AI candidate screening insights into a single view for convenient candidate review. The hiring funnel feature created during job creation and management can be used to monitor applicants across the hiring process.",
           pointsTitle: keyElements,
           points: ['Ranked candidate list', 'Resume and portfolio view', 'Application status', 'Shortlist and decide'],
-          ctas: demoAndExplore(explore),
+          ctas: demoAndExplore(),
           side: 'right',
           visual: img('candidate-review', 'Review Candidate Resumes Scores and Applications in One Place', 577, 433, 'png'),
         },

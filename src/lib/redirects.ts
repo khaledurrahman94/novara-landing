@@ -19,9 +19,9 @@ export interface RedirectRule {
 export const codeRedirects: ReadonlyArray<Pick<RedirectRule, 'from' | 'to' | 'status'>> = [
   // Common legal URLs land on their section of the combined Terms and policies page.
   // The first page address was /terms; keep it working.
-  { from: '/terms', to: '/terms-policies', status: 301 },
-  { from: '/privacy', to: '/terms-policies#privacy-policy', status: 301 },
-  { from: '/cookies', to: '/terms-policies#cookie-policy', status: 301 },
+  { from: '/terms', to: '/terms-policies/', status: 301 },
+  { from: '/privacy', to: '/terms-policies/#privacy-policy', status: 301 },
+  { from: '/cookies', to: '/terms-policies/#cookie-policy', status: 301 },
   { from: '/features/pipeline-and-candidate-management', to: '/features/recruitment-pipeline-management-software/', status: 301 },
   { from: '/features/career-page-and-branding', to: '/features/career-page-builder/', status: 301 },
   { from: '/features/team-security-and-platform', to: '/features/secure-recruitment-platform/', status: 301 },

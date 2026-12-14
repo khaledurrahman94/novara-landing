@@ -1,4 +1,5 @@
 import type { FeaturePageContent } from './types';
+import { ONBOARDING_HREF } from '../home';
 import { DEMO_HREF, featureShot } from './shared';
 
 const img = (name: string, alt: string, width: number, height: number) => featureShot('job-management-software', name, alt, width, height, 'png');
@@ -13,7 +14,7 @@ export const jobCreationAndManagement: FeaturePageContent = {
   hero: {
     title: 'Job Management Software for Recruitment',
     text: 'Create and publish job posts with the built-in job management software in Novara. Novara AI recruitment platform gives your hiring team a clear view of open positions and candidate progress. Manage the entire hiring pipeline without switching between tools.',
-    ctas: [{ label: 'Explore Features', href: '#create-job-post' }],
+    ctas: [{ label: 'Explore Features', href: ONBOARDING_HREF }],
     visual: img('job-management-dashboard', 'Job Management Dashboard', 1359, 940),
   },
   groups: [
@@ -41,7 +42,7 @@ export const jobCreationAndManagement: FeaturePageContent = {
           title: 'Review, Publish and Manage Job Posts in One Place',
           text: 'Review all the details of the job and hiring process in the job posting software before the position goes live. Draft or post job openings to your career page to share on job boards. Monitor the job status of each live job directly from the job management dashboard.',
           ctas: [
-            { label: 'Explore Features', href: '#how-it-works' },
+            { label: 'Explore Features', href: ONBOARDING_HREF },
             { label: 'Book Demo', href: DEMO_HREF, variant: 'secondary' },
           ],
           side: 'left',

@@ -12,7 +12,7 @@ export const pipelineAndCandidateManagement: FeaturePageContent = {
   hero: {
     title: 'Recruitment Pipeline Management Software',
     text: "Candidate pipeline management software helps recruiters organize and track candidates across every hiring stage. Hiring teams can view the candidate's position in the recruitment pipeline, identify pending actions and prevent missed follow-ups.",
-    ctas: demoAndExplore('#kanban-pipeline'),
+    ctas: demoAndExplore(),
     visual: img('pipeline-board', 'Candidate pipeline for a QA Engineer role, with shortlisted, interview and offered columns, a hiring-stages summary and an 18-day average time to hire', 767, 634),
   },
   groups: [
@@ -83,7 +83,7 @@ export const pipelineAndCandidateManagement: FeaturePageContent = {
           title: 'Keep Candidate Application Status Organized Throughout Recruitment',
           text: 'The recruitment pipeline management software keeps application statuses such as Applied and Scheduled up to date as candidates move through the recruitment pipeline. With centralized candidate pipeline management, recruiters can easily identify pending actions and avoid missed follow-ups.',
           points: ['Prioritize pending application reviews.', 'Avoid duplicate follow-ups.', 'Keep candidates informed.'],
-          ctas: demoAndExplore('#how-it-works'),
+          ctas: demoAndExplore(),
           side: 'right',
           visual: img('application-status', 'Applications list with status filters, a status menu, and confirmation that a candidate moved to interview', 577, 433),
         },
@@ -103,7 +103,7 @@ export const pipelineAndCandidateManagement: FeaturePageContent = {
   },
   why: {
     title: 'Why Choose Novara for Candidate Pipeline Management?',
-    text: 'Novara recruitment pipeline management software is designed for recruiters, HR teams and hiring managers. It replaces scattered spreadsheets and manual tracking with a centralized candidate management system.',
+    text: 'Novara recruitment pipeline management software is designed for recruiters, HR teams and hiring managers. It replaces scattered spreadsheets and manual tracking with a [centralized candidate management system](/features/candidate-experience-software/).',
     cta: { label: 'Book Now', href: DEMO_HREF },
     reasons: [
       { icon: 'kanban', title: 'Visual Hiring Pipeline', text: "Identify candidates' status and track their progress on an interactive Kanban board." },

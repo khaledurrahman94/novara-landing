@@ -12,7 +12,7 @@ export const careerPageAndBranding: FeaturePageContent = {
   hero: {
     title: 'Career Page Builder for Engaging Candidate Experiences',
     text: 'A career page builder helps recruiters and small hiring teams to create a branded career page and publish job listings without a developer. It ensures a consistent employer brand throughout your careers site, shared career links and recruitment emails.',
-    ctas: demoAndExplore('#branded-career-page'),
+    ctas: demoAndExplore(),
     visual: img('career-page', 'Career page setup with open roles for Automation QA Engineer and QA Engineer in Gaming, and options to add the page to a custom site, WordPress or Wix', 765, 632),
   },
   groups: [
@@ -71,7 +71,7 @@ export const careerPageAndBranding: FeaturePageContent = {
           title: 'Manage Candidate and Team Invitations Through Email',
           text: 'Send interview invitations to shortlisted candidates and invite team members to collaborate on hiring. Interview details are available on each candidate invitation email.',
           points: ['Send interview invitations with relevant instructions.', 'Let candidates access their interview details.', 'Invite recruiters and hiring managers via email.'],
-          ctas: demoAndExplore('#how-it-works'),
+          ctas: demoAndExplore(),
           side: 'left',
           visual: img('invitation-email', 'Invitation form to email a recruiter or candidate, with a list of accepted, pending and expired invitations', 577, 433),
         },

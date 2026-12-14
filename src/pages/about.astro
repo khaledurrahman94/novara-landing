@@ -3,6 +3,7 @@ import Page from '../layouts/Page.astro';
 import PageHead from '../components/company/PageHead.astro';
 import Button from '../components/home/Button.astro';
 import { company, contact } from '../content/company';
+import Inline from '../components/blog/post/Inline.astro';
 const { about } = company;
 const h2 = 'm-0 text-[clamp(1.5rem,1.2rem+1.2vw,2.125rem)] font-semibold leading-tight tracking-[-0.02em]';
 const link = 'text-primary-700 underline underline-offset-2';
@@ -11,7 +12,7 @@ const link = 'text-primary-700 underline underline-offset-2';
   <PageHead eyebrow={about.eyebrow} title={about.title} />
   <div class="mx-auto w-full max-w-[75rem] border-x border-border-secondary px-5 py-12 sm:px-8 md:px-12 md:py-16">
     <div class="max-w-[42rem] text-lg leading-relaxed text-text-secondary">
-      {about.intro.map((t, i) => <p class:list={['m-0', i > 0 && 'mt-4']}>{t}</p>)}
+      {about.intro.map((t, i) => <p class:list={['m-0', i > 0 && 'mt-4']}><Inline text={t} /></p>)}
     </div>
 
     <section aria-labelledby="what-we-do" class="mt-16 border-t border-border-secondary pt-12">
@@ -21,7 +22,7 @@ const link = 'text-primary-700 underline underline-offset-2';
         {about.whatWeDo.items.map((it) => (
           <li class="rounded-xl border border-border-secondary bg-white p-6 shadow-xs">
             <h3 class="m-0 text-base font-semibold text-text-primary">{it.title}</h3>
-            <p class="m-0 mt-2 text-[0.9375rem] leading-relaxed text-text-secondary">{it.text}</p>
+            <p class="m-0 mt-2 text-[0.9375rem] leading-relaxed text-text-secondary"><Inline text={it.text} /></p>
           </li>
         ))}
       </ul>

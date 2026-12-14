@@ -73,6 +73,13 @@ const schemaCopy: Record<string, { description: string; caption: string; section
     keywords: ['AI recruiting trends', 'AI recruitment trends 2026', 'AI in recruitment', 'agentic AI in recruitment', 'generative AI recruiting', 'AI powered skills based hiring', 'AI interview intelligence', 'predictive talent analytics', 'talent intelligence platforms', 'AI recruitment automation', 'AI recruitment governance', 'AI hiring bias', 'candidate trust', 'AI recruiting software', 'future of recruitment'],
     minutes: 12,
   },
+  'applicant-tracking-system': {
+    description: 'An applicant tracking system (ATS) helps recruiters and employers collect applications, manage candidate information and organise the hiring process. Learn how ATS software works, its benefits, limitations, features and how to choose the right system.',
+    caption: 'Understanding an applicant tracking system',
+    sections: ['What Is an Applicant Tracking System?', 'Why Companies Started Using ATS Software?', 'How Does an Applicant Tracking System Work?', 'Does an ATS Automatically Reject Resumes?', 'Who Uses an Applicant Tracking System?', 'What Are the Benefits of an Applicant Tracking System (ATS)?', 'What Are the Limitations and Risks of an ATS?', 'What Are Application Tracking System Audits?', 'What Are the Features Every ATS Software Must Have?', 'How to Choose an Applicant Tracking System?', 'The Future of Applicant Tracking Systems', 'Frequently Asked Questions'],
+    keywords: ['Applicant Tracking System', 'ATS', 'Applicant Tracking Software', 'ATS software', 'Application Tracking System', 'ATS Audit', 'ATS Features', 'Applicant Tracking System Benefits', 'Applicant Tracking System Software'],
+    minutes: 14,
+  },
 };
 
 /** JSON-LD nodes for a post. The post page passes these as its whole graph, so nodes that are not in the marketing doc are not added. */

@@ -14,7 +14,7 @@ export const interviewDashboard: FeaturePageContent = {
   hero: {
     title: 'Automated Interview Scheduling Software with a Centralized Dashboard',
     text: 'Novara helps in automated interview scheduling to schedule candidate interviews and bring them into one interview dashboard. Recruiters retain control over interview time slots and track interview status. They access interview history without the hassle of multiple emails.',
-    ctas: demoAndExplore('#interview-requests'),
+    ctas: demoAndExplore(),
     visual: img('interview-calendar', 'Interview dashboard listing scheduled interviews with job, date and status filters', 769, 636, 'png'),
   },
   groups: [
@@ -85,7 +85,7 @@ export const interviewDashboard: FeaturePageContent = {
           title: 'Organize Interview Schedules with Date and Status Filters',
           text: 'Locate specific interview dates without scrolling the entire interview calendar. Recruiters can use interview date filters to review schedules for a particular period. This interview status filters separate upcoming, completed or rescheduled interviews.',
           points: ['Filter interviews by date range.', 'Find interviews based on their current status.', 'Review filtered interview schedules.'],
-          ctas: demoAndExplore('#how-it-works'),
+          ctas: demoAndExplore(),
           side: 'left',
           visual: img('interview-list', 'Interview list with job, date and status filters', 579, 435, 'png'),
         },

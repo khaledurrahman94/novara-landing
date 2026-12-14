@@ -3,7 +3,7 @@ import PostCover from '../PostCover.astro';
 import PostMeta from './PostMeta.astro';
 import ShareLinks from './ShareLinks.astro';
 import { blog } from '../../../content/blog';
-import { type BlogPost } from '../../../lib/blog';
+import { blogPageHref, type BlogPost } from '../../../lib/blog';
 import { postDisplayTitle } from '../../../lib/blog-seo';
 /**
  * Post header (no CTA, no intro paragraph, per marketing): breadcrumb, H1, author/date/read time, share icons; the feature image
@@ -23,9 +23,9 @@ const crumb = 'text-text-tertiary no-underline transition-colors duration-[var(-
         <ol class="m-0 flex list-none flex-wrap items-center gap-2 p-0 text-sm">
           <li><a href="/" class={crumb}>{crumbs.home}</a></li>
           <li aria-hidden="true" class="text-gray-400">/</li>
-          <li><a href="/blog" class={crumb}>{crumbs.blog}</a></li>
+          <li><a href={blogPageHref(1)} class={crumb}>{crumbs.blog}</a></li>
           <li aria-hidden="true" class="text-gray-400">/</li>
-          <li><a href={`/blog#articles`} class="font-medium text-primary-700 no-underline">{post.category}</a></li>
+          <li><a href={`${blogPageHref(1)}#articles`} class="font-medium text-primary-700 no-underline">{post.category}</a></li>
         </ol>
       </nav>
       <h1 id="post-title" class="m-0 mt-5 text-balance text-[clamp(2.125rem,1.4rem+3vw,45px)] font-semibold leading-[1.06] tracking-[-0.03em]">{title}</h1>
