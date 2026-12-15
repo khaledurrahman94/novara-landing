@@ -27,6 +27,41 @@ Fill `.env`. Every variable is explained in `cms/.env.example`; the ones you mus
 
 Never commit `.env`. Keep a copy in your password manager: losing `ENCRYPTION_KEY` or the salts breaks stored tokens.
 
+### Media bucket and CDN (AWS S3 + CloudFront)
+Strapi writes uploads to a private S3 bucket, and `media.novara.my` serves them through CloudFront. Do this before anyone uploads real images: Strapi stores each file's full URL in the database, so changing `S3_PUBLIC_URL` later means rewriting those URLs.
+
+`cms/aws/media-cdn.yaml` creates the bucket (versioned), the CDN and an IAM user that can only touch this bucket. DNS stays at MSC Hosting: two CNAMEs are added, nothing else changes. You need the AWS CLI, signed in to the company account (`aws login`).
+
+1. **Certificate.** It must be in `us-east-1`, whatever region the bucket is in:
+   ```bash
+   aws acm request-certificate --region us-east-1 --domain-name media.novara.my --validation-method DNS
+   aws acm describe-certificate --region us-east-1 --certificate-arn <arn> --query 'Certificate.DomainValidationOptions[0].ResourceRecord'
+   ```
+   Add the CNAME it prints at MSC and leave it there for good (renewals use it). Then `aws acm wait certificate-validated --region us-east-1 --certificate-arn <arn>`.
+2. **Bucket and CDN.** From `cms/`:
+   ```bash
+   aws cloudformation deploy --region ap-southeast-1 --stack-name novara-media --template-file aws/media-cdn.yaml --capabilities CAPABILITY_IAM --parameter-overrides CertificateArn=<arn>
+   aws cloudformation describe-stacks --region ap-southeast-1 --stack-name novara-media --query 'Stacks[0].Outputs'
+   ```
+3. **DNS.** At MSC, add a CNAME from `media` to the `CnameTarget` output (`….cloudfront.net`).
+4. **Keys.** `aws iam create-access-key --user-name <StrapiUserName output>`. The secret is shown once.
+5. **Env.** In `cms/.env` on the VM, then `docker compose up -d`:
+   ```
+   S3_BUCKET=<S3Bucket output>
+   S3_REGION=ap-southeast-1
+   S3_ENDPOINT=
+   S3_ACCESS_KEY_ID=<key id>
+   S3_SECRET_ACCESS_KEY=<secret>
+   S3_PUBLIC_URL=https://media.novara.my
+   S3_FORCE_PATH_STYLE=false
+   S3_ACL=
+   ```
+6. **Check.** Upload an image in the Media Library. Its URL must start with `https://media.novara.my/`. Run `curl -sI <url>` twice: expect `200`, then `x-cache: Hit from cloudfront`.
+
+"Replace media" in Strapi keeps the same URL, so the old image can show for up to 24 hours. Upload it as a new file instead, or clear the cache: `aws cloudfront create-invalidation --distribution-id <id> --paths '/*'`.
+
+Local dev can leave `S3_BUCKET` empty and keep files in `public/uploads`.
+
 ### Start
 ```bash
 docker compose up -d --build        # Strapi on 127.0.0.1:1337, MySQL 8 on a volume
@@ -71,7 +106,7 @@ cd /opt/novara/cms
 docker compose exec -T db sh -c 'exec mysqldump -u"$MYSQL_USER" -p"$MYSQL_PASSWORD" --single-transaction --routines --triggers "$MYSQL_DATABASE"' > "/var/backups/novara/strapi-$(date +%F).sql"
 find /var/backups/novara -name 'strapi-*.sql' -mtime +14 -delete
 ```
-`0 2 * * * /opt/novara/backup.sh` in the crontab, and copy `/var/backups/novara` off the VM. Media lives in the bucket: turn on versioning there. Restore into an empty database: `docker compose exec -T db sh -c 'exec mysql -u"$MYSQL_USER" -p"$MYSQL_PASSWORD" "$MYSQL_DATABASE"' < strapi-YYYY-MM-DD.sql`. Test a restore before you need one.
+`0 2 * * * /opt/novara/backup.sh` in the crontab, and copy `/var/backups/novara` off the VM. Media lives in the S3 bucket, which keeps deleted and replaced files for 90 days (S3 console, the bucket, Show versions). Restore into an empty database: `docker compose exec -T db sh -c 'exec mysql -u"$MYSQL_USER" -p"$MYSQL_PASSWORD" "$MYSQL_DATABASE"' < strapi-YYYY-MM-DD.sql`. Test a restore before you need one.
 
 ### Upgrades
 1. Take a backup (above).
