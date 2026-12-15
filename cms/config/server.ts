@@ -14,7 +14,8 @@ const config = ({ env }: Core.Config.Shared.ConfigParams): Core.Config.Server =>
     populateRelations: env.bool('WEBHOOKS_POPULATE_RELATIONS', false),
   },
   logger: { updates: { enabled: false } },
-  mcp: { enabled: false },
+  // Strapi's own MCP server at /mcp, for editing content from an AI client. See "Edit content with AI" in the README.
+  mcp: { enabled: env.bool('MCP_ENABLED', false) },
 });
 
 export default config;

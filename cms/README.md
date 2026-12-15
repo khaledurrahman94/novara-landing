@@ -21,6 +21,21 @@ pnpm dev                 # http://localhost:1337/admin (first run asks for the f
 
 Schemas are code (`src/api/*/content-types`, `src/components`). The Content-Type Builder only works in `pnpm dev`; commit what it writes.
 
+## Edit content with AI (MCP)
+
+Strapi has an MCP server built in, so Claude and other AI clients can read, draft and publish content. Nothing to install.
+
+1. Set `MCP_ENABLED=true` in `.env` and restart Strapi. The endpoint is `/mcp`.
+2. As a Super Admin, open Settings, Administration Panel, Admin Tokens, and create a token (not an API token, which `/mcp` refuses). Tick read, create and update on the content types, and read and create for the Media Library. Leave publish off if a person should approve changes in the admin first, and leave delete off. Media Library update also lets the AI delete files for good, so leave it off too.
+3. Connect: `claude mcp add strapi --transport http http://localhost:1337/mcp -H "Authorization: Bearer <token>"`
+
+Good to know:
+- Edits are saved as drafts; the published page changes only on publish. **Redirects have no draft**, so those go live on save.
+- An update must send the whole entry, not just the changed field. The AI should get the entry, change it and send it all back. Missing required fields are rejected and nothing is saved.
+- Post `body` and legal section blocks are not described to the AI. Their fields are in `src/components/{blog,legal}/*.json`.
+- The MCP server cannot upload files. The same token can: `curl -H "Authorization: Bearer <token>" -F files=@image.png http://localhost:1337/upload`. Post images are paths under the site's `/public`, not uploads.
+- The token acts as the person who made it. Give each person or client their own, and delete it when it is no longer used.
+
 ## What lives where
 - `src/api/{home,site-settings,redirect}`: content types. Read-only over REST.
 - `src/components/{seo,home}`: `seo.meta` and the fixed home sections.
