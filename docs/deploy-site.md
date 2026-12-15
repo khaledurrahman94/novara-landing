@@ -41,6 +41,26 @@ Strapi calls `DEPLOY_HOOK_URL` 60 seconds after a publish, unpublish, delete or 
 
 Staging and production are two Workers (two deploys of the same repo) with different `PUBLIC_SITE_ENV`, `STRAPI_URL` and tokens. With Workers Builds, make two projects from the one repo. The Worker name comes from `wrangler.jsonc` (`novara-site`); override it for staging with `npx wrangler deploy --name novara-site-staging`.
 
+### Deploy to MSC Hosting (where novara.my is today)
+
+Until the domain moves to Cloudflare, `scripts/deploy.mjs` publishes the static pages to the MSC (Plesk) server over encrypted FTP. It builds, uploads only what changed, deletes only files it uploaded earlier, then checks that the live home page is the new one. It also turns `_redirects` into rules in the server's `.htaccess`, inside a marked block; other lines in that file are kept. The `/preview/*` route and the rules in `_headers` need Cloudflare and do not work here.
+
+**By hand:** put `FTP_HOST`, `FTP_USER` and `FTP_PASSWORD` in `.env` (see `.env.example`), then `pnpm deploy:site --dry-run` to see what would change and `pnpm deploy:site` to publish.
+
+**Automatically:** `.github/workflows/deploy.yml` runs it on every push to `main`, after a publish in Strapi, and from the Run workflow button. It does nothing until `FTP_HOST` is set. In the GitHub repo, Settings, Secrets and variables, Actions:
+
+| Name | Kind | Value |
+| --- | --- | --- |
+| `FTP_HOST` | variable | `sp161.mschosting.cloud`. Not `novara.my`: the certificate must match. |
+| `FTP_DIR` | variable | Optional. The web root as the FTP user sees it, default `/httpdocs`. |
+| `FTP_USER`, `FTP_PASSWORD` | secret | An FTP account from the Plesk panel, limited to the web root. If its home is the web root, set `FTP_DIR` to `/`. |
+| `STRAPI_URL`, `PUBLIC_SITE_ENV` | variable | Once Strapi is online: its URL, and `production`. Until then the build uses the content in `fixtures/strapi/good`. |
+| `STRAPI_TOKEN` | secret | Once Strapi is online: the read-only `site-build` token. |
+
+For publishes in Strapi, set `DEPLOY_HOOK_URL`, `DEPLOY_HOOK_BODY` and `DEPLOY_HOOK_HEADERS` in `cms/.env` as in option 2 above. The token needs Contents: read and write on this one repo.
+
+To undo a deploy, revert the commit on `main`. Only one repo may deploy the site: the GitHub one.
+
 ### Custom domain
 
 Add `novara.my` to the Worker: Settings, Domains and routes, Add, Custom domain (the zone must be on Cloudflare). Add `www.novara.my` as well and redirect it to the apex with a Cloudflare redirect rule. `site` in `astro.config.mjs` is `https://novara.my`; it drives canonicals, the sitemap and OG URLs, so change it there if the domain changes. Staging is `index, follow` like production; its canonicals still point at `https://novara.my`.

@@ -1,0 +1,44 @@
+# Builds the site and uploads it to novara.my (MSC Hosting). Setup: docs/deploy-site.md.
+# Skipped until the FTP_HOST repository variable is set.
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+  # Sent by Strapi 60 seconds after a publish (cms/src/lib/rebuild.ts).
+  repository_dispatch:
+    types: [strapi-publish]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One deploy at a time. A running upload is never cut off; the newest waiting one goes next.
+concurrency:
+  group: deploy-site
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: vars.FTP_HOST != '' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+        env:
+          PUBLIC_SITE_ENV: ${{ vars.PUBLIC_SITE_ENV }}
+          STRAPI_URL: ${{ vars.STRAPI_URL }}
+          STRAPI_TOKEN: ${{ secrets.STRAPI_TOKEN }}
+      - run: pnpm deploy:site --no-build
+        env:
+          FTP_HOST: ${{ vars.FTP_HOST }}
+          FTP_DIR: ${{ vars.FTP_DIR }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
