@@ -80,6 +80,20 @@ const schemaCopy: Record<string, { description: string; caption: string; section
     keywords: ['Applicant Tracking System', 'ATS', 'Applicant Tracking Software', 'ATS software', 'Application Tracking System', 'ATS Audit', 'ATS Features', 'Applicant Tracking System Benefits', 'Applicant Tracking System Software'],
     minutes: 14,
   },
+  'automated-resume-screening': {
+    description: 'Learn how automated resume screening works, including resume parsing, AI-powered candidate matching, scoring, benefits, limitations, compliance requirements and how to choose resume screening software.',
+    caption: 'Understanding automated resume screening',
+    sections: ['What Is Resume Screening?', 'How Automated Resume Screening Works?', 'Keyword Screening vs. AI Resume Screening: What Actually Differs?', 'What Are the Types of Automated Resume Screening?', 'How to Set Up Effective Resume Screening Criteria?', 'What Are the Benefits of Automated Resume Screening?', 'Where Automated Resume Screening Goes Wrong?', 'What Are the Compliance Requirements for Resume Screening?', 'How to Choose Automated Resume Screening Software?', 'Conclusion', 'Frequently Asked Questions'],
+    keywords: ['Automated Resume Screening', 'AI Resume Screening', 'Resume Screening Software', 'Automated CV Screening', 'AI-Powered Resume Screening', 'Resume Screening Process', 'Resume Parsing', 'Candidate Screening', 'Applicant Tracking System', 'ATS Resume Screening', 'Resume Screening Criteria', 'AI Recruitment Software'],
+    minutes: 12,
+  },
+  'recruitment-marketing': {
+    description: 'Learn what recruitment marketing is, how the recruitment marketing funnel works, proven strategies to attract talent, marketing automation workflows, and how to measure recruitment marketing performance and ROI.',
+    caption: 'Recruitment marketing funnel, strategy and ROI',
+    sections: ['What Is Recruitment Marketing?', 'Recruitment Marketing vs. Traditional Recruiting vs. Employer Branding', 'Why Is Recruitment Marketing Important?', 'How Does the Recruitment Marketing Funnel Work?', 'How to Attract Talent With Recruitment Marketing?', 'How to Build a Recruitment Marketing Strategy?', 'How to Build a Marketing Automation Workflow?', 'How to Improve Recruitment Marketing Performance and ROI?', 'The Future of Recruitment Marketing', 'Summing Up', 'Frequently Asked Questions'],
+    keywords: ['Recruitment Marketing', 'Recruitment Marketing Strategy', 'Recruitment Marketing Funnel', 'Recruitment Marketing Automation', 'Recruitment Marketing Campaigns', 'Recruitment Marketing ROI', 'Talent Acquisition', 'Employer Branding', 'Candidate Engagement', 'Talent Pipeline', 'Candidate Experience', 'Recruitment Marketing Tools'],
+    minutes: 11,
+  },
 };
 
 /** JSON-LD nodes for a post. The post page passes these as its whole graph, so nodes that are not in the marketing doc are not added. */
