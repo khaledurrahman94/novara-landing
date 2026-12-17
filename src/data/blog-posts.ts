@@ -14,6 +14,15 @@ type PostSeed = Omit<BlogPost, 'readMinutes' | 'body'> & { readMinutes?: number 
 
 const posts: PostSeed[] = [
   {
+    slug: 'recruitment-strategies',
+    title: 'Recruitment Strategies to Attract and Hire Top Talent',
+    keywords: 'recruitment strategies',
+    excerpt: 'Learn practical recruitment strategies to attract qualified applicants, improve candidate quality, and make better hiring decisions.',
+    category: 'Hiring strategy', author: team.novara, date: '2026-12-17',
+    image: { src: '/blog/recruitment-strategies/recruitment-strategies-to-attract-and-hire-top-talent.webp', alt: 'Recruitment strategies to attract and hire top talent: a 98% match candidate profile marked shortlisted, beside a strategies card', width: 1920, height: 1080 },
+    cover: { icon: 'briefcase', label: 'Strategy parts', value: '6' }, tags: ['recruitment strategy', 'hiring plan'],
+  },
+  {
     slug: 'recruitment-marketing',
     title: 'Recruitment Marketing: Funnel, Strategy and ROI',
     keywords: 'recruitment marketing',
