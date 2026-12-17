@@ -24,7 +24,7 @@ const deniedTypes = [
 ];
 
 const config = ({ env }: Core.Config.Shared.ConfigParams): Core.Config.Plugin => {
-  // Media goes to any S3-compatible bucket once S3_BUCKET is set. Without it, files land in public/uploads (dev only).
+  // Media goes to any S3-compatible bucket once S3_BUCKET is set. Without it, files stay in public/uploads (a Docker volume on the server).
   const useS3 = Boolean(env('S3_BUCKET', ''));
 
   return {
