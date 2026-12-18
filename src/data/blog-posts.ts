@@ -14,6 +14,15 @@ type PostSeed = Omit<BlogPost, 'readMinutes' | 'body'> & { readMinutes?: number 
 
 const posts: PostSeed[] = [
   {
+    slug: 'retained-recruitment',
+    title: 'Retained Recruitment: How It Works, Benefits and Cost',
+    keywords: 'retained recruitment',
+    excerpt: 'Learn how retained recruitment works, what agencies charge, and when to choose it over contingency hiring.',
+    category: 'Hiring strategy', author: team.novara, date: '2026-12-18',
+    image: { src: '/blog/retained-recruitment/retained-recruitment-how-it-works-benefits-and-cost.webp', alt: 'Retained recruitment how it works, benefits and cost: a candidate search card with a +38% quality hires badge and a role filled check', width: 1920, height: 1080 },
+    cover: { icon: 'briefcase', label: 'Typical fee', value: '25–35%' }, tags: ['retained recruitment', 'executive search'],
+  },
+  {
     slug: 'recruitment-strategies',
     title: 'Recruitment Strategies to Attract and Hire Top Talent',
     keywords: 'recruitment strategies',
