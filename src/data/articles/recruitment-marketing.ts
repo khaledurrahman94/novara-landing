@@ -32,6 +32,7 @@ export const recruitmentMarketing: PostBlock[] = [
   ]},
   {"type": "heading", "text": "How Does the Recruitment Marketing Funnel Work?"},
   {"type": "paragraph", "text": "The recruitment marketing funnel shows the stages a candidate goes through with learning about the company and considering the job and applying."},
+  {"type": "paragraph", "text": "This funnel covers the early part of the hiring journey only. For all seven stages through to offer and hire, see our full guide to the [recruitment funnel](/blog/recruitment-funnel/)."},
   {"type": "image", "kind": "info", "src": "/blog/recruitment-marketing/recruitment-marketing-funnel.webp", "alt": "Recruitment marketing funnel: awareness, consideration, interest, application, selection, and hire and onboarding", "width": 1920, "height": 1080},
   {"type": "table", "head": ["Stage", "What the candidate is doing", "Recruitment-marketing actions", "Useful measures"], "rows": [
     ["Awareness", "Learn about the company", "Shares company updates through social media and job sites.", "Reach, impressions, and website visits."],
@@ -41,7 +42,7 @@ export const recruitmentMarketing: PostBlock[] = [
     ["Selection", "Attends interviews and waits for hiring.", "Keeps candidates updated about their application status.", "Interview-to-offer rate and offer acceptance rate"],
   ]},
   {"type": "heading", "text": "How to Attract Talent With Recruitment Marketing?"},
-  {"type": "paragraph", "text": "Companies can use the following recruitment marketing methods to attract top talent and reach more potential candidates."},
+  {"type": "paragraph", "text": "Companies can use the following [recruitment strategies](/blog/recruitment-strategies/) to attract top talent and reach a wider pool of potential candidates."},
   {"type": "list", "items": [
     {"lead": "Build a strong employer brand", "text": "Companies should show candidates the clear reasons your company is a good place to work. They should share employee experiences and company updates to build trust."},
     {"lead": "Create engaging career pages", "text": "Give candidates a clear idea of the company and its job openings. You should also keep the [career page](/features/career-page-builder/) simple and updated. It’ll help visitors easily find jobs and apply."},
@@ -71,6 +72,7 @@ export const recruitmentMarketing: PostBlock[] = [
   {"type": "paragraph", "text": "You should also create a content calendar to plan job promotions, employer branding campaigns, employee stories, and recruitment updates. Assign responsibilities to recruiters and marketing teams, establishing governance. Also monitor KPIs regularly and optimize channel performance based on recruitment data."},
   {"type": "heading", "text": "How to Build a Marketing Automation Workflow?"},
   {"type": "paragraph", "text": "A marketing automation workflow needs a clear goal and a sequence of actions that match customer behavior."},
+  {"type": "paragraph", "text": "The same trigger-and-action logic applies after candidates apply. See [recruitment workflow automation](/blog/customizable-recruitment-workflows/) for how to tailor stages and automate routine tasks by role."},
   {"type": "list", "items": [
     {"lead": "Define the goal", "text": "Every workflow should have a specific purpose. For example a recruitment team may want to keep past candidates about the new job openings or engage people already joined in the talent community. So businesses should define a clear goal for marketing automation."},
     {"lead": "Map the customer journey", "text": "Then identify the steps the candidates take before applying. It may include visiting the career page, signing up for job alerts, or joining the talent community. This helps the recruiters to decide when they should send each message."},
@@ -95,6 +97,7 @@ export const recruitmentMarketing: PostBlock[] = [
   {"type": "heading", "text": "The Future of Recruitment Marketing"},
   {"type": "paragraph", "text": "Recruitment marketing is going to use agentic and conversational screening to make the interaction more engaging and faster. Here AI agents will answer candidate questions and share relevant job openings through chat or voice conversations."},
   {"type": "paragraph", "text": "Skills-based talent intelligence will also help recruiters find candidates based on their actual skills instead of relying only on job titles. Recruitment teams can also use skills data to find external candidates and also the internal one who can qualify for the future job positions. Zero-Party Data and Consent-First Personalization will also become more important. Candidates will be able to share their skills and job interest voluntarily, allowing companies to send relevant opportunities with permission."},
+  {"type": "paragraph", "text": "These shifts are part of a wider change covered in our guide to [AI recruiting trends](/blog/ai-recruiting-trends/), including agentic workflows, skills-based hiring, and candidate trust."},
   {"type": "heading", "text": "Summing Up"},
   {"type": "paragraph", "text": "Recruitment marketing helps businesses attract qualified candidates through employer branding and targeted campaigns. Marketing automation keeps potential candidates engaged and encourages them to apply. These efforts together help talent acquisition teams build a stronger candidate pipeline."},
   {"type": "paragraph", "text": "After candidates apply, Novara helps businesses manage the next hiring stages. Its [AI-powered resume screening](/features/ai-resume-screening-software/), [interviews](/features/ai-interview-platform/), and candidate evaluation help recruiters assess applicants. Novara also helps recruiters manage the hiring process and keep recruitment activities organised."},
