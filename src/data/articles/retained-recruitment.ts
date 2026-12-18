@@ -119,5 +119,5 @@ export const retainedRecruitment: PostBlock[] = [
   {"type": "paragraph", "text": "However, when your company needs candidates for entry-level or regular positions, retained recruitment may not be a suitable option. They will find contingency recruitment more fruitful for companies with limited recruitment budgets or that need immediate hiring."},
   {"type": "heading", "text": "Summary"},
   {"type": "paragraph", "text": "Retained recruitment offers an agency exclusive responsibility for a hiring search where companies pay fees in agreed stages. It makes it a suitable choice for specialist and hard-to-fill roles that need dedicated attention. For regular vacancies, contingency recruitment is a more practical and affordable option."},
-  {"type": "paragraph", "text": "Companies handling hiring in-house can also use AI recruiting software like Novara to support resume screening and pipeline management. Ultimately, the right choice depends on the difficulty of the role and the available budget."},
+  {"type": "paragraph", "text": "Companies handling hiring in-house can also use AI recruiting software like Novara to support [resume screening](/features/ai-resume-screening-software/) and [pipeline management](/features/recruitment-pipeline-management-software/). Ultimately, the right choice depends on the difficulty of the role and the available budget."},
 ];

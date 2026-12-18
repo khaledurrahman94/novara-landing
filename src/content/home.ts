@@ -54,7 +54,7 @@ export const home = {
   },
   hero: {
     title: 'Hire the person, not the pile.',
-    sub: 'Novara is an AI recruiting software that combines an [applicant tracking system](/features/recruitment-pipeline-management-software/), resume screening, candidate matching, and AI interviews. Novara reduces manual resume screening work, automates candidate assessment, and helps talent acquisition teams shortlist qualified candidates faster.',
+    sub: 'Novara is an AI recruiting software that combines an applicant tracking system, resume screening, candidate matching, and AI interviews. Novara reduces manual resume screening work, automates candidate assessment, and helps talent acquisition teams shortlist qualified candidates faster.',
     pricing: { label: 'See pricing', href: '/pricing/', live: true },
     shotCaption: 'Novara candidate review: ranked applicants on the left, and Amara Okafor with a Job Fit Score of 92, an AI Interview Score of 88 and one integrity event to review.',
     chips: {
