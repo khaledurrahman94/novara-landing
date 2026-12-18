@@ -94,6 +94,13 @@ const schemaCopy: Record<string, { description: string; caption: string; section
     keywords: ['Recruitment Marketing', 'Recruitment Marketing Strategy', 'Recruitment Marketing Funnel', 'Recruitment Marketing Automation', 'Recruitment Marketing Campaigns', 'Recruitment Marketing ROI', 'Talent Acquisition', 'Employer Branding', 'Candidate Engagement', 'Talent Pipeline', 'Candidate Experience', 'Recruitment Marketing Tools'],
     minutes: 11,
   },
+  'recruitment-strategies': {
+    description: 'Learn practical recruitment strategies to attract qualified applicants, improve candidate quality, manage application volume and make better hiring decisions. Explore recruitment methods, successful hiring strategies, high-volume recruiting, AI in recruitment and key recruitment metrics.',
+    caption: 'Recruitment strategies to attract and hire top talent',
+    sections: ['What Is a Recruitment Strategy?', 'What Are the Different Recruitment Strategies?', 'What Makes a Recruiting Strategy Successful?', 'How to Build a Recruitment Strategy Step by Step?', 'What Are the High-Volume Recruiting Strategies?', 'How Can AI Improve Your Recruitment Strategy, and Where Should Humans Decide?', 'How to Measure Recruitment Strategy Success?', 'Turning Your Recruitment Strategy into a Repeatable Hiring System'],
+    keywords: ['Recruitment Strategies', 'Recruitment Strategy', 'Recruiting Strategies', 'Talent Acquisition Strategy', 'Effective Recruitment Strategies', 'Hiring Strategies', 'Recruitment Methods', 'Candidate Sourcing', 'Employee Referrals', 'Employer Branding', 'High-Volume Recruiting', 'AI in Recruitment', 'Recruitment Automation', 'Recruitment Process', 'Recruitment Metrics', 'Candidate Experience', 'Talent Acquisition', 'Recruitment Software'],
+    minutes: 10,
+  },
 };
 
 /** JSON-LD nodes for a post. The post page passes these as its whole graph, so nodes that are not in the marketing doc are not added. */
